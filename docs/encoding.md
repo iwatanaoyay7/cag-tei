@@ -69,6 +69,8 @@ records the details of its production; what is said here holds for all 59 files.
 - Headings inside a div (sub-headings, closing formulas, labels of tables) are `ab type="head"`.
 - The divisions of 15 works (the "pilot" set) were made by hand; those of the other 44 automatically and reviewed
   (see each header).
+- Division numbers are a count within each parent division and may change between versions when a division is
+  added or removed (as in version 1.1.0). The stable reference is the printed page and line.
 
 ## 4. Text
 

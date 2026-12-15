@@ -20,8 +20,8 @@ All files validate against the TEI `tei_all` schema (P5 version 4.12.0).
 | Printed pages | 14,392 |
 | Lines | 474,795 (474,747 with the printed line number) |
 | Apparatus entries | 217,044 |
-| Lemmata with Bekker reference | 12,249 |
-| Older-edition references | 71,483 |
+| Lemmata with Bekker reference | 12,253 |
+| Older-edition references | 71,482 |
 | Licence | CC BY 4.0 (transcription and encoding); the printed edition is in the public domain |
 
 ## Contents

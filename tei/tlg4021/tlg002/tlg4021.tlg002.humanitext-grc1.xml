@@ -59,6 +59,7 @@
       <change when="2026-11-05" who="#NI">Apparatus entries printed out of numerical order (e.g. 33 … 32) separated from the preceding entry; words hyphenated across lines joined in Latin text as in Greek; words mixing Greek and Latin letters (OCR errors, about 130, including manuscript sigla) corrected on the page images; marginal folio marks left in the text removed; validated against TEI P5 version 4.12.0 (recorded in TEI/@version).</change>
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) corrected: the automatic division had closed every lemma after its first printed line, leaving the remaining lines of lemmata printed over two or more lines at the head of the following paragraph. Candidates were found from the letter-spacing of the lines on the page images (lemmata are printed spaced) and from the line geometry (centred last line, indented paragraph start), and every candidate was decided on the page image (Claude work teams; about 7,700 places in the corpus); the lines so decided are now inside the quotation, with pb inside the quotation where a lemma runs on to the next page. Where the lemma runs on in the same line as the commentary (Stephanus in De interpretatione), the quotation ends after the last spaced word and the paragraph continues in the same line without a new lb; where no lemma is printed and the paraphrase follows the Bekker reference directly (Michael in De partibus animalium from p. 37), the quotation is dropped and the division kept; centred last lines the edition does not count are inside the quotation as unnumbered lines.</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 7 errors of the transcription corrected; 4 evident misprints of the edition given as choice/sic/corr; 2 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
+      <change when="2026-12-15" who="#NI">The lecture headings Πρᾶξις θʹ, ιςʹ, κγʹ and λβʹ (p. 121, 19; p. 142, 22; p. 172, 21; p. 204, 24), which had been encoded as lemma quotations, made the headings of their sections as in the other lectures, and the division that split lecture ιςʹ after its heading removed; the lemmata of these four lectures renumbered in sequence.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -1580,171 +1581,167 @@
             </div>
           </div>
           <div type="textpart" subtype="section" n="9">
-            <div type="textpart" subtype="lemma" n="1">
-              <quote type="lemma">
-                <lb n="19" xml:id="p121-18"/>Πρᾶξις θʹ.<note type="apparatus" n="19" target="#p121-18">πρᾶξις θʹ om. T</note>
-              </quote>
-              <milestone unit="topic" n="Περὶ γένους"/>
-              <p>
-                <lb n="20" xml:id="p121-19"/>Περὶ γένους.<note type="apparatus" n="20" target="#p121-19">tit. περὶ γένους om. KT</note>
-                <lb n="21" xml:id="p121-20"/>Μετὰ τὰ διττὰ προοίμια τοῦ τε φιλοσόφου καὶ ἡμῶν σὺν εὐμενείᾳ<note type="apparatus" n="21" target="#p121-20">ἡμῶν] τοῦ ἡμετέρου TV</note>
-                <lb n="22" xml:id="p121-21"/>τοῦ κρείττονος ἐπ’ αὐτοὺς τοὺς ἀγῶνας τῆς λέξεως χωρήσωμεν ἔχοντες
-                <lb n="23" xml:id="p121-22"/>πάντων προηγουμένην τὴν τοῦ γένους διδασκαλίαν. ζητητέον δὲ διὰ τί τὸ <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="178v"/><note type="apparatus" n="23" target="#p121-22">δὲ om. K διὰ om. K</note>
-                <lb n="24" xml:id="p121-23"/>γένος τῶν πέντε φωνῶν προετάγη. τινὲς γοῦν ὑπὲρ τούτου ἀπολογούμενοί<note type="apparatus" n="24" target="#p121-23">γοῦν] δὲ V: om. K ὑπὲρ] περὶ V</note>
-                <lb n="25" xml:id="p121-24"/>φασιν ὅτι ἐπειδὴ τὸ γένος τίμιόν ἐστι καὶ ἅμα ἑαυτῷ συνεισφέρει τὰς<note type="apparatus" n="25" target="#p121-24">an τιμιώτερον ? ἑαυτῷ] αὐτῶ TV</note>
-                <lb n="26" xml:id="p121-25"/>ἄλλας φωνάς· λέγων γὰρ γένος συνεισφέρεις τὸ εἶδος (τὸ γὰρ γένος εἴδους<note type="apparatus" n="26" target="#p121-25">τὸ (ante εἶδος) om. TV</note>
-                <lb n="27" xml:id="p121-26"/>ἐστὶ γένος), ὅπου δὲ γένος καὶ εἶδος, ἐκεῖ πάντως ἐστὶ καὶ διαφορά (τὸ<note type="apparatus" n="27" target="#p121-26">ἐκεῖ post πάντως colloc. KT</note>
-              </p>
-              <pb n="122" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n477.jpg"/>
-              <p>
-                <lb n="1" xml:id="p122-0"/>γὰρ εἶδος ἀπὸ γένους τέμνεται διὰ μέσου διαφορᾶς δίκην πρίονος ἐπεχούσης),
-                <lb n="2" xml:id="p122-1"/>ὅπου δὲ εἶδος, ἐκεῖ καὶ ἴδιον (τὸ γὰρ ἴδιον ἐν τοῖς εἴδεσι θεωρεῖται, ὡς
-                <lb n="3" xml:id="p122-2"/>τὸ γελαστικὸν ἐν τῷ ἀνθρώπῳ, τὸ χρεμετιστικὸν ἐν τῷ ἵππῳ), ἀλλὰ μὴν
-                <lb n="4" xml:id="p122-3"/>καὶ συμβεβηκός· τὸ γὰρ συμβεβηκὸς ἐν τοῖς ἀτόμοις θεωρεῖται καὶ τὰ<note type="apparatus" n="4-5" target="#p122-3 #p122-4">καὶ τὰ — διακρ.] καὶ ἄτομα θεωρεῖται τουτέστι διακρίνει V</note>
-                <lb n="5" xml:id="p122-4"/>ἄτομα διακρίνει· οὐσίᾳ γὰρ οὐ διακρίνεται τὰ ἄτομα, ἀλλὰ συμβεβηκόσιν·<note type="apparatus" n="5" target="#p122-4">γὰρ Paris. 2089: δὲ KTV τοῖς ἀτόμοις K</note>
-                <lb n="6" xml:id="p122-5"/>οὐ γὰρ διαφέρει ὁ Σωκράτης Πλάτωνος, καθὸ ἄνθρωποί εἰσιν, ἀλλὰ καθὸ
-                <lb n="7" xml:id="p122-6"/>ὁ μὲν φαλακρὸς ὁ δὲ εὔθριξ, ὁ μὲν προκοίλιος ὁ δὲ ἰσχνός· τὰ οὖν ἄτομα<note type="apparatus" n="7" target="#p122-6">ὁ μὲν εὐθριξ ὁ δὲ προκοίλιος TV</note>
-                <lb n="8" xml:id="p122-7"/>ὑπὸ τὸ εἶδος ἀνάγεται, ὧν ἐστι τὰ συμβεβηκότα. ὁ τοιοῦτος δὲ λόγος<note type="apparatus" n="8" target="#p122-7">ἀνάγεται] κατηγορεῖται V</note>
-                <lb n="9" xml:id="p122-8"/>συνηγορεῖ καὶ τὸ εἶδος τῶν ἄλλων φωνῶν προτάττεσθαι· δύναμαι γὰρ λέγειν<note type="apparatus" n="9" target="#p122-8">δύναμαι scripsi: δύναται KTV</note>
-                <lb n="10" xml:id="p122-9"/>ὅτι καὶ τὸ εἶδος συνεισφέρει τὰς ἄλλας τέσσαρας φωνάς· ὅπου γὰρ εἶδος, ἐκεῖ
-                <lb n="11" xml:id="p122-10"/>πάντως καὶ γένος (τὸ γὰρ εἶδος γένους ἐστὶν εἶδος), ὅπου δὲ γένος καὶ<note type="apparatus" n="11" target="#p122-10">τὸ γὰρ — ἐστὶν εἶδος om. KT</note><note type="apparatus" n="11-12" target="#p122-10 #p122-11">ἐκεῖ καὶ εἶδος colloc. K</note>
-                <lb n="12" xml:id="p122-11"/>εἶδος, ἐκεῖ καὶ διαφορά. ἐν δὲ τοῖς εἴδεσίν ἐστι καὶ τὸ ἴδιον, ὡς ἐδείξαμεν.<note type="apparatus" n="12" target="#p122-11">καὶ (ante διαφ.) om. V ἐστι (post εἴδεσιν) om. KT ὡς ἐδείξ. καὶ τὸ ἴδ. colloc. T ἐδείξ.] ν. 2</note>
-                <lb n="13" xml:id="p122-12"/>ἀλλὰ μὴν καὶ ἐν τοῖς ἀτόμοις ἐστὶ τὰ συμβεβηκότα, ὧν κατηγορεῖται τὸ
-                <lb n="14" xml:id="p122-13"/>εἶδος. τί δὲ λέγω ταῦτα ἐπὶ τοῦ εἴδους; τῷ προκειμένῳ λόγῳ προταχθήσεται<note type="apparatus" n="14" target="#p122-13">ἐπὶ τοῦ εἴδους om. KT</note><note type="apparatus" n="14-15" target="#p122-13 #p122-14">προταχθ.] ταχθήσεται V</note>
-                <lb n="15" xml:id="p122-14"/>ἡ ὑστέρα φωνὴ ἡ κινδυνεύουσα μὴ εἶναι διὰ τὴν εὐτέλειαν, λέγω δὲ
-                <lb n="16" xml:id="p122-15"/>τὸ συμβεβηκός· αὕτη γὰρ καὶ τὰς ἄλλας τέσσαρας συνεισφέρει· λέγομεν
-                <lb n="17" xml:id="p122-16"/>γὰρ τὰ συμβεβηκότα τῶν ἀτόμων τὴν διάκρισιν ποιεῖσθαι, τὰ δὲ ἄτομα
-                <lb n="18" xml:id="p122-17"/>συνεισφέρει τὸ εἶδος (τῶν γὰρ ἀτόμων κατηγορεῖται τὸ εἶδος), ὅπου δὲ
-                <lb n="19" xml:id="p122-18"/>γένος καὶ εἶδος, ἐκεῖ καὶ διαφορὰ ἀναμφιβόλως, τὸ δὲ ἴδιον ἐν τοῖς εἴδεσιν<note type="apparatus" n="19" target="#p122-18">τὸ δὲ] καὶ τὸ KT</note>
-                <lb n="20" xml:id="p122-19"/>ὑπάρχει. ὥστε οὖν ὑπόψυχρός ἐστιν ὁ τοιοῦτος λόγος· οὐ γὰρ κατὰ τοῦτον<note type="apparatus" n="20" target="#p122-19">ἐστὶν om. K</note>
-                <lb n="21" xml:id="p122-20"/>τὸν λόγον προετάγη τὸ γένος, ἀλλὰ καθ’ ἕτερον. ποῖον δὲ τοῦτον λέξομεν;<note type="apparatus" n="21" target="#p122-20">an λέξωμεν ?</note>
-                <lb n="22" xml:id="p122-21"/>τὸ γένος δικαίως τῶν ἄλλων προετάγη κατ’ ἄμφω φέρον τὰ πρωτεῖα·<note type="apparatus" n="22" target="#p122-21">πρωτεῖα] πρεσβεῖα KT</note>
-                <lb n="23" xml:id="p122-22"/>τίμιον γὰρ καὶ τῶν οὐσιωδῶν ὑπάρχει καὶ τῶν ἐπουσιωδῶν. καὶ τῶν μὲν<note type="apparatus" n="23 et 24" target="#p122-22 #p122-23">an τιμιώτερον ? 23. 24 καὶ τῶν μὲν ἐπουσ. τίμιον ὑπάρχει om. K: τίμιον ὑπάρχει om. T</note>
-                <lb n="24" xml:id="p122-23"/>ἐπουσιωδῶν τίμιον ὑπάρχει ὡς οὐσιῶδες, λέγω δὲ ἰδίου καὶ συμβεβηκότος,
-                <lb n="25" xml:id="p122-24"/>τῶν δὲ οὐσιωδῶν ὡς καθολικώτερον· καθολικώτερον γὰρ τὸ γένος τῆς τε<note type="apparatus" n="25" target="#p122-24">τε om. V</note>
-                <lb n="26" xml:id="p122-25"/>διαφορᾶς καὶ τοῦ εἴδους.
-                <lb n="27" xml:id="p122-26"/>Ἐπεὶ οὖν ἐγνώκαμεν οὐ κατὰ ἀδικίαν προτετάχθαι τὸ γένος, φέρε ἐπ’
-                <lb n="28" xml:id="p122-27"/>αὐτὴν τὴν ἐξήγησιν βαδίζωμεν. ἀλλ’ ἐμπόδιον ταύτης τῆς ὁδοῦ πέφυκεν<note type="apparatus" n="28" target="#p122-27">ἐμπόδιον] ἐφόδιον K</note>
-                <lb n="29" xml:id="p122-28"/>Ἀριστοτέλης φάσκων ἐν τοῖς Ἀποδεικτικοῖς δεῖν τὸν περὶ ὁμωνύμων φωνῶν<note type="apparatus" n="29" target="#p122-28">ἐν τοῖς Ἀποδεικτικοῖς] potius in Top. Z 2 p. 139b19 sq.</note>
-                <lb n="30" xml:id="p122-29"/>διαλαμβάνοντα πρὸ τῆς τούτων ἐξηγήσεως τὰ τρία ταῦτα ποιῆσαι· πρῶτον
-                <lb n="31" xml:id="p122-30"/>διαστείλασθαι τὴν ὁμωνυμίαν καὶ εἰπεῖν ποσαχῶς λαμβάνεται ἡ προκειμένη
-                <lb n="32" xml:id="p122-31"/>φωνή, δεύτερον εἰπεῖν περὶ ποίου σημαινομένου ἐστὶν ὁ λόγος, τρίτον τὴν
-                <lb n="33" xml:id="p122-32"/>περὶ τούτου ἐμφανίσαι διδασκαλίαν· τῷ γὰρ μὴ ταῦτα ποιοῦντί φησιν οὐκ<note type="apparatus" n="33" target="#p122-32">φασιν V</note>
-                <lb n="34" xml:id="p122-33"/>ὀλίγα ἄτοπα παρακολουθεῖν· δόξει γὰρ <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="179r"/> καὶ ἀνόητα διαφθέγγεσθαι καὶ<note type="apparatus" n="34" target="#p122-33">γὰρ om. KT</note>
-              </p>
-              <pb n="123" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n478.jpg"/>
-              <p>
-                <lb n="1" xml:id="p123-0"/>ψεύδεσθαι καὶ τὸ κοινωνικὸν διαφθείρειν, καθ’ ὃ χαρακτηρίζεται τὸ ἡμέτερον
-                <lb n="2" xml:id="p123-1"/>εἶδος. δόξει δὲ ἀνοηταίνειν, εἰ εἴπῃ ὅτι εἴωθεν ἡμῖν ὁ κύων νοσήματα<note type="apparatus" n="2" target="#p123-1">ἀνοηταίνειν] ἀνόητα λέγειν KT εἴποι K</note>
-                <lb n="3" xml:id="p123-2"/>προσφέρειν, νομίσῃ δέ τις αὐτὸν τὸν χερσαῖον κύνα λέγειν, ὅπερ οὐ<note type="apparatus" n="3" target="#p123-2">νομίσῃ scripsi: νομίσει libri</note>
-                <lb n="4" xml:id="p123-3"/>διενοήθη· τὸν ἀστρῷον γὰρ ἠβούλετο εἰπεῖν. δόξει δὲ ψεύδεσθαι λέγων τὸν<note type="apparatus" n="4" target="#p123-3">ἐβούλετο TV δὲ om. K</note>
-                <lb n="5" xml:id="p123-4"/>Αἴαντα νενικηκέναι τὸν Ἕκτορα· οἰήσεται γάρ τις αὐτὸν τὸν Ὀιλέως λέγειν<note type="apparatus" n="5" target="#p123-4">νενικηκέναι K alt. τὸν om. K</note>
-                <lb n="6" xml:id="p123-5"/>καὶ ψεύστην αὐτὸν προσαγορεύσει. διαφθερεῖ δὲ τὸ κοινωνικόν, λέγω δὲ<note type="apparatus" n="6" target="#p123-5">διαφθείρει KT</note>
-                <lb n="7" xml:id="p123-6"/>τὸν λόγον καθ’ ὃν μόνοι κοινωνοῦμεν (οὔτε γὰρ αἱ κάτω οὐσίαι οὔτε αἱ<note type="apparatus" n="7" target="#p123-6">καθ’ ὃν] καθὸ KT μόνον T</note><note type="apparatus" n="7-8" target="#p123-6 #p123-7">οὔτε γὰρ— κοινωνοῦσιν om. V</note>
-                <lb n="8" xml:id="p123-7"/>ὑπέρτεραι κατὰ τοῦτον κοινωνοῦσιν, αἱ μὲν διὰ τὸ μὴ δύνασθαι, λέγω δὲ<note type="apparatus" n="8" target="#p123-7">τοῦτον Paris. 2089: τοῦτο KT</note><note type="apparatus" n="8-9" target="#p123-7 #p123-8">αἱ eras. V (bis)</note><note type="apparatus" n="8" target="#p123-7">δὲ (post λέγω) om. V</note>
-                <lb n="9" xml:id="p123-8"/>τὰ ἄλογα, αἱ δὲ διὰ τὸ μὴ δέεσθαι, λέγω δὲ τὰ θεῖα)· ὅταν γὰρ περὶ<note type="apparatus" n="9" target="#p123-8">post θεῖα add. καὶ διαφθείρει τὸ κοινωνικόν TV</note><note type="apparatus" n="9-10" target="#p123-8 #p123-9">ὅταν γὰρ π. ὁμ. λέγῃ] ὅτι π. ὁμ. λέγων TV</note>
-                <lb n="10" xml:id="p123-9"/>ὁμωνύμων λέγῃ τις ἑτέρου μὴ νοοῦντος περὶ ποίου σημαινομένου λέγει,
-                <lb n="11" xml:id="p123-10"/>διαφθαρήσεται τὸ κοινωνικόν· πῶς γὰρ κοινωνία τοῦ ἔνδον γενήσεται ἀσαφείας<note type="apparatus" n="11" target="#p123-10">τοῦ ἔνδον] an τῶν ἀνθρώπων ?</note>
-                <lb n="12" xml:id="p123-11"/>ἐπικρατούσης τῶν λεγομένων; ὥσπερ γὰρ οὐκ ἔστι συμβαλεῖν Χαλδαίους<note type="apparatus" n="12" target="#p123-11">ὥσπερ—Τελαμῶνος (18) eicias γὰρ om. T συμβαλλεῖν V</note>
-                <lb n="13" xml:id="p123-12"/>Αἰγυπτίοις μετὰ σαφηνείας τῶν λεγομένων, οὕτως οὐδὲ τοὺς περὶ
-                <lb n="14" xml:id="p123-13"/>ὁμωνύμων φθεγγομένους, καὶ εἰ δόξομεν ἀληθεύειν. ὀφείλομεν τοίνυν διαστείλασθαι<note type="apparatus" n="14" target="#p123-13">καὶ εἰ eras. K δοξάσομεν (in ras.) K τοίνυν om. TV</note>
-                <lb n="15" xml:id="p123-14"/>τὰ ὁμώνυμα πρὸς ἀναίρεσιν τῆς ἀμφιβολίας· δόξεις γὰρ ἀληθεύειν<note type="apparatus" n="15" target="#p123-14">δόξεις scripsi: δόξει libri</note>
-                <lb n="16" xml:id="p123-15"/>λέγων στρατεύσασθαι ἐπὶ Ἴλιον τὸν Αἴαντα (ἑκάτερος γὰρ ἐστράτευσεν),<note type="apparatus" n="16" target="#p123-15">στρατεύσεσθαι K</note>
-                <lb n="17" xml:id="p123-16"/>ἀμφιβολίαν δὲ ἐπιθήσεις τοῖς λεγομένοις· ἄδηλον γὰρ εἰ τὸν Ὀιλέως<note type="apparatus" n="17" target="#p123-16">δὲ om. V ἐπιθήσει K</note>
-                <lb n="18" xml:id="p123-17"/>βούλει εἰπεῖν ἢ τὸν Τελαμῶνος.<note type="apparatus" n="18" target="#p123-17">βούλεται K</note>
-                <lb n="19" xml:id="p123-18"/>Τούτῳ οὖν τῷ λόγῳ παρακολουθῶν Πορφύριος τὴν ὁμωνυμίαν βούλεται
-                <lb n="20" xml:id="p123-19"/>διαστείλασθαι (ὁμώνυμος γὰρ φωνὴ λέγεται τὸ γένος)· λέγει γὰρ περὶ ποίου<note type="apparatus" n="20" target="#p123-19">pr. γὰρ Paris. 2089: δὲ KTV post λέγει γὰρ desiderantur ποσαχῶς λαμβάνεται τὸ γένος καὶ</note>
-                <lb n="21" xml:id="p123-20"/>σημαινομένου λέγει, καὶ εἶθ’ οὕτως τὴν τούτου διδασκαλίαν ἐπάγει. καί φησιν<note type="apparatus" n="21" target="#p123-20">λέγει om. K: λέγει καὶ om. T τούτου] τούτων K</note>
-                <lb n="22" xml:id="p123-21"/>ὅτι πρῶτον γένος ἐστὶ τὸ ἀφ’ ἑνὸς παρονομασθὲν καὶ προελθόν, οἷον ἀπὸ
-                <lb n="23" xml:id="p123-22"/>ἑνὸς τοῦ Ἡρακλέους οἱ Ἡρακλεῖδαι παρωνομάσθησαν καὶ προῆλθον ἐκ τοῦ<note type="apparatus" n="23-24" target="#p123-22 #p123-23">οἱ Ἡρακλεῖδαι—Ἡρακλέους om. V</note><note type="apparatus" n="23" target="#p123-22">οἷ] ὅτι K</note>
-                <lb n="24" xml:id="p123-23"/>Ἡρακλέους. καλῶς δὲ πρόσκειται τὸ προελθόν· ἔστι γάρ τινα ἀφ’ ἑνὸς<note type="apparatus" n="24" target="#p123-23">πρόκειται K¹T προελθόν] προῆλθον V</note>
-                <lb n="25" xml:id="p123-24"/>παρονομασθέντα καὶ μὴ καλούμενα γένη, καθὸ οὐ προῆλθον ἐξ αὐτοῦ, οἷον
-                <lb n="26" xml:id="p123-25"/>ἐκ τοῦ Πυθαγόρα παρωνομάσθησάν τινες Πυθαγόρειοι, γένος δὲ τὸ τοιοῦτον
-                <lb n="27" xml:id="p123-26"/>οὐκ ἔστι, καθὸ οὐ προῆλθεν ἐξ αὐτοῦ. ἔχει δὲ τὸ τοιοῦτον γένος τρεῖς
-                <lb n="28" xml:id="p123-27"/>σχέσεις· τὴν μὲν μίαν τὴν ἀπὸ τοῦ Ἡρακλέους πρὸς τὸ ἐξ αὐτοῦ πλῆθος,<note type="apparatus" n="28" target="#p123-27">τοῦ om. KV</note>
-                <lb n="29" xml:id="p123-28"/>τὴν δὲ ἑτέραν τὴν ἀπὸ τοῦ πλήθους πρὸς τὸν Ἡρακλέα, καὶ τὴν ἄλλην<note type="apparatus" n="29" target="#p123-28">τὴν (post ἑτέραν) Paris. 2089: om. KTV</note>
-                <lb n="30" xml:id="p123-29"/>ἣν ἔχει τὸ πλῆθος πρὸς ἑαυτούς. δεύτερον δὲ γένος ἐστὶν ἡ ἑκάστου τῆς<note type="apparatus" n="30" target="#p123-29">δὲ γένος om. K: δὲ om. T</note>
-              </p>
-              <pb n="124" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n479.jpg"/>
-              <p>
-                <lb n="1" xml:id="p124-0"/>γενέσεως ἀρχὴ οἷον ἡ πατρίς. ἀλλὰ τὸ τοιοῦτον γένος διττόν, τὸ μὲν<note type="apparatus" n="1" target="#p124-0">οἷον ἡ πατρίς eicias ἀλλὰ] ἔστι δὲ K γένος (post τοιοῦτον) om. V</note><note type="apparatus" n="1-2" target="#p124-0 #p124-1">τὸ μὲν ἔμψυχον—διττόν post πόρρω (3) transp. V</note><note type="apparatus" n="1" target="#p124-0">καὶ τὸ μὲν V</note>
-                <lb n="2" xml:id="p124-1"/>ἔμψυχον τὸ δὲ ἄψυχον. καὶ ἑκάτερον πάλιν διττόν· τὸ μὲν γὰρ προσεχές<note type="apparatus" n="2" target="#p124-1">καὶ ἑκάτερον] ἑκάτερον δὲ K πάλιν] τούτων KT γὰρ om. K</note>
-                <lb n="3" xml:id="p124-2"/>ἐστι τὸ δὲ πόρρω. ἐπὶ ἑνὸς δὲ παραδείγματος σαφηνίσωμεν τὰ προειρημένα.<note type="apparatus" n="3" target="#p124-2">σαφηνίσομεν KV</note>
-                <lb n="4" xml:id="p124-3"/>ὁ Ἀχιλλεὺς ἄψυχον καὶ προσεχὲς ἔχει τὸ γένος ἀπὸ πατρίδος,<note type="apparatus" n="4" target="#p124-3">ἀχιλεὺς T</note>
-                <lb n="5" xml:id="p124-4"/>ὅταν εἴπῃς αὐτὸν Φθιώτην, ἄψυχον δὲ πόρρω, ὅταν εἴπῃς αὐτὸν Θετταλόν,
-                <lb n="6" xml:id="p124-5"/>ἔμψυχον δὲ προσεχές, ὅταν εἴπῃς αὐτὸν ἀπὸ τοῦ Πηλέως, ἔμψυχον δὲ<note type="apparatus" n="6" target="#p124-5">τοῦ (ante Πηλέως) om. T</note>
-                <lb n="7" xml:id="p124-6"/>πόρρω, ὅταν εἴπῃς αὐτὸν ἀπὸ τοῦ Αἰακοῦ. καὶ διὰ τί τὸν πατέρα γένος<note type="apparatus" n="7" target="#p124-6">αὐτὸν om. V</note>
-                <lb n="8" xml:id="p124-7"/>λέγομεν; δικαίως, <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="179v"/> εἴ γε αὐτὸν γονέα καλοῦμεν ἀφ’ οὗ ἡ γονὴ καὶ τὸ<note type="apparatus" n="8-9" target="#p124-7 #p124-8">τὸ γένος post οὐκ ἔχει τις transponas</note>
-                <lb n="9" xml:id="p124-8"/>γένος. εἰκὸς δέ τινας εἰπεῖν διὰ τί καὶ ἀπὸ τῆς μητρὸς οὐκ ἔχει τις.<note type="apparatus" n="9" target="#p124-8">ante διὰ add. καὶ T</note>
-                <lb n="10" xml:id="p124-9"/>καί φαμεν ὅτι ἀπὸ τοῦ τιμιωτέρου μᾶλλον ἔοικε τὸ γένος προέρχεσθαι,
-                <lb n="11" xml:id="p124-10"/>τιμιώτερος δὲ τῆς μητρὸς ὁ πατήρ. ἴσως δὲ πάλιν εἴποι τις διὰ τί καὶ<note type="apparatus" n="11" target="#p124-10">εἴπῃ V</note>
-                <lb n="12" xml:id="p124-11"/>τὴν πατρίδα γένος λέγομεν. πρὸς ὃν λέξομεν ὅτι εὐλόγως, εἴ γε δηλοῖ τὸ
-                <lb n="13" xml:id="p124-12"/>ὄνομα ἀπὸ τοῦ πατρὸς παραχθέν· εἰ γάρ φαμεν τὸν πατέρα γένος, παρωνομάσθη<note type="apparatus" n="13" target="#p124-12">ἀπὸ om. K</note>
-                <lb n="14" xml:id="p124-13"/>δὲ ἀπ’ αὐτοῦ ἡ πατρίς, διὰ τί καὶ ἡ πατρὶς μὴ λεχθείη γένος;<note type="apparatus" n="14-15" target="#p124-13 #p124-14">διὰ τί—ἡ πατρὶς τοῦ πατρός] γένος ἄρα καὶ αὐτὴ K</note><note type="apparatus" n="14" target="#p124-13">μὴ post τί transp. T</note>
-                <lb n="15" xml:id="p124-14"/>μὴ νομίσῃς δὲ ὅτι ἔλαττον γένος ἐστὶ ἡ πατρὶς τοῦ πατρός, ἐπειδὴ ἀπὸ<note type="apparatus" n="15" target="#p124-14">τοῦ πατρὸς ἡ πατρίς colloc. T</note>
-                <lb n="16" xml:id="p124-15"/>τοῦ πατρὸς ὠνομάσθη· εἰ γὰρ καὶ ἀπ’ αὐτοῦ παρήχθη, ἀλλ’ οὖν γε κρεῖττόν<note type="apparatus" n="16" target="#p124-15">αὐτοῦ γε K παρήχθη] παρηνέχθη V</note>
-                <lb n="17" xml:id="p124-16"/>ἐστι γένος τοῦ πατρός· αὕτη γάρ ἐστιν ἡ χρηστὰ ἤθη καὶ εὐσεβεῖς νόμους
-                <lb n="18" xml:id="p124-17"/>ἡμᾶς διδάσκουσα. ἀμέλει οἱ σωματέμποροι οὐκ ἀπὸ τῶν τυχουσῶν χωρῶν<note type="apparatus" n="18" target="#p124-17">ἡμᾶς ex ὑμᾶς corr. T</note>
-                <lb n="19" xml:id="p124-18"/>ποιοῦνται τὴν πραγματείαν· πρῶτον γὰρ ἐξετάζουσι τὰς χώρας τῶν σωμάτων
-                <lb n="20" xml:id="p124-19"/>οἷαί εἰσιν, οἰόμενοι αὐτὰς ἀσφαλὲς εἶναι κριτήριον ἠθῶν τε καὶ νόμων. δηλοῖ
-                <lb n="21" xml:id="p124-20"/>δὲ καὶ αὐτὸς ὁ ποιητὴς προτιμᾶσθαι τῶν γονέων τὰς χώρας, πανταχοῦ προτάττων<note type="apparatus" n="21" target="#p124-20">γονέων] γενῶν V χώρας] πατρίδας K</note>
-                <lb n="22" xml:id="p124-21"/>τῶν γονέων τὰς πατρίδας καὶ πάντων πραγμάτων γλυκυτέρας εἶναι διδάσκων·<note type="apparatus" n="22" target="#p124-21">τῶν γον. τὰς πατρ.] ἐκείνων αὐτὰς K</note>
-                <lb n="23" xml:id="p124-22"/>τίς πόθεν εἶς ἀνδρῶν; πόθι τοι πόλις ἠδὲ τοκῆες;<note type="apparatus" n="23" target="#p124-22">τίς πόθεν ..] Hom. α 170 alias εἷς] ἧς KT</note>
-                <lb n="24" xml:id="p124-23"/>ὡς οὐδὲν γλύκιον ἧς πατρίδος οὐδὲ τοκήων.<note type="apparatus" n="24" target="#p124-23">ὡς οὐδὲν ..] Hom. ι 34 ἧς] ἔης K: ἐστι T</note>
-                <lb n="25" xml:id="p124-24"/>αὐτὰρ Ὀδυσσεύς,<note type="apparatus" n="25" target="#p124-24">αὐτὰρ Ὀδ.] Hom. α 57</note>
-                <lb n="26" xml:id="p124-25"/>ἱέμενος καὶ καπνὸν ἀποθρώσκοντα νοῆσαι<note type="apparatus" n="26" target="#p124-25">καὶ om. T ἀναθρώσκ. KT</note>
-                <lb n="27" xml:id="p124-26"/>ἧς γαίης, θανέειν ἱμείρεται.
-                <lb n="28" xml:id="p124-27"/>τρίτον δὲ γένος λέγεται τὸ κατὰ φιλοσοφίαν ἐπὶ πολλὰ ἐξαπλούμενον ὥσπερ
-                <lb n="29" xml:id="p124-28"/>τὸ ζῷον· τοῦτο γὰρ ἐξαπλοῦται ἐπὶ πολλά· διήκει γὰρ ἐπὶ ἄνθρωπον
-                <lb n="30" xml:id="p124-29"/>καὶ κύνα καὶ ἄλλα. ἔοικε δὲ τοῦτο τοῖς δύο τοῖς προηγουμένοις. καὶ τῷ
-                <lb n="31" xml:id="p124-30"/>μὲν λέγοντι ‘τὸ ἀφ’ ἑνὸς παρονομασθὲν καὶ προελθόν’ ἔοικε, καθὸ πολλὰ<note type="apparatus" n="31" target="#p124-30">τὸ—προελθὸν Paris. 2089: τοῦ (ἀπὸ τοῦ V) ἀφ’ ἑνὸς παρωνομάσθαι καὶ προελθεῖν KTV (cf. p. 123,22 125,2)</note>
-                <lb n="32" xml:id="p124-31"/>περιέχει ἐν ἑαυτῷ· ὥσπερ γὰρ ὁ Ἡρακλῆς ἅπαν τὸ ὑπ’ αὐτὸν γένος περιέχει,<note type="apparatus" n="32" target="#p124-31">ἑαυτῷ] αὐτῶ V</note>
-              </p>
-              <pb n="125" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n480.jpg"/>
-              <p>
-                <lb n="1" xml:id="p125-0"/>οὕτω καὶ τὸ ζῷον πάντα τὰ ὑπ’ αὐτὸ περιέχει. τῷ δὲ λέγοντι
-                <lb n="2" xml:id="p125-1"/>‘ἡ ἑκάστου τῆς γενέσεως ἀρχή’ ἔοικεν, ὅτι ὥσπερ ὁ πατὴρ ἀρχή ἐστι τοῦ
-                <lb n="3" xml:id="p125-2"/>γένους ὁμοίως δὲ καὶ ἡ πατρίς, οὕτω καὶ τὸ ζῷον ἀρχή ἐστι τῶν ὑπ’ αὐτό.
-                <lb n="4" xml:id="p125-3"/>Ἓν δὲ λοιπὸν ζητήσαντες ἐπ’ αὐτῷ καταπαύσομεν τὴν παροῦσαν θεωρίαν·<note type="apparatus" n="4" target="#p125-3">ζητοῦντες V αὐτὸ KT</note>
-                <lb n="5" xml:id="p125-4"/>καταβοῶσί τινες Πορφυρίου λέγοντες ὅτι οὐκ ἐπεξῆλθε πᾶσι τοῖς
-                <lb n="6" xml:id="p125-5"/>γένεσι· παρῆκε γὰρ τὰ πέντε γένη τοῦ Πλάτωνος· φησὶ γὰρ ὁ Πλάτων πέντε<note type="apparatus" n="6" target="#p125-5">τοῦ om. KT φησὶ γὰρ ὁ Πλάτων] cf. Sophist. c. 40 p. 254 D.E</note>
-                <lb n="7" xml:id="p125-6"/>γένη εἶναι πάντων τῶν ὄντων, οὐσίαν ταυτότητα ἑτερότητα κίνησιν στάσιν.<note type="apparatus" n="7" target="#p125-6">εἶναι γένη colloc. V</note>
-                <lb n="8" xml:id="p125-7"/>καὶ οὐσίαν μὲν ἔλεγε τὴν ὕπαρξιν ἑνὸς ἑκάστου· ἔλεγε γάρ· εἰ ὄντα ἔστι,<note type="apparatus" n="8" target="#p125-7">pr. ἔλεγε] λέγει V</note><note type="apparatus" n="8-9" target="#p125-7 #p125-8">ἑνὸς—ὕπαρξιν om. V</note>
-                <lb n="9" xml:id="p125-8"/>πάντως ἔχει καὶ ὕπαρξιν. ἐπειδὴ οὖν ἐν πολλοῖς ἐστιν ἡ ὕπαρξις, ἔλεγεν<note type="apparatus" n="9" target="#p125-8">ἔχουσι T τὴν ὕπαρξιν K ἡ om. T</note>
-                <lb n="10" xml:id="p125-9"/>αὐτὴν γένος. ταυτότητα δὲ καὶ ἑτερότητα ἔλεγε τὴν κοινωνίαν καὶ τὴν<note type="apparatus" n="10" target="#p125-9">τὴν (ante διαφορὰν) om. V</note>
-                <lb n="11" xml:id="p125-10"/>διαφορὰν ἑνὸς ἑκάστου· ἔλεγε γὰρ πάντα τὰ ὄντα κατά τι πρὸς ἄλληλα
-                <lb n="12" xml:id="p125-11"/>κοινωνεῖν καὶ κατά τι διαφέρειν· ἀδύνατον γὰρ πάντῃ τὰ πάντα κοινωνεῖν<note type="apparatus" n="12" target="#p125-11">καὶ κατά τι—κοινωνεῖν om. V</note>
-                <lb n="13" xml:id="p125-12"/>ἢ πάντῃ διαφέρειν. τὴν μὲν οὖν ταυτότητα κοινωνίαν ἔλεγε τὴν δὲ ἑτερότητα<note type="apparatus" n="13" target="#p125-12">τὴν δὲ ἑτερότητα—πάντα γὰρ (15) in mrg. suppl. T</note>
-                <lb n="14" xml:id="p125-13"/>διαφοράν. ἐπειδὴ οὖν ἐν πολλοῖς ἐστι <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="180r"/> κοινωνία καὶ διαφορά, γένη
-                <lb n="15" xml:id="p125-14"/>αὐτὰ ὠνόμαζε. κίνησιν δὲ τὴν ἐνέργειαν ἔλεγε· πάντα γὰρ τὰ ὄντα ἀπὸ<note type="apparatus" n="15" target="#p125-14">ὠνόμαζη V</note>
-                <lb n="16" xml:id="p125-15"/>τῆς φύσεως ἐδημιουργήθη. εἰ οὖν μηδὲν μάτην ἡ φύσις ἐδημιούργησε,<note type="apparatus" n="16" target="#p125-15">οὐδὲν K</note>
-                <lb n="17" xml:id="p125-16"/>δῆλον ὅτι πάντα τὰ ὄντα ἔχει ἐνέργειάν τινα. ταύτην οὖν τὴν ἐν πᾶσιν
-                <lb n="18" xml:id="p125-17"/>ὑπάρχουσαν ἐνέργειαν ἐκάλει κίνησιν. στάσιν δὲ ἔλεγε τὴν ἠρεμίαν· ἔλεγε<note type="apparatus" n="18" target="#p125-17">καλεῖ V κίνησιν om. V</note>
-                <lb n="19" xml:id="p125-18"/>γὰρ ὅτι ὅπου ἐστὶν ἐνέργεια, πάντως ἐστὶν ἐκεῖ καὶ ἠρεμία· ἀδύνατον γὰρ<note type="apparatus" n="19" target="#p125-18">ὅτι om. KT alt. ἐστὶν om. K</note>
-                <lb n="20" xml:id="p125-19"/>ἐστὶν ἀεὶ καὶ ὡσαύτως ἐνεργεῖν τινα, ἀλλὰ μὴν καὶ τὰ θεῖα, ἅπερ φαμὲν<note type="apparatus" n="20" target="#p125-19">ἀεὶ καὶ om. KT post μὴν add. εὖγε τῆς τῶν φιλοσόφων φρονήσεως V</note>
-                <lb n="21" xml:id="p125-20"/>ἀεὶ ἐνεργεῖν, ἐν τῷ ἀεὶ ἐνεργεῖν ἔχει καί τινα ἠρεμίαν· τὸ γὰρ ἀεὶ ἐν τῷ<note type="apparatus" n="21" target="#p125-20">ἐν τῷ ἀεὶ ἐνεργεῖν om. K</note>
-                <lb n="22" xml:id="p125-21"/>αὐτῷ ἐνεργεῖν στάσιν καὶ μονήν τινα δηλοῖ. καὶ ὁ πόλος ὁ ἀεὶ κινούμενος<note type="apparatus" n="22" target="#p125-21">ὁ (post πόλος) om. T</note>
-                <lb n="23" xml:id="p125-22"/>ἐν τῇ ἀεικινησίᾳ μονήν τινα ἔχει. ταῦτα οὖν, φασί, παρῆκεν ὁ Πορφύριος.
-                <lb n="24" xml:id="p125-23"/>οὐ μόνον δὲ ταῦτα, ἀλλὰ καὶ ἕτερά τινα· λέγουσι γὰρ ὅτι ἐν τοῖς Φυσικοῖς<note type="apparatus" n="24" target="#p125-23">ἐν τοῖς φυσικοῖς] cf. A 6 p. 189 a 11 sq.</note>
-                <lb n="25" xml:id="p125-24"/>φησιν ὁ Ἀριστοτέλης γένος εἶναι τὴν ὕλην, τούτου δὲ οὐκ ἐμνήσθη. ἀλλὰ<note type="apparatus" n="25" target="#p125-24">τοῦτο V</note>
-                <lb n="26" xml:id="p125-25"/>μὴν καὶ τῶν παρὰ τοῖς γραμματικοῖς γενῶν οὐκ ἐμνήσθη, τοῦτ’ ἔστιν<note type="apparatus" n="26" target="#p125-25">τοῖς om. K</note>
-                <lb n="27" xml:id="p125-26"/>ἀρσενικοῦ θηλυκοῦ οὐδετέρου. καὶ λέγομεν ὅτι οὐ καλῶς μέμφονται Πορφυρίῳ<note type="apparatus" n="27" target="#p125-26">καὶ οὐδετέρου K ὅτι om. K οὐ καλῶς] οὐκ ἄλλως V¹</note><note type="apparatus" n="27-28" target="#p125-26 #p125-27">πορφυρίου ἐάσαντος TV</note>
-                <lb n="28" xml:id="p125-27"/>ἐάσαντι τὰ τοιαῦτα· οὔτε γὰρ προέκειτο αὐτῷ θεολογῆσαι, ἵνα μνησθῇ
-                <lb n="29" xml:id="p125-28"/>τῶν πέντε γενῶν Πλάτωνος (καὶ γὰρ Πλάτων θεολογῆσαι βουλόμενος τούτων
-                <lb n="30" xml:id="p125-29"/>ἐμνήσθη), ἀλλὰ μὴν οὔτε φυσιολογῆσαι αὐτῷ προέκειτο, ἵνα μνησθῇ<note type="apparatus" n="30" target="#p125-29">ἐμνήσατο KT an οὐδὲ ?</note>
-                <lb n="31" xml:id="p125-30"/>τοῦ γένους τῆς ὕλης. διαλεκτικώτερον οὖν βουλόμενος διαλαβεῖν μᾶλλον
-                <lb n="32" xml:id="p125-31"/>τοῖς λεχθεῖσιν ἠρκέσθη διαχωρίζων τὰ κατὰ συνήθειαν τῶν κατὰ φιλοσοφίαν.
-                <lb n="33" xml:id="p125-32"/>τί δὲ εἶχε τῶν παρὰ τοῖς γραμματικοῖς μνησθῆναι, οἷς αἱ φωναὶ φίλαι
-              </p>
-              <pb n="126" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n481.jpg"/>
-              <p>
-                <lb n="1" xml:id="p126-0"/>καθεστήκασι μόναι, οὐδαμῶς δὲ τὰ σημαινόμενα; παρ’ οἷς ἔστιν εὑρεῖν<note type="apparatus" n="1" target="#p126-0">μόναι om. V</note>
-                <lb n="2" xml:id="p126-1"/>οὐδέτερα καὶ ἀρρενικὰ καὶ θηλυκὰ ἔμψυχά τε καὶ ἄψυχα, ἀλλὰ μὴν καὶ<note type="apparatus" n="2" target="#p126-1">οὐδέτερά τε KT καὶ (ante ἀρρενικὰ) om. K ἔμψυχά (τε καὶ ἄψυχα om.) post οὐδέτερα transp. V</note>
-                <lb n="3" xml:id="p126-2"/>ἀρρενικὰ καὶ θηλυκὰ μόνον, μόνον ἀρρενικὰ ὥσπερ τὸ ἀετὸς καὶ μόνον<note type="apparatus" n="3" target="#p126-2">θηλυκὰ μόνον καὶ ἀρρ. colloc. T: θηλ. καὶ ἀρ. μόνον V alt. μόνον om. KV ἀρρενικὰ (post μόνον) om. T</note><note type="apparatus" n="3-4" target="#p126-2 #p126-3">καὶ μόνον καὶ θηλ. ὥσπερ τὸ χελ. K: καὶ ὥσπερ τὸ χελ. θηλυκόν (μόνον om.) T</note>
-                <lb n="4" xml:id="p126-3"/>θηλυκὰ ὥσπερ τὸ χελιδών, ἅτινα ἐπίκοινα καλοῦσι. δικαίως ἄρα καὶ τῶν
-                <lb n="5" xml:id="p126-4"/>τοιούτων ὁ φιλόσοφος οὐκ ἐμνήσατο. ἐφ’ οἷς ἡ παροῦσα θεωρία πληρούσθω.<note type="apparatus" n="5" target="#p126-4">ἐμνήσθη T ἐφ’ οἷς] ἐπὶ τούτοις T παροῦσα om. V πληρούσθω om. V</note>
-              </p>
-            </div>
+            <head><lb n="19" xml:id="p121-18"/>Πρᾶξις θʹ.<note type="apparatus" n="19" target="#p121-18">πρᾶξις θʹ om. T</note></head>
+            <milestone unit="topic" n="Περὶ γένους"/>
+            <p>
+              <lb n="20" xml:id="p121-19"/>Περὶ γένους.<note type="apparatus" n="20" target="#p121-19">tit. περὶ γένους om. KT</note>
+              <lb n="21" xml:id="p121-20"/>Μετὰ τὰ διττὰ προοίμια τοῦ τε φιλοσόφου καὶ ἡμῶν σὺν εὐμενείᾳ<note type="apparatus" n="21" target="#p121-20">ἡμῶν] τοῦ ἡμετέρου TV</note>
+              <lb n="22" xml:id="p121-21"/>τοῦ κρείττονος ἐπ’ αὐτοὺς τοὺς ἀγῶνας τῆς λέξεως χωρήσωμεν ἔχοντες
+              <lb n="23" xml:id="p121-22"/>πάντων προηγουμένην τὴν τοῦ γένους διδασκαλίαν. ζητητέον δὲ διὰ τί τὸ <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="178v"/><note type="apparatus" n="23" target="#p121-22">δὲ om. K διὰ om. K</note>
+              <lb n="24" xml:id="p121-23"/>γένος τῶν πέντε φωνῶν προετάγη. τινὲς γοῦν ὑπὲρ τούτου ἀπολογούμενοί<note type="apparatus" n="24" target="#p121-23">γοῦν] δὲ V: om. K ὑπὲρ] περὶ V</note>
+              <lb n="25" xml:id="p121-24"/>φασιν ὅτι ἐπειδὴ τὸ γένος τίμιόν ἐστι καὶ ἅμα ἑαυτῷ συνεισφέρει τὰς<note type="apparatus" n="25" target="#p121-24">an τιμιώτερον ? ἑαυτῷ] αὐτῶ TV</note>
+              <lb n="26" xml:id="p121-25"/>ἄλλας φωνάς· λέγων γὰρ γένος συνεισφέρεις τὸ εἶδος (τὸ γὰρ γένος εἴδους<note type="apparatus" n="26" target="#p121-25">τὸ (ante εἶδος) om. TV</note>
+              <lb n="27" xml:id="p121-26"/>ἐστὶ γένος), ὅπου δὲ γένος καὶ εἶδος, ἐκεῖ πάντως ἐστὶ καὶ διαφορά (τὸ<note type="apparatus" n="27" target="#p121-26">ἐκεῖ post πάντως colloc. KT</note>
+            </p>
+            <pb n="122" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n477.jpg"/>
+            <p>
+              <lb n="1" xml:id="p122-0"/>γὰρ εἶδος ἀπὸ γένους τέμνεται διὰ μέσου διαφορᾶς δίκην πρίονος ἐπεχούσης),
+              <lb n="2" xml:id="p122-1"/>ὅπου δὲ εἶδος, ἐκεῖ καὶ ἴδιον (τὸ γὰρ ἴδιον ἐν τοῖς εἴδεσι θεωρεῖται, ὡς
+              <lb n="3" xml:id="p122-2"/>τὸ γελαστικὸν ἐν τῷ ἀνθρώπῳ, τὸ χρεμετιστικὸν ἐν τῷ ἵππῳ), ἀλλὰ μὴν
+              <lb n="4" xml:id="p122-3"/>καὶ συμβεβηκός· τὸ γὰρ συμβεβηκὸς ἐν τοῖς ἀτόμοις θεωρεῖται καὶ τὰ<note type="apparatus" n="4-5" target="#p122-3 #p122-4">καὶ τὰ — διακρ.] καὶ ἄτομα θεωρεῖται τουτέστι διακρίνει V</note>
+              <lb n="5" xml:id="p122-4"/>ἄτομα διακρίνει· οὐσίᾳ γὰρ οὐ διακρίνεται τὰ ἄτομα, ἀλλὰ συμβεβηκόσιν·<note type="apparatus" n="5" target="#p122-4">γὰρ Paris. 2089: δὲ KTV τοῖς ἀτόμοις K</note>
+              <lb n="6" xml:id="p122-5"/>οὐ γὰρ διαφέρει ὁ Σωκράτης Πλάτωνος, καθὸ ἄνθρωποί εἰσιν, ἀλλὰ καθὸ
+              <lb n="7" xml:id="p122-6"/>ὁ μὲν φαλακρὸς ὁ δὲ εὔθριξ, ὁ μὲν προκοίλιος ὁ δὲ ἰσχνός· τὰ οὖν ἄτομα<note type="apparatus" n="7" target="#p122-6">ὁ μὲν εὐθριξ ὁ δὲ προκοίλιος TV</note>
+              <lb n="8" xml:id="p122-7"/>ὑπὸ τὸ εἶδος ἀνάγεται, ὧν ἐστι τὰ συμβεβηκότα. ὁ τοιοῦτος δὲ λόγος<note type="apparatus" n="8" target="#p122-7">ἀνάγεται] κατηγορεῖται V</note>
+              <lb n="9" xml:id="p122-8"/>συνηγορεῖ καὶ τὸ εἶδος τῶν ἄλλων φωνῶν προτάττεσθαι· δύναμαι γὰρ λέγειν<note type="apparatus" n="9" target="#p122-8">δύναμαι scripsi: δύναται KTV</note>
+              <lb n="10" xml:id="p122-9"/>ὅτι καὶ τὸ εἶδος συνεισφέρει τὰς ἄλλας τέσσαρας φωνάς· ὅπου γὰρ εἶδος, ἐκεῖ
+              <lb n="11" xml:id="p122-10"/>πάντως καὶ γένος (τὸ γὰρ εἶδος γένους ἐστὶν εἶδος), ὅπου δὲ γένος καὶ<note type="apparatus" n="11" target="#p122-10">τὸ γὰρ — ἐστὶν εἶδος om. KT</note><note type="apparatus" n="11-12" target="#p122-10 #p122-11">ἐκεῖ καὶ εἶδος colloc. K</note>
+              <lb n="12" xml:id="p122-11"/>εἶδος, ἐκεῖ καὶ διαφορά. ἐν δὲ τοῖς εἴδεσίν ἐστι καὶ τὸ ἴδιον, ὡς ἐδείξαμεν.<note type="apparatus" n="12" target="#p122-11">καὶ (ante διαφ.) om. V ἐστι (post εἴδεσιν) om. KT ὡς ἐδείξ. καὶ τὸ ἴδ. colloc. T ἐδείξ.] ν. 2</note>
+              <lb n="13" xml:id="p122-12"/>ἀλλὰ μὴν καὶ ἐν τοῖς ἀτόμοις ἐστὶ τὰ συμβεβηκότα, ὧν κατηγορεῖται τὸ
+              <lb n="14" xml:id="p122-13"/>εἶδος. τί δὲ λέγω ταῦτα ἐπὶ τοῦ εἴδους; τῷ προκειμένῳ λόγῳ προταχθήσεται<note type="apparatus" n="14" target="#p122-13">ἐπὶ τοῦ εἴδους om. KT</note><note type="apparatus" n="14-15" target="#p122-13 #p122-14">προταχθ.] ταχθήσεται V</note>
+              <lb n="15" xml:id="p122-14"/>ἡ ὑστέρα φωνὴ ἡ κινδυνεύουσα μὴ εἶναι διὰ τὴν εὐτέλειαν, λέγω δὲ
+              <lb n="16" xml:id="p122-15"/>τὸ συμβεβηκός· αὕτη γὰρ καὶ τὰς ἄλλας τέσσαρας συνεισφέρει· λέγομεν
+              <lb n="17" xml:id="p122-16"/>γὰρ τὰ συμβεβηκότα τῶν ἀτόμων τὴν διάκρισιν ποιεῖσθαι, τὰ δὲ ἄτομα
+              <lb n="18" xml:id="p122-17"/>συνεισφέρει τὸ εἶδος (τῶν γὰρ ἀτόμων κατηγορεῖται τὸ εἶδος), ὅπου δὲ
+              <lb n="19" xml:id="p122-18"/>γένος καὶ εἶδος, ἐκεῖ καὶ διαφορὰ ἀναμφιβόλως, τὸ δὲ ἴδιον ἐν τοῖς εἴδεσιν<note type="apparatus" n="19" target="#p122-18">τὸ δὲ] καὶ τὸ KT</note>
+              <lb n="20" xml:id="p122-19"/>ὑπάρχει. ὥστε οὖν ὑπόψυχρός ἐστιν ὁ τοιοῦτος λόγος· οὐ γὰρ κατὰ τοῦτον<note type="apparatus" n="20" target="#p122-19">ἐστὶν om. K</note>
+              <lb n="21" xml:id="p122-20"/>τὸν λόγον προετάγη τὸ γένος, ἀλλὰ καθ’ ἕτερον. ποῖον δὲ τοῦτον λέξομεν;<note type="apparatus" n="21" target="#p122-20">an λέξωμεν ?</note>
+              <lb n="22" xml:id="p122-21"/>τὸ γένος δικαίως τῶν ἄλλων προετάγη κατ’ ἄμφω φέρον τὰ πρωτεῖα·<note type="apparatus" n="22" target="#p122-21">πρωτεῖα] πρεσβεῖα KT</note>
+              <lb n="23" xml:id="p122-22"/>τίμιον γὰρ καὶ τῶν οὐσιωδῶν ὑπάρχει καὶ τῶν ἐπουσιωδῶν. καὶ τῶν μὲν<note type="apparatus" n="23 et 24" target="#p122-22 #p122-23">an τιμιώτερον ? 23. 24 καὶ τῶν μὲν ἐπουσ. τίμιον ὑπάρχει om. K: τίμιον ὑπάρχει om. T</note>
+              <lb n="24" xml:id="p122-23"/>ἐπουσιωδῶν τίμιον ὑπάρχει ὡς οὐσιῶδες, λέγω δὲ ἰδίου καὶ συμβεβηκότος,
+              <lb n="25" xml:id="p122-24"/>τῶν δὲ οὐσιωδῶν ὡς καθολικώτερον· καθολικώτερον γὰρ τὸ γένος τῆς τε<note type="apparatus" n="25" target="#p122-24">τε om. V</note>
+              <lb n="26" xml:id="p122-25"/>διαφορᾶς καὶ τοῦ εἴδους.
+              <lb n="27" xml:id="p122-26"/>Ἐπεὶ οὖν ἐγνώκαμεν οὐ κατὰ ἀδικίαν προτετάχθαι τὸ γένος, φέρε ἐπ’
+              <lb n="28" xml:id="p122-27"/>αὐτὴν τὴν ἐξήγησιν βαδίζωμεν. ἀλλ’ ἐμπόδιον ταύτης τῆς ὁδοῦ πέφυκεν<note type="apparatus" n="28" target="#p122-27">ἐμπόδιον] ἐφόδιον K</note>
+              <lb n="29" xml:id="p122-28"/>Ἀριστοτέλης φάσκων ἐν τοῖς Ἀποδεικτικοῖς δεῖν τὸν περὶ ὁμωνύμων φωνῶν<note type="apparatus" n="29" target="#p122-28">ἐν τοῖς Ἀποδεικτικοῖς] potius in Top. Z 2 p. 139b19 sq.</note>
+              <lb n="30" xml:id="p122-29"/>διαλαμβάνοντα πρὸ τῆς τούτων ἐξηγήσεως τὰ τρία ταῦτα ποιῆσαι· πρῶτον
+              <lb n="31" xml:id="p122-30"/>διαστείλασθαι τὴν ὁμωνυμίαν καὶ εἰπεῖν ποσαχῶς λαμβάνεται ἡ προκειμένη
+              <lb n="32" xml:id="p122-31"/>φωνή, δεύτερον εἰπεῖν περὶ ποίου σημαινομένου ἐστὶν ὁ λόγος, τρίτον τὴν
+              <lb n="33" xml:id="p122-32"/>περὶ τούτου ἐμφανίσαι διδασκαλίαν· τῷ γὰρ μὴ ταῦτα ποιοῦντί φησιν οὐκ<note type="apparatus" n="33" target="#p122-32">φασιν V</note>
+              <lb n="34" xml:id="p122-33"/>ὀλίγα ἄτοπα παρακολουθεῖν· δόξει γὰρ <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="179r"/> καὶ ἀνόητα διαφθέγγεσθαι καὶ<note type="apparatus" n="34" target="#p122-33">γὰρ om. KT</note>
+            </p>
+            <pb n="123" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n478.jpg"/>
+            <p>
+              <lb n="1" xml:id="p123-0"/>ψεύδεσθαι καὶ τὸ κοινωνικὸν διαφθείρειν, καθ’ ὃ χαρακτηρίζεται τὸ ἡμέτερον
+              <lb n="2" xml:id="p123-1"/>εἶδος. δόξει δὲ ἀνοηταίνειν, εἰ εἴπῃ ὅτι εἴωθεν ἡμῖν ὁ κύων νοσήματα<note type="apparatus" n="2" target="#p123-1">ἀνοηταίνειν] ἀνόητα λέγειν KT εἴποι K</note>
+              <lb n="3" xml:id="p123-2"/>προσφέρειν, νομίσῃ δέ τις αὐτὸν τὸν χερσαῖον κύνα λέγειν, ὅπερ οὐ<note type="apparatus" n="3" target="#p123-2">νομίσῃ scripsi: νομίσει libri</note>
+              <lb n="4" xml:id="p123-3"/>διενοήθη· τὸν ἀστρῷον γὰρ ἠβούλετο εἰπεῖν. δόξει δὲ ψεύδεσθαι λέγων τὸν<note type="apparatus" n="4" target="#p123-3">ἐβούλετο TV δὲ om. K</note>
+              <lb n="5" xml:id="p123-4"/>Αἴαντα νενικηκέναι τὸν Ἕκτορα· οἰήσεται γάρ τις αὐτὸν τὸν Ὀιλέως λέγειν<note type="apparatus" n="5" target="#p123-4">νενικηκέναι K alt. τὸν om. K</note>
+              <lb n="6" xml:id="p123-5"/>καὶ ψεύστην αὐτὸν προσαγορεύσει. διαφθερεῖ δὲ τὸ κοινωνικόν, λέγω δὲ<note type="apparatus" n="6" target="#p123-5">διαφθείρει KT</note>
+              <lb n="7" xml:id="p123-6"/>τὸν λόγον καθ’ ὃν μόνοι κοινωνοῦμεν (οὔτε γὰρ αἱ κάτω οὐσίαι οὔτε αἱ<note type="apparatus" n="7" target="#p123-6">καθ’ ὃν] καθὸ KT μόνον T</note><note type="apparatus" n="7-8" target="#p123-6 #p123-7">οὔτε γὰρ— κοινωνοῦσιν om. V</note>
+              <lb n="8" xml:id="p123-7"/>ὑπέρτεραι κατὰ τοῦτον κοινωνοῦσιν, αἱ μὲν διὰ τὸ μὴ δύνασθαι, λέγω δὲ<note type="apparatus" n="8" target="#p123-7">τοῦτον Paris. 2089: τοῦτο KT</note><note type="apparatus" n="8-9" target="#p123-7 #p123-8">αἱ eras. V (bis)</note><note type="apparatus" n="8" target="#p123-7">δὲ (post λέγω) om. V</note>
+              <lb n="9" xml:id="p123-8"/>τὰ ἄλογα, αἱ δὲ διὰ τὸ μὴ δέεσθαι, λέγω δὲ τὰ θεῖα)· ὅταν γὰρ περὶ<note type="apparatus" n="9" target="#p123-8">post θεῖα add. καὶ διαφθείρει τὸ κοινωνικόν TV</note><note type="apparatus" n="9-10" target="#p123-8 #p123-9">ὅταν γὰρ π. ὁμ. λέγῃ] ὅτι π. ὁμ. λέγων TV</note>
+              <lb n="10" xml:id="p123-9"/>ὁμωνύμων λέγῃ τις ἑτέρου μὴ νοοῦντος περὶ ποίου σημαινομένου λέγει,
+              <lb n="11" xml:id="p123-10"/>διαφθαρήσεται τὸ κοινωνικόν· πῶς γὰρ κοινωνία τοῦ ἔνδον γενήσεται ἀσαφείας<note type="apparatus" n="11" target="#p123-10">τοῦ ἔνδον] an τῶν ἀνθρώπων ?</note>
+              <lb n="12" xml:id="p123-11"/>ἐπικρατούσης τῶν λεγομένων; ὥσπερ γὰρ οὐκ ἔστι συμβαλεῖν Χαλδαίους<note type="apparatus" n="12" target="#p123-11">ὥσπερ—Τελαμῶνος (18) eicias γὰρ om. T συμβαλλεῖν V</note>
+              <lb n="13" xml:id="p123-12"/>Αἰγυπτίοις μετὰ σαφηνείας τῶν λεγομένων, οὕτως οὐδὲ τοὺς περὶ
+              <lb n="14" xml:id="p123-13"/>ὁμωνύμων φθεγγομένους, καὶ εἰ δόξομεν ἀληθεύειν. ὀφείλομεν τοίνυν διαστείλασθαι<note type="apparatus" n="14" target="#p123-13">καὶ εἰ eras. K δοξάσομεν (in ras.) K τοίνυν om. TV</note>
+              <lb n="15" xml:id="p123-14"/>τὰ ὁμώνυμα πρὸς ἀναίρεσιν τῆς ἀμφιβολίας· δόξεις γὰρ ἀληθεύειν<note type="apparatus" n="15" target="#p123-14">δόξεις scripsi: δόξει libri</note>
+              <lb n="16" xml:id="p123-15"/>λέγων στρατεύσασθαι ἐπὶ Ἴλιον τὸν Αἴαντα (ἑκάτερος γὰρ ἐστράτευσεν),<note type="apparatus" n="16" target="#p123-15">στρατεύσεσθαι K</note>
+              <lb n="17" xml:id="p123-16"/>ἀμφιβολίαν δὲ ἐπιθήσεις τοῖς λεγομένοις· ἄδηλον γὰρ εἰ τὸν Ὀιλέως<note type="apparatus" n="17" target="#p123-16">δὲ om. V ἐπιθήσει K</note>
+              <lb n="18" xml:id="p123-17"/>βούλει εἰπεῖν ἢ τὸν Τελαμῶνος.<note type="apparatus" n="18" target="#p123-17">βούλεται K</note>
+              <lb n="19" xml:id="p123-18"/>Τούτῳ οὖν τῷ λόγῳ παρακολουθῶν Πορφύριος τὴν ὁμωνυμίαν βούλεται
+              <lb n="20" xml:id="p123-19"/>διαστείλασθαι (ὁμώνυμος γὰρ φωνὴ λέγεται τὸ γένος)· λέγει γὰρ περὶ ποίου<note type="apparatus" n="20" target="#p123-19">pr. γὰρ Paris. 2089: δὲ KTV post λέγει γὰρ desiderantur ποσαχῶς λαμβάνεται τὸ γένος καὶ</note>
+              <lb n="21" xml:id="p123-20"/>σημαινομένου λέγει, καὶ εἶθ’ οὕτως τὴν τούτου διδασκαλίαν ἐπάγει. καί φησιν<note type="apparatus" n="21" target="#p123-20">λέγει om. K: λέγει καὶ om. T τούτου] τούτων K</note>
+              <lb n="22" xml:id="p123-21"/>ὅτι πρῶτον γένος ἐστὶ τὸ ἀφ’ ἑνὸς παρονομασθὲν καὶ προελθόν, οἷον ἀπὸ
+              <lb n="23" xml:id="p123-22"/>ἑνὸς τοῦ Ἡρακλέους οἱ Ἡρακλεῖδαι παρωνομάσθησαν καὶ προῆλθον ἐκ τοῦ<note type="apparatus" n="23-24" target="#p123-22 #p123-23">οἱ Ἡρακλεῖδαι—Ἡρακλέους om. V</note><note type="apparatus" n="23" target="#p123-22">οἷ] ὅτι K</note>
+              <lb n="24" xml:id="p123-23"/>Ἡρακλέους. καλῶς δὲ πρόσκειται τὸ προελθόν· ἔστι γάρ τινα ἀφ’ ἑνὸς<note type="apparatus" n="24" target="#p123-23">πρόκειται K¹T προελθόν] προῆλθον V</note>
+              <lb n="25" xml:id="p123-24"/>παρονομασθέντα καὶ μὴ καλούμενα γένη, καθὸ οὐ προῆλθον ἐξ αὐτοῦ, οἷον
+              <lb n="26" xml:id="p123-25"/>ἐκ τοῦ Πυθαγόρα παρωνομάσθησάν τινες Πυθαγόρειοι, γένος δὲ τὸ τοιοῦτον
+              <lb n="27" xml:id="p123-26"/>οὐκ ἔστι, καθὸ οὐ προῆλθεν ἐξ αὐτοῦ. ἔχει δὲ τὸ τοιοῦτον γένος τρεῖς
+              <lb n="28" xml:id="p123-27"/>σχέσεις· τὴν μὲν μίαν τὴν ἀπὸ τοῦ Ἡρακλέους πρὸς τὸ ἐξ αὐτοῦ πλῆθος,<note type="apparatus" n="28" target="#p123-27">τοῦ om. KV</note>
+              <lb n="29" xml:id="p123-28"/>τὴν δὲ ἑτέραν τὴν ἀπὸ τοῦ πλήθους πρὸς τὸν Ἡρακλέα, καὶ τὴν ἄλλην<note type="apparatus" n="29" target="#p123-28">τὴν (post ἑτέραν) Paris. 2089: om. KTV</note>
+              <lb n="30" xml:id="p123-29"/>ἣν ἔχει τὸ πλῆθος πρὸς ἑαυτούς. δεύτερον δὲ γένος ἐστὶν ἡ ἑκάστου τῆς<note type="apparatus" n="30" target="#p123-29">δὲ γένος om. K: δὲ om. T</note>
+            </p>
+            <pb n="124" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n479.jpg"/>
+            <p>
+              <lb n="1" xml:id="p124-0"/>γενέσεως ἀρχὴ οἷον ἡ πατρίς. ἀλλὰ τὸ τοιοῦτον γένος διττόν, τὸ μὲν<note type="apparatus" n="1" target="#p124-0">οἷον ἡ πατρίς eicias ἀλλὰ] ἔστι δὲ K γένος (post τοιοῦτον) om. V</note><note type="apparatus" n="1-2" target="#p124-0 #p124-1">τὸ μὲν ἔμψυχον—διττόν post πόρρω (3) transp. V</note><note type="apparatus" n="1" target="#p124-0">καὶ τὸ μὲν V</note>
+              <lb n="2" xml:id="p124-1"/>ἔμψυχον τὸ δὲ ἄψυχον. καὶ ἑκάτερον πάλιν διττόν· τὸ μὲν γὰρ προσεχές<note type="apparatus" n="2" target="#p124-1">καὶ ἑκάτερον] ἑκάτερον δὲ K πάλιν] τούτων KT γὰρ om. K</note>
+              <lb n="3" xml:id="p124-2"/>ἐστι τὸ δὲ πόρρω. ἐπὶ ἑνὸς δὲ παραδείγματος σαφηνίσωμεν τὰ προειρημένα.<note type="apparatus" n="3" target="#p124-2">σαφηνίσομεν KV</note>
+              <lb n="4" xml:id="p124-3"/>ὁ Ἀχιλλεὺς ἄψυχον καὶ προσεχὲς ἔχει τὸ γένος ἀπὸ πατρίδος,<note type="apparatus" n="4" target="#p124-3">ἀχιλεὺς T</note>
+              <lb n="5" xml:id="p124-4"/>ὅταν εἴπῃς αὐτὸν Φθιώτην, ἄψυχον δὲ πόρρω, ὅταν εἴπῃς αὐτὸν Θετταλόν,
+              <lb n="6" xml:id="p124-5"/>ἔμψυχον δὲ προσεχές, ὅταν εἴπῃς αὐτὸν ἀπὸ τοῦ Πηλέως, ἔμψυχον δὲ<note type="apparatus" n="6" target="#p124-5">τοῦ (ante Πηλέως) om. T</note>
+              <lb n="7" xml:id="p124-6"/>πόρρω, ὅταν εἴπῃς αὐτὸν ἀπὸ τοῦ Αἰακοῦ. καὶ διὰ τί τὸν πατέρα γένος<note type="apparatus" n="7" target="#p124-6">αὐτὸν om. V</note>
+              <lb n="8" xml:id="p124-7"/>λέγομεν; δικαίως, <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="179v"/> εἴ γε αὐτὸν γονέα καλοῦμεν ἀφ’ οὗ ἡ γονὴ καὶ τὸ<note type="apparatus" n="8-9" target="#p124-7 #p124-8">τὸ γένος post οὐκ ἔχει τις transponas</note>
+              <lb n="9" xml:id="p124-8"/>γένος. εἰκὸς δέ τινας εἰπεῖν διὰ τί καὶ ἀπὸ τῆς μητρὸς οὐκ ἔχει τις.<note type="apparatus" n="9" target="#p124-8">ante διὰ add. καὶ T</note>
+              <lb n="10" xml:id="p124-9"/>καί φαμεν ὅτι ἀπὸ τοῦ τιμιωτέρου μᾶλλον ἔοικε τὸ γένος προέρχεσθαι,
+              <lb n="11" xml:id="p124-10"/>τιμιώτερος δὲ τῆς μητρὸς ὁ πατήρ. ἴσως δὲ πάλιν εἴποι τις διὰ τί καὶ<note type="apparatus" n="11" target="#p124-10">εἴπῃ V</note>
+              <lb n="12" xml:id="p124-11"/>τὴν πατρίδα γένος λέγομεν. πρὸς ὃν λέξομεν ὅτι εὐλόγως, εἴ γε δηλοῖ τὸ
+              <lb n="13" xml:id="p124-12"/>ὄνομα ἀπὸ τοῦ πατρὸς παραχθέν· εἰ γάρ φαμεν τὸν πατέρα γένος, παρωνομάσθη<note type="apparatus" n="13" target="#p124-12">ἀπὸ om. K</note>
+              <lb n="14" xml:id="p124-13"/>δὲ ἀπ’ αὐτοῦ ἡ πατρίς, διὰ τί καὶ ἡ πατρὶς μὴ λεχθείη γένος;<note type="apparatus" n="14-15" target="#p124-13 #p124-14">διὰ τί—ἡ πατρὶς τοῦ πατρός] γένος ἄρα καὶ αὐτὴ K</note><note type="apparatus" n="14" target="#p124-13">μὴ post τί transp. T</note>
+              <lb n="15" xml:id="p124-14"/>μὴ νομίσῃς δὲ ὅτι ἔλαττον γένος ἐστὶ ἡ πατρὶς τοῦ πατρός, ἐπειδὴ ἀπὸ<note type="apparatus" n="15" target="#p124-14">τοῦ πατρὸς ἡ πατρίς colloc. T</note>
+              <lb n="16" xml:id="p124-15"/>τοῦ πατρὸς ὠνομάσθη· εἰ γὰρ καὶ ἀπ’ αὐτοῦ παρήχθη, ἀλλ’ οὖν γε κρεῖττόν<note type="apparatus" n="16" target="#p124-15">αὐτοῦ γε K παρήχθη] παρηνέχθη V</note>
+              <lb n="17" xml:id="p124-16"/>ἐστι γένος τοῦ πατρός· αὕτη γάρ ἐστιν ἡ χρηστὰ ἤθη καὶ εὐσεβεῖς νόμους
+              <lb n="18" xml:id="p124-17"/>ἡμᾶς διδάσκουσα. ἀμέλει οἱ σωματέμποροι οὐκ ἀπὸ τῶν τυχουσῶν χωρῶν<note type="apparatus" n="18" target="#p124-17">ἡμᾶς ex ὑμᾶς corr. T</note>
+              <lb n="19" xml:id="p124-18"/>ποιοῦνται τὴν πραγματείαν· πρῶτον γὰρ ἐξετάζουσι τὰς χώρας τῶν σωμάτων
+              <lb n="20" xml:id="p124-19"/>οἷαί εἰσιν, οἰόμενοι αὐτὰς ἀσφαλὲς εἶναι κριτήριον ἠθῶν τε καὶ νόμων. δηλοῖ
+              <lb n="21" xml:id="p124-20"/>δὲ καὶ αὐτὸς ὁ ποιητὴς προτιμᾶσθαι τῶν γονέων τὰς χώρας, πανταχοῦ προτάττων<note type="apparatus" n="21" target="#p124-20">γονέων] γενῶν V χώρας] πατρίδας K</note>
+              <lb n="22" xml:id="p124-21"/>τῶν γονέων τὰς πατρίδας καὶ πάντων πραγμάτων γλυκυτέρας εἶναι διδάσκων·<note type="apparatus" n="22" target="#p124-21">τῶν γον. τὰς πατρ.] ἐκείνων αὐτὰς K</note>
+              <lb n="23" xml:id="p124-22"/>τίς πόθεν εἶς ἀνδρῶν; πόθι τοι πόλις ἠδὲ τοκῆες;<note type="apparatus" n="23" target="#p124-22">τίς πόθεν ..] Hom. α 170 alias εἷς] ἧς KT</note>
+              <lb n="24" xml:id="p124-23"/>ὡς οὐδὲν γλύκιον ἧς πατρίδος οὐδὲ τοκήων.<note type="apparatus" n="24" target="#p124-23">ὡς οὐδὲν ..] Hom. ι 34 ἧς] ἔης K: ἐστι T</note>
+              <lb n="25" xml:id="p124-24"/>αὐτὰρ Ὀδυσσεύς,<note type="apparatus" n="25" target="#p124-24">αὐτὰρ Ὀδ.] Hom. α 57</note>
+              <lb n="26" xml:id="p124-25"/>ἱέμενος καὶ καπνὸν ἀποθρώσκοντα νοῆσαι<note type="apparatus" n="26" target="#p124-25">καὶ om. T ἀναθρώσκ. KT</note>
+              <lb n="27" xml:id="p124-26"/>ἧς γαίης, θανέειν ἱμείρεται.
+              <lb n="28" xml:id="p124-27"/>τρίτον δὲ γένος λέγεται τὸ κατὰ φιλοσοφίαν ἐπὶ πολλὰ ἐξαπλούμενον ὥσπερ
+              <lb n="29" xml:id="p124-28"/>τὸ ζῷον· τοῦτο γὰρ ἐξαπλοῦται ἐπὶ πολλά· διήκει γὰρ ἐπὶ ἄνθρωπον
+              <lb n="30" xml:id="p124-29"/>καὶ κύνα καὶ ἄλλα. ἔοικε δὲ τοῦτο τοῖς δύο τοῖς προηγουμένοις. καὶ τῷ
+              <lb n="31" xml:id="p124-30"/>μὲν λέγοντι ‘τὸ ἀφ’ ἑνὸς παρονομασθὲν καὶ προελθόν’ ἔοικε, καθὸ πολλὰ<note type="apparatus" n="31" target="#p124-30">τὸ—προελθὸν Paris. 2089: τοῦ (ἀπὸ τοῦ V) ἀφ’ ἑνὸς παρωνομάσθαι καὶ προελθεῖν KTV (cf. p. 123,22 125,2)</note>
+              <lb n="32" xml:id="p124-31"/>περιέχει ἐν ἑαυτῷ· ὥσπερ γὰρ ὁ Ἡρακλῆς ἅπαν τὸ ὑπ’ αὐτὸν γένος περιέχει,<note type="apparatus" n="32" target="#p124-31">ἑαυτῷ] αὐτῶ V</note>
+            </p>
+            <pb n="125" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n480.jpg"/>
+            <p>
+              <lb n="1" xml:id="p125-0"/>οὕτω καὶ τὸ ζῷον πάντα τὰ ὑπ’ αὐτὸ περιέχει. τῷ δὲ λέγοντι
+              <lb n="2" xml:id="p125-1"/>‘ἡ ἑκάστου τῆς γενέσεως ἀρχή’ ἔοικεν, ὅτι ὥσπερ ὁ πατὴρ ἀρχή ἐστι τοῦ
+              <lb n="3" xml:id="p125-2"/>γένους ὁμοίως δὲ καὶ ἡ πατρίς, οὕτω καὶ τὸ ζῷον ἀρχή ἐστι τῶν ὑπ’ αὐτό.
+              <lb n="4" xml:id="p125-3"/>Ἓν δὲ λοιπὸν ζητήσαντες ἐπ’ αὐτῷ καταπαύσομεν τὴν παροῦσαν θεωρίαν·<note type="apparatus" n="4" target="#p125-3">ζητοῦντες V αὐτὸ KT</note>
+              <lb n="5" xml:id="p125-4"/>καταβοῶσί τινες Πορφυρίου λέγοντες ὅτι οὐκ ἐπεξῆλθε πᾶσι τοῖς
+              <lb n="6" xml:id="p125-5"/>γένεσι· παρῆκε γὰρ τὰ πέντε γένη τοῦ Πλάτωνος· φησὶ γὰρ ὁ Πλάτων πέντε<note type="apparatus" n="6" target="#p125-5">τοῦ om. KT φησὶ γὰρ ὁ Πλάτων] cf. Sophist. c. 40 p. 254 D.E</note>
+              <lb n="7" xml:id="p125-6"/>γένη εἶναι πάντων τῶν ὄντων, οὐσίαν ταυτότητα ἑτερότητα κίνησιν στάσιν.<note type="apparatus" n="7" target="#p125-6">εἶναι γένη colloc. V</note>
+              <lb n="8" xml:id="p125-7"/>καὶ οὐσίαν μὲν ἔλεγε τὴν ὕπαρξιν ἑνὸς ἑκάστου· ἔλεγε γάρ· εἰ ὄντα ἔστι,<note type="apparatus" n="8" target="#p125-7">pr. ἔλεγε] λέγει V</note><note type="apparatus" n="8-9" target="#p125-7 #p125-8">ἑνὸς—ὕπαρξιν om. V</note>
+              <lb n="9" xml:id="p125-8"/>πάντως ἔχει καὶ ὕπαρξιν. ἐπειδὴ οὖν ἐν πολλοῖς ἐστιν ἡ ὕπαρξις, ἔλεγεν<note type="apparatus" n="9" target="#p125-8">ἔχουσι T τὴν ὕπαρξιν K ἡ om. T</note>
+              <lb n="10" xml:id="p125-9"/>αὐτὴν γένος. ταυτότητα δὲ καὶ ἑτερότητα ἔλεγε τὴν κοινωνίαν καὶ τὴν<note type="apparatus" n="10" target="#p125-9">τὴν (ante διαφορὰν) om. V</note>
+              <lb n="11" xml:id="p125-10"/>διαφορὰν ἑνὸς ἑκάστου· ἔλεγε γὰρ πάντα τὰ ὄντα κατά τι πρὸς ἄλληλα
+              <lb n="12" xml:id="p125-11"/>κοινωνεῖν καὶ κατά τι διαφέρειν· ἀδύνατον γὰρ πάντῃ τὰ πάντα κοινωνεῖν<note type="apparatus" n="12" target="#p125-11">καὶ κατά τι—κοινωνεῖν om. V</note>
+              <lb n="13" xml:id="p125-12"/>ἢ πάντῃ διαφέρειν. τὴν μὲν οὖν ταυτότητα κοινωνίαν ἔλεγε τὴν δὲ ἑτερότητα<note type="apparatus" n="13" target="#p125-12">τὴν δὲ ἑτερότητα—πάντα γὰρ (15) in mrg. suppl. T</note>
+              <lb n="14" xml:id="p125-13"/>διαφοράν. ἐπειδὴ οὖν ἐν πολλοῖς ἐστι <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="180r"/> κοινωνία καὶ διαφορά, γένη
+              <lb n="15" xml:id="p125-14"/>αὐτὰ ὠνόμαζε. κίνησιν δὲ τὴν ἐνέργειαν ἔλεγε· πάντα γὰρ τὰ ὄντα ἀπὸ<note type="apparatus" n="15" target="#p125-14">ὠνόμαζη V</note>
+              <lb n="16" xml:id="p125-15"/>τῆς φύσεως ἐδημιουργήθη. εἰ οὖν μηδὲν μάτην ἡ φύσις ἐδημιούργησε,<note type="apparatus" n="16" target="#p125-15">οὐδὲν K</note>
+              <lb n="17" xml:id="p125-16"/>δῆλον ὅτι πάντα τὰ ὄντα ἔχει ἐνέργειάν τινα. ταύτην οὖν τὴν ἐν πᾶσιν
+              <lb n="18" xml:id="p125-17"/>ὑπάρχουσαν ἐνέργειαν ἐκάλει κίνησιν. στάσιν δὲ ἔλεγε τὴν ἠρεμίαν· ἔλεγε<note type="apparatus" n="18" target="#p125-17">καλεῖ V κίνησιν om. V</note>
+              <lb n="19" xml:id="p125-18"/>γὰρ ὅτι ὅπου ἐστὶν ἐνέργεια, πάντως ἐστὶν ἐκεῖ καὶ ἠρεμία· ἀδύνατον γὰρ<note type="apparatus" n="19" target="#p125-18">ὅτι om. KT alt. ἐστὶν om. K</note>
+              <lb n="20" xml:id="p125-19"/>ἐστὶν ἀεὶ καὶ ὡσαύτως ἐνεργεῖν τινα, ἀλλὰ μὴν καὶ τὰ θεῖα, ἅπερ φαμὲν<note type="apparatus" n="20" target="#p125-19">ἀεὶ καὶ om. KT post μὴν add. εὖγε τῆς τῶν φιλοσόφων φρονήσεως V</note>
+              <lb n="21" xml:id="p125-20"/>ἀεὶ ἐνεργεῖν, ἐν τῷ ἀεὶ ἐνεργεῖν ἔχει καί τινα ἠρεμίαν· τὸ γὰρ ἀεὶ ἐν τῷ<note type="apparatus" n="21" target="#p125-20">ἐν τῷ ἀεὶ ἐνεργεῖν om. K</note>
+              <lb n="22" xml:id="p125-21"/>αὐτῷ ἐνεργεῖν στάσιν καὶ μονήν τινα δηλοῖ. καὶ ὁ πόλος ὁ ἀεὶ κινούμενος<note type="apparatus" n="22" target="#p125-21">ὁ (post πόλος) om. T</note>
+              <lb n="23" xml:id="p125-22"/>ἐν τῇ ἀεικινησίᾳ μονήν τινα ἔχει. ταῦτα οὖν, φασί, παρῆκεν ὁ Πορφύριος.
+              <lb n="24" xml:id="p125-23"/>οὐ μόνον δὲ ταῦτα, ἀλλὰ καὶ ἕτερά τινα· λέγουσι γὰρ ὅτι ἐν τοῖς Φυσικοῖς<note type="apparatus" n="24" target="#p125-23">ἐν τοῖς φυσικοῖς] cf. A 6 p. 189 a 11 sq.</note>
+              <lb n="25" xml:id="p125-24"/>φησιν ὁ Ἀριστοτέλης γένος εἶναι τὴν ὕλην, τούτου δὲ οὐκ ἐμνήσθη. ἀλλὰ<note type="apparatus" n="25" target="#p125-24">τοῦτο V</note>
+              <lb n="26" xml:id="p125-25"/>μὴν καὶ τῶν παρὰ τοῖς γραμματικοῖς γενῶν οὐκ ἐμνήσθη, τοῦτ’ ἔστιν<note type="apparatus" n="26" target="#p125-25">τοῖς om. K</note>
+              <lb n="27" xml:id="p125-26"/>ἀρσενικοῦ θηλυκοῦ οὐδετέρου. καὶ λέγομεν ὅτι οὐ καλῶς μέμφονται Πορφυρίῳ<note type="apparatus" n="27" target="#p125-26">καὶ οὐδετέρου K ὅτι om. K οὐ καλῶς] οὐκ ἄλλως V¹</note><note type="apparatus" n="27-28" target="#p125-26 #p125-27">πορφυρίου ἐάσαντος TV</note>
+              <lb n="28" xml:id="p125-27"/>ἐάσαντι τὰ τοιαῦτα· οὔτε γὰρ προέκειτο αὐτῷ θεολογῆσαι, ἵνα μνησθῇ
+              <lb n="29" xml:id="p125-28"/>τῶν πέντε γενῶν Πλάτωνος (καὶ γὰρ Πλάτων θεολογῆσαι βουλόμενος τούτων
+              <lb n="30" xml:id="p125-29"/>ἐμνήσθη), ἀλλὰ μὴν οὔτε φυσιολογῆσαι αὐτῷ προέκειτο, ἵνα μνησθῇ<note type="apparatus" n="30" target="#p125-29">ἐμνήσατο KT an οὐδὲ ?</note>
+              <lb n="31" xml:id="p125-30"/>τοῦ γένους τῆς ὕλης. διαλεκτικώτερον οὖν βουλόμενος διαλαβεῖν μᾶλλον
+              <lb n="32" xml:id="p125-31"/>τοῖς λεχθεῖσιν ἠρκέσθη διαχωρίζων τὰ κατὰ συνήθειαν τῶν κατὰ φιλοσοφίαν.
+              <lb n="33" xml:id="p125-32"/>τί δὲ εἶχε τῶν παρὰ τοῖς γραμματικοῖς μνησθῆναι, οἷς αἱ φωναὶ φίλαι
+            </p>
+            <pb n="126" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n481.jpg"/>
+            <p>
+              <lb n="1" xml:id="p126-0"/>καθεστήκασι μόναι, οὐδαμῶς δὲ τὰ σημαινόμενα; παρ’ οἷς ἔστιν εὑρεῖν<note type="apparatus" n="1" target="#p126-0">μόναι om. V</note>
+              <lb n="2" xml:id="p126-1"/>οὐδέτερα καὶ ἀρρενικὰ καὶ θηλυκὰ ἔμψυχά τε καὶ ἄψυχα, ἀλλὰ μὴν καὶ<note type="apparatus" n="2" target="#p126-1">οὐδέτερά τε KT καὶ (ante ἀρρενικὰ) om. K ἔμψυχά (τε καὶ ἄψυχα om.) post οὐδέτερα transp. V</note>
+              <lb n="3" xml:id="p126-2"/>ἀρρενικὰ καὶ θηλυκὰ μόνον, μόνον ἀρρενικὰ ὥσπερ τὸ ἀετὸς καὶ μόνον<note type="apparatus" n="3" target="#p126-2">θηλυκὰ μόνον καὶ ἀρρ. colloc. T: θηλ. καὶ ἀρ. μόνον V alt. μόνον om. KV ἀρρενικὰ (post μόνον) om. T</note><note type="apparatus" n="3-4" target="#p126-2 #p126-3">καὶ μόνον καὶ θηλ. ὥσπερ τὸ χελ. K: καὶ ὥσπερ τὸ χελ. θηλυκόν (μόνον om.) T</note>
+              <lb n="4" xml:id="p126-3"/>θηλυκὰ ὥσπερ τὸ χελιδών, ἅτινα ἐπίκοινα καλοῦσι. δικαίως ἄρα καὶ τῶν
+              <lb n="5" xml:id="p126-4"/>τοιούτων ὁ φιλόσοφος οὐκ ἐμνήσατο. ἐφ’ οἷς ἡ παροῦσα θεωρία πληρούσθω.<note type="apparatus" n="5" target="#p126-4">ἐμνήσθη T ἐφ’ οἷς] ἐπὶ τούτοις T παροῦσα om. V πληρούσθω om. V</note>
+            </p>
           </div>
           <div type="textpart" subtype="section" n="10">
             <head><lb n="6" xml:id="p126-5"/>Πρᾶξις ιʹ.<note type="apparatus" n="6" target="#p126-5">πρᾶξις ιʹ om. TV</note></head>
@@ -2407,112 +2404,104 @@
             </div>
           </div>
           <div type="textpart" subtype="section" n="16">
+            <head><lb n="22" xml:id="p142-21"/>Πρᾶξις ιςʹ.<note type="apparatus" n="22" target="#p142-21">πρᾶξις ιςʹ om. TV</note></head>
+            <milestone unit="topic" n="Περὶ εἴδους"/>
+            <p>
+              <lb n="23" xml:id="p142-22"/>Περὶ εἴδους.<note type="apparatus" n="23" target="#p142-22">tit. om. KT</note>
+              <lb n="24" xml:id="p142-23"/>Τῇ τάξει τοῦ φιλοσόφου χρησάμενοι φυσικῇ οὔσῃ καὶ καταλλήλῳ τοῖς
+              <lb n="25" xml:id="p142-24"/>πράγμασιν, εὐλόγως μετὰ τὴν τοῦ γένους διδασκαλίαν ἐπὶ τὴν τοῦ εἴδους
+            </p>
+            <pb n="143" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n498.jpg"/>
+            <p>
+              <lb n="1" xml:id="p143-0"/>χωρήσομεν. ἀλλ’ ἐνταῦθά τινες ἡμῖν ἀποροῦσι λέγοντες ὅτι τὴν διαφορὰν<note type="apparatus" n="1" target="#p143-0">χωρήσωμεν KT</note>
+              <lb n="2" xml:id="p143-1"/>προτάξαι ὀφείλομεν ὥσπερ ἐν τοῖς ἄνω, ἢ τὸ εἶδος ὤφειλεν ἐν τοῖς ἄνω
+              <lb n="3" xml:id="p143-2"/>προτάσσεσθαι τῆς διαφορᾶς· τὸ γὰρ προτάττειν τοῦ εἴδους ἐν τοῖς ἄνω τὴν<note type="apparatus" n="3" target="#p143-2">ἀνωτάτω (priore loco) K (cf. Porph. p. 1,4)</note>
+              <lb n="4" xml:id="p143-3"/>διαφορὰν καὶ ὧδε τῆς διαφορᾶς τὸ εἶδος ἀκατάλληλον ποιεῖ τὸν λόγον.
+              <lb n="5" xml:id="p143-4"/>φαμὲν δὲ ὅτι δικαίως ἐκεῖ μὲν τὴν διαφορὰν προέταξεν ὧδε δὲ τὸ εἶδος·<note type="apparatus" n="5" target="#p143-4">μὲν om. V alt. δὲ om. V</note>
+              <lb n="6" xml:id="p143-5"/>ἐπεὶ γὰρ ἐκεῖσε πρώτη τάξις ὑπάρχει, εὐλόγως τῇ διαφορᾷ ἡ πρώτη τάξις
+              <lb n="7" xml:id="p143-6"/>ἐδόθη ἐκ τῆς φύσεως· φυσικῶς γὰρ προτάττεται τοῦ εἴδους· καθολικωτέρα<note type="apparatus" n="7" target="#p143-6">καθολικὸν V</note>
+              <lb n="8" xml:id="p143-7"/>γάρ ἐστι τοῦ εἴδους ὡς ἁπλουστέρα. ἀλλὰ μὴν καὶ αἰτία αὐτοῦ ἐστιν·<note type="apparatus" n="8" target="#p143-7">τοῦ εἴδους ὡς] τὸ εἶδος V</note>
+              <lb n="9" xml:id="p143-8"/>αὕτη γὰρ τέμνει τὸ γένος εἰς εἴδη. ὧδε δὲ τῆς διαφορᾶς εὐλόγως τὸ εἶδος
+              <lb n="10" xml:id="p143-9"/>προτάττεται, καθὸ τῶν πρός τί ἐστι τὸ εἶδος καὶ τὸ γένος· ὁριζομένου δὲ<note type="apparatus" n="10" target="#p143-9">τὸ εἶδος om. K δὲ] scribas γὰρ</note>
+              <lb n="11" xml:id="p143-10"/>τοῦ γένους πάντως μνήμη τοῦ εἴδους γίνεται· ἀνθέλκει γὰρ τὸ γένος τὸ<note type="apparatus" n="11" target="#p143-10">μνήμη] μνεία V ἐγένετο T</note>
+              <lb n="12" xml:id="p143-11"/>εἶδος. ἐπεὶ οὖν πρὸ ὀλίγου τὸ γένος ὡρισάμεθα, ἀνάγκη ἐστὶ καὶ τὸ εἶδος
+              <lb n="13" xml:id="p143-12"/>ὁρίσασθαι. σχεδὸν δὲ ἐπὶ τοῦ γένους καὶ ἐπὶ τοῦ εἴδους ἡ αὐτὴ διδασκαλία
+              <lb n="14" xml:id="p143-13"/>γίνεται· τῶν γάρ πρός τί εἰσιν. ἀλλὰ μὴν καὶ οὐκ ἠδυνάμεθα τὸ γένος<note type="apparatus" n="14" target="#p143-13">γίνεται Paris. 2089: λέγεται KTV ἐδυνάμεθα V</note>
+              <lb n="15" xml:id="p143-14"/>ὁρίσασθαι καὶ εὐθέως τὴν διαφοράν, καὶ ἐᾶσαι τὸν περὶ τοῦ εἴδους λόγον<note type="apparatus" n="15" target="#p143-14">ἐάσειν V</note>
+              <lb n="16" xml:id="p143-15"/>ἐκκρεμῆ· μνείαν γὰρ τοῦ εἴδους ἐν τῷ ὁρισμῷ τοῦ γένους πεποιήμεθα.<note type="apparatus" n="16" target="#p143-15">ἐποιησάμεθα V</note>
+              <lb n="17" xml:id="p143-16"/>Ἐπεὶ οὖν τὴν τάξιν ἐγνώκαμεν, φέρε καὶ ἐπὶ τὴν λείπουσαν διδασκαλίαν<note type="apparatus" n="17" target="#p143-16">λείπουσαν] λοιπὴν K</note>
+              <lb n="18" xml:id="p143-17"/>χωρήσωμεν· δεῖ γὰρ πρῶτον Ἀριστοτελικῷ νόμῳ κεχρημένους διαστείλασθαι<note type="apparatus" n="18" target="#p143-17">Ἀριστ. νόμῳ] cf. p. 122,29</note>
+              <lb n="19" xml:id="p143-18"/>τὴν ὁμωνυμίαν καὶ εἰπεῖν <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="187r"/> περὶ ποίου σημαινομένου ἐστὶν ὁ
+              <lb n="20" xml:id="p143-19"/>λόγος καὶ ὕστερον τὴν περὶ τούτου διδασκαλίαν προαγαγεῖν· ὁμώνυμος<note type="apparatus" n="20" target="#p143-19">προσαγαγεῖν V</note>
+              <lb n="21" xml:id="p143-20"/>γὰρ φωνὴ τὸ εἶδος καὶ πάντως τοῦτο ἀπαιτεῖ. ἔστιν οὖν διττὸν τὸ εἶδος·
+              <lb n="22" xml:id="p143-21"/>λέγεται γὰρ εἶδος καὶ ἡ μορφή, ὥσπερ καὶ ἐν Φοινίσσαις ὁ Εὐριπίδης φησὶ<note type="apparatus" n="22" target="#p143-21">εἶδος καὶ ἡ μορφή] τὸ εἶδος καὶ μορφή T: καὶ τὸ εἶδος μορφή V ἐν φοινίκῃ V¹: ἐν φοινίσῃ V²; potius in Aeolo (cf. Nauck Trag. Gr. fr. p. 292)</note>
+              <lb n="23" xml:id="p143-22"/>πρῶτον μὲν εἶδος ἄξιον τυραννίδος.
+              <lb n="24" xml:id="p143-23"/>ἀλλὰ μὴν καὶ ἡ συνήθεια τοῦτο αὐτὸ δηλοῖ τὸν εὔμορφον εὐειδῆ καλοῦσα
+              <lb n="25" xml:id="p143-24"/>καὶ τὸν ἄμορφον δυσειδῆ. λέγεται δὲ καὶ εἶδος τὸ ὑποτασσόμενον τῷ<note type="apparatus" n="25" target="#p143-24">δὲ om. K εἶδος καὶ colloc. K</note>
+              <lb n="26" xml:id="p143-25"/>γένει, ὥσπερ ὁ ἄνθρωπος εἶδος τοῦ ζῴου λέγεται. ἐγνωκότες οὖν ποσαχῶς<note type="apparatus" n="26" target="#p143-25">ὁ om. V</note>
+              <lb n="27" xml:id="p143-26"/>λέγεται τὸ εἶδος, φέρε εἴπωμεν καὶ περὶ ποίου σημαινομένου ἐστὶν ὁ
+              <lb n="28" xml:id="p143-27"/>λόγος. περὶ τοῦ κατὰ φιλοσοφίαν τοίνυν εἴδους ὁ λόγος ἡμῖν ὑπάρχει.<note type="apparatus" n="28" target="#p143-27">ἡμῖν ante ὁ λόγος colloc. K</note>
+              <lb n="29" xml:id="p143-28"/>ἀλλὰ πρὸ τῆς τούτου διδασκαλίας ἀναγκαῖον εἰπεῖν τί φιλόψογοί τινες
+              <lb n="30" xml:id="p143-29"/>ἐγκαλοῦσι τῷ φιλοσόφῳ, καὶ ὕστερον ἐπ’ αὐτὴν βαδίσωμεν. ἐγκαλοῦσι δέ<note type="apparatus" n="30" target="#p143-29">βαδίσομεν (sic) ἐπ’ αὐτήν V δέ om. V</note>
+              <lb n="31" xml:id="p143-30"/>τινες λέγοντες ὅτι οὐκ εἶπεν ἐπὶ τοῦ εἴδους πολλαχῶς εἶναι τὸ σημαινόμενον<note type="apparatus" n="31" target="#p143-30">εἶπεν] ἔστιν K</note>
+              <lb n="32" xml:id="p143-31"/>ὥσπερ καὶ ἐπὶ τοῦ γένους. φαμὲν δὲ πρὸς τούτους ὅτι περὶ τοῦ γένους
+              <lb n="33" xml:id="p143-32"/>διαλαμβάνων εἶπε μὴ ἁπλῶς καὶ τὸ εἶδος λέγεσθαι, τοῦτ’ ἔστι μοναχῶς,
+              <lb n="34" xml:id="p143-33"/>λέγων ἔοικε δὲ τὸ γένος καὶ τὸ εἶδος μὴ ἁπλῶς λέγεσθαι. ἕτεροι<note type="apparatus" n="34" target="#p143-33">λέγων Paris. 2089: om. KTV μήτε τὸ γένος μήτε τὸ εἶδος ἁπλῶς Porph.</note>
+            </p>
+            <pb n="144" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n499.jpg"/>
+            <p>
+              <lb n="1" xml:id="p144-0"/>δὲ ἐγκαλοῦσι, καθὸ οὐ λέγει περὶ ποίου σημαινομένου τοῦ εἴδους ἐστὶν
+              <lb n="2" xml:id="p144-1"/>αὐτῷ ὁ λόγος. οἱ δὲ πάνυ κακῶς ἐπιλαμβάνονται· εἰ γὰρ ὅλως περὶ<note type="apparatus" n="2" target="#p144-1">ante ἐπιλαμβ. add. αὐτῶ V</note>
+              <lb n="3" xml:id="p144-2"/>εἴδους διαλαμβάνει, πάντως περὶ τοῦ κατὰ φιλοσοφίαν διαλήψεται, ἐπειδὴ<note type="apparatus" n="3" target="#p144-2">διαλήψεται—φιλοσοφίαν (4) om. V</note>
+              <lb n="4" xml:id="p144-3"/>καὶ περὶ τοῦ κατὰ φιλοσοφίαν γένους διέλαβεν. ἐπεὶ οὖν ἠλέγξαμεν τοὺς<note type="apparatus" n="4" target="#p144-3">γένους V2: εἴδους V1</note>
+              <lb n="5" xml:id="p144-4"/>μάτην ἐγκαλοῦντας τῷ φιλοσόφῳ, φέρε τὴν περὶ τοῦ εἴδους διδασκαλίαν, ὡς
+              <lb n="6" xml:id="p144-5"/>ἐπηγγειλάμεθα, σαφηνίσωμεν.<note type="apparatus" n="6" target="#p144-5">σαφην.] ἐμφανίσωμεν V</note>
+              <lb n="7" xml:id="p144-6"/>Τριχῶς τοίνυν ὁρίζεται τὸ εἶδος· λέγεται γὰρ εἶδος καὶ τὸ ὑποτασσόμενον<note type="apparatus" n="7" target="#p144-6">ὁρίζονται KT</note>
+              <lb n="8" xml:id="p144-7"/>τῷ γένει, λέγεται δὲ εἶδος καὶ οὗ κατηγορεῖται τὸ γένος,
+              <lb n="9" xml:id="p144-8"/>ἀλλὰ μὴν καὶ τὸ κατὰ πλειόνων καὶ διαφερόντων τῷ ἀριθμῷ ἐν
+              <lb n="10" xml:id="p144-9"/>τῷ τί ἐστι κατηγορούμενον. ἰστέον δὲ ὅτι οἱ πρῶτοι δύο ὁρισμοὶ κοινωνίαν<note type="apparatus" n="10" target="#p144-9">δὲ om. K δύο πρῶτοι colloc. T</note>
+              <lb n="11" xml:id="p144-10"/>ἔχουσι πρὸς ἀλλήλους καὶ διαφοράν· καὶ κοινωνίαν μέν, καθὸ οἱ δύο
+              <lb n="12" xml:id="p144-11"/>τὸ εἶδος ὁρίζονται, διαφορὰν δέ, καθὸ ὁ μὲν πρῶτος ἔχει τὴν σχέσιν ἀπὸ<note type="apparatus" n="12" target="#p144-11">καθὸ ὁ μὲν om. V</note>
+              <lb n="13" xml:id="p144-12"/>τοῦ εἴδους ἐπὶ τὸ γένος χωροῦσαν ὁ λέγων τὸ ὑποτασσόμενον τῷ γένει,
+              <lb n="14" xml:id="p144-13"/>ὁ δὲ ἕτερος ἀπὸ τοῦ γένους ἐπὶ τὸ εἶδος ὁ λέγων οὗ κατηγορεῖται τὸ
+              <lb n="15" xml:id="p144-14"/>γένος. ἀλλὰ μὴν καὶ ὁ τρίτος κοινωνίαν ἔχει πρὸς τούτους καὶ διαφοράν·<note type="apparatus" n="15" target="#p144-14">διαφορὰν ἔχει . . καὶ κοιν. colloc. TV</note>
+              <lb n="16" xml:id="p144-15"/>κοινωνίαν μέν, καθὸ καὶ αὐτὸς τὸ εἶδος ὁρίζεται, διαφορὰν δέ, καθὸ αὐτὸς
+              <lb n="17" xml:id="p144-16"/>μὲν τοῦ εἰδικωτάτου εἴδους κατηγορεῖται, αὐτοὶ δὲ τοῦ ἀλλεπαλλήλου. καὶ<note type="apparatus" n="17" target="#p144-16">ἀλλεπαλλήλου K: ἐπαλλήλου TV (cf. v. 21)</note>
+              <lb n="18" xml:id="p144-17"/>εἰδικώτατον μέν, ὅτι φησὶν εἶδός ἐστι τὸ κατὰ πλειόνων καὶ διαφερόντων<note type="apparatus" n="18" target="#p144-17">ὅτι om. V</note>
+              <lb n="19" xml:id="p144-18"/>τῷ ἀριθμῷ ἐν τῷ τί ἐστι κατηγορούμενον (τὸ τοιοῦτον
+              <lb n="20" xml:id="p144-19"/>δὲ σημαίνει τὸν ἄνθρωπον· ὁ γὰρ ἄνθρωπος πολλῶν κατηγορεῖται διαφερόντων<note type="apparatus" n="20-21" target="#p144-19 #p144-20">διαφερόντων om. TV</note>
+              <lb n="21" xml:id="p144-20"/>τῷ ἀριθμῷ), ἀλλεπαλλήλου δὲ οὗτοι κατηγοροῦνται, καθὸ οὐχ<note type="apparatus" n="21" target="#p144-20">τῷ om. K ἀλλεπάλληλοι T</note>
+              <lb n="22" xml:id="p144-21"/>ὁρίζουσι τὸ εἶδος τὸ κατὰ πλειόνων καὶ διαφερόντων τῷ ἀριθμῷ ἐν τῷ τί
+              <lb n="23" xml:id="p144-22"/>ἐστι κατηγορούμενον, ἀλλὰ τὸ εἶδος τὸ ὑποτασσόμενον <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="187v"/> τῷ γένει καὶ οὗ
+              <lb n="24" xml:id="p144-23"/>κατηγορεῖται τὸ γένος. δυνατὸν δὲ τοῦτο καὶ ἐπὶ τοῦ ἀνθρώπου λαμβάνεσθαι<note type="apparatus" n="24" target="#p144-23">δυνατὸν— γένος (26) om. K τοῦ (ante ἀνθρ.) Paris. 2089: om. TV</note>
+              <lb n="25" xml:id="p144-24"/>καὶ ἐπὶ τοῦ ζῴου· καὶ γὰρ τὸ ζῷον εἶδός ἐστιν ὑποτασσόμενον τῷ
+              <lb n="26" xml:id="p144-25"/>γένει καὶ οὗ κατηγορεῖται τὸ γένος. τινὲς δὲ διαβάλλουσι τὸν λόγον ὡς
+              <lb n="27" xml:id="p144-26"/>διάλληλον ὄντα· ἐν μὲν γὰρ τῷ ὁρισμῷ τοῦ γένους εἴδους ἐμνησάμεθα,<note type="apparatus" n="27" target="#p144-26">διάλληλον] δι’ ἄλλον V</note>
+              <lb n="28" xml:id="p144-27"/>ἐν δὲ τῷ ὁρισμῷ τοῦ εἴδους γένους ὡσαύτως ἐμνησάμεθα. ἀγνοοῦσι δὲ οἱ
+              <lb n="29" xml:id="p144-28"/>τοιοῦτοι ὅτι μᾶλλον ἐπὶ τῶν πρός τι δεκτέος ἐστὶν ὁ διάλληλος λόγος ἤπερ<note type="apparatus" n="29" target="#p144-28">ὁ διάλλ. δεκτέος ἐστὶν colloc. V δεκτός K λόγος Paris. 2089: om. KTV</note>
+              <lb n="30" xml:id="p144-29"/>ἀποβλητέος. τοὐναντίον δὲ εἰ μὴ δι’ ἀλλήλων ὡρίζοντο, ὑπὸ ἔγκλησιν ἔπιπτον.<note type="apparatus" n="30" target="#p144-29">ἔγκλισιν T</note>
+              <lb n="31" xml:id="p144-30"/>καὶ εὖγε τῆς ἐπιλύσεως, ὅτι οὐ μόνον ἐνέδραμεν εἰς τὰς ἡμετέρας ψυχάς,<note type="apparatus" n="31" target="#p144-30">ἐνέδραμεν] ἐνέδρασεν TV</note>
+              <lb n="32" xml:id="p144-31"/>ἀλλὰ καὶ ἐπὶ ἑτέραν ἡμᾶς ποδηγεῖ ἀπορίαν· εἰκὸς γάρ τινα ἀπορῆσαι διὰ<note type="apparatus" n="32" target="#p144-31">ἀπορίαν ποδηγεῖται V</note>
+              <lb n="33" xml:id="p144-32"/>τί ἐπὶ τοῦ ὑστέρου ὁρισμοῦ οὐκ ἔστι διάλληλος ὁ λόγος· οὔτε γάρ ἐστιν<note type="apparatus" n="33" target="#p144-32">ὑστέρου] scribas τρίτου οὐκ ἔστι] οὐκέτι V οὔτε] an οὐδὲ ?</note><note type="apparatus" n="33" target="#p144-32">p. 145,1 ὁ om. KT</note>
+              <lb n="34" xml:id="p144-33"/>ἐν αὐτῷ μνεία τοῦ γένους· ἄτοπον ἄρα ὑπάρχει τὸ τοιοῦτον. ἀλλ’ ἔστιν<note type="apparatus" n="34" target="#p144-33">ἄρα] γὰρ K τοιοῦτο V</note>
+            </p>
+            <pb n="145" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n500.jpg"/>
+            <p>
+              <lb n="1" xml:id="p145-0"/>εἰπεῖν ὅτι ἔστι μὲν ἐν αὐτῷ διάλληλος ὁ λόγος, ἀλλ’ οὐχ ὥσπερ οἱ πρῶτοι<note type="apparatus" n="1" target="#p145-0">ἔστι supra scr. K</note>
+              <lb n="2" xml:id="p145-1"/>ἔχουσι τὸν διάλληλον λόγον, οὕτω καὶ οὗτος· ἐπὶ μὲν γὰρ ἐκείνων διάλληλος
+              <lb n="3" xml:id="p145-2"/>ὁ λόγος ὑπάρχει, καθὸ τοῦ γένους ἐμνήσατο, ἐπὶ δὲ τούτου, καθὸ
+              <lb n="4" xml:id="p145-3"/>καὶ τὰ ἄτομα εἰσφέρει καὶ ὑπὸ ἀτόμων εἰσφέρεται. ἰστέον δὲ ὅτι ἐπὶ τῶν<note type="apparatus" n="4" target="#p145-3">ante ἐπὶ add. καὶ K</note>
+              <lb n="5" xml:id="p145-4"/>τριῶν ὁρισμῶν τρεῖς σχέσεις νοοῦνται· οἱ μὲν γὰρ δύο πρῶτοι τὴν ἀπὸ<note type="apparatus" n="5" target="#p145-4">πρῶτοι] μίαν V</note>
+              <lb n="6" xml:id="p145-5"/>τοῦ γένους ἐπὶ τὸ εἶδος καὶ τὴν ἀπὸ τοῦ εἴδους ἐπὶ τὸ γένος ἔχουσιν (ὁ<note type="apparatus" n="6" target="#p145-5">ἔχουσιν om. V</note>
+              <lb n="7" xml:id="p145-6"/>γὰρ λέγων οὗ κατηγορεῖται τὸ γένος δηλοῖ τὴν ἀπὸ τοῦ γένους ἐπὶ τὸ<note type="apparatus" n="7" target="#p145-6">γὰρ om. V λέγων ὅτι T</note>
+              <lb n="8" xml:id="p145-7"/>εἶδος, ὁ δὲ λέγων τὸ ὑποτασσόμενον τῷ γένει δηλοῖ τὴν ἀπὸ τοῦ εἴδους
+              <lb n="9" xml:id="p145-8"/>ἐπὶ τὸ γένος), ὁ δὲ τρίτος τὴν πρὸς τὰ ἄτομα ἔχει. οὐδεὶς δὲ τούτων<note type="apparatus" n="9" target="#p145-8">τούτων om. KT</note>
+              <lb n="10" xml:id="p145-9"/>τέλειος ὑπάρχει· οὔτε γὰρ οἱ πρῶτοι ἔχουσιν τὴν πρὸς τὰ ἄτομα σχέσιν
+              <lb n="11" xml:id="p145-10"/>οὔτε ὁ ὕστερος τὴν πρὸς τὸ γένος. διὰ τοῦτο χρὴ μᾶλλον οὕτως ὁρίζειν·<note type="apparatus" n="11" target="#p145-10">οὔτε] οὐδὲ V</note>
+              <lb n="12" xml:id="p145-11"/>εἶδός ἐστι τὸ ὑποτασσόμενον τῷ γένει κατὰ πλειόνων καὶ διαφερόντων τῷ<note type="apparatus" n="12" target="#p145-11">καὶ om. V διαφόρων K</note>
+              <lb n="13" xml:id="p145-12"/>ἀριθμῷ ἐν τῷ τί ἐστι κατηγορούμενον.
+            </p>
             <div type="textpart" subtype="lemma" n="1">
-              <quote type="lemma">
-                <lb n="22" xml:id="p142-21"/>Πρᾶξις ιςʹ.<note type="apparatus" n="22" target="#p142-21">πρᾶξις ιςʹ om. TV</note>
-              </quote>
-              <milestone unit="topic" n="Περὶ εἴδους"/>
-              <p>
-                <lb n="23" xml:id="p142-22"/>Περὶ εἴδους.<note type="apparatus" n="23" target="#p142-22">tit. om. KT</note>
-              </p>
-            </div>
-            <div type="textpart" subtype="lemma" n="2">
-              <p>
-                <lb n="24" xml:id="p142-23"/>Τῇ τάξει τοῦ φιλοσόφου χρησάμενοι φυσικῇ οὔσῃ καὶ καταλλήλῳ τοῖς
-                <lb n="25" xml:id="p142-24"/>πράγμασιν, εὐλόγως μετὰ τὴν τοῦ γένους διδασκαλίαν ἐπὶ τὴν τοῦ εἴδους
-              </p>
-              <pb n="143" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n498.jpg"/>
-              <p>
-                <lb n="1" xml:id="p143-0"/>χωρήσομεν. ἀλλ’ ἐνταῦθά τινες ἡμῖν ἀποροῦσι λέγοντες ὅτι τὴν διαφορὰν<note type="apparatus" n="1" target="#p143-0">χωρήσωμεν KT</note>
-                <lb n="2" xml:id="p143-1"/>προτάξαι ὀφείλομεν ὥσπερ ἐν τοῖς ἄνω, ἢ τὸ εἶδος ὤφειλεν ἐν τοῖς ἄνω
-                <lb n="3" xml:id="p143-2"/>προτάσσεσθαι τῆς διαφορᾶς· τὸ γὰρ προτάττειν τοῦ εἴδους ἐν τοῖς ἄνω τὴν<note type="apparatus" n="3" target="#p143-2">ἀνωτάτω (priore loco) K (cf. Porph. p. 1,4)</note>
-                <lb n="4" xml:id="p143-3"/>διαφορὰν καὶ ὧδε τῆς διαφορᾶς τὸ εἶδος ἀκατάλληλον ποιεῖ τὸν λόγον.
-                <lb n="5" xml:id="p143-4"/>φαμὲν δὲ ὅτι δικαίως ἐκεῖ μὲν τὴν διαφορὰν προέταξεν ὧδε δὲ τὸ εἶδος·<note type="apparatus" n="5" target="#p143-4">μὲν om. V alt. δὲ om. V</note>
-                <lb n="6" xml:id="p143-5"/>ἐπεὶ γὰρ ἐκεῖσε πρώτη τάξις ὑπάρχει, εὐλόγως τῇ διαφορᾷ ἡ πρώτη τάξις
-                <lb n="7" xml:id="p143-6"/>ἐδόθη ἐκ τῆς φύσεως· φυσικῶς γὰρ προτάττεται τοῦ εἴδους· καθολικωτέρα<note type="apparatus" n="7" target="#p143-6">καθολικὸν V</note>
-                <lb n="8" xml:id="p143-7"/>γάρ ἐστι τοῦ εἴδους ὡς ἁπλουστέρα. ἀλλὰ μὴν καὶ αἰτία αὐτοῦ ἐστιν·<note type="apparatus" n="8" target="#p143-7">τοῦ εἴδους ὡς] τὸ εἶδος V</note>
-                <lb n="9" xml:id="p143-8"/>αὕτη γὰρ τέμνει τὸ γένος εἰς εἴδη. ὧδε δὲ τῆς διαφορᾶς εὐλόγως τὸ εἶδος
-                <lb n="10" xml:id="p143-9"/>προτάττεται, καθὸ τῶν πρός τί ἐστι τὸ εἶδος καὶ τὸ γένος· ὁριζομένου δὲ<note type="apparatus" n="10" target="#p143-9">τὸ εἶδος om. K δὲ] scribas γὰρ</note>
-                <lb n="11" xml:id="p143-10"/>τοῦ γένους πάντως μνήμη τοῦ εἴδους γίνεται· ἀνθέλκει γὰρ τὸ γένος τὸ<note type="apparatus" n="11" target="#p143-10">μνήμη] μνεία V ἐγένετο T</note>
-                <lb n="12" xml:id="p143-11"/>εἶδος. ἐπεὶ οὖν πρὸ ὀλίγου τὸ γένος ὡρισάμεθα, ἀνάγκη ἐστὶ καὶ τὸ εἶδος
-                <lb n="13" xml:id="p143-12"/>ὁρίσασθαι. σχεδὸν δὲ ἐπὶ τοῦ γένους καὶ ἐπὶ τοῦ εἴδους ἡ αὐτὴ διδασκαλία
-                <lb n="14" xml:id="p143-13"/>γίνεται· τῶν γάρ πρός τί εἰσιν. ἀλλὰ μὴν καὶ οὐκ ἠδυνάμεθα τὸ γένος<note type="apparatus" n="14" target="#p143-13">γίνεται Paris. 2089: λέγεται KTV ἐδυνάμεθα V</note>
-                <lb n="15" xml:id="p143-14"/>ὁρίσασθαι καὶ εὐθέως τὴν διαφοράν, καὶ ἐᾶσαι τὸν περὶ τοῦ εἴδους λόγον<note type="apparatus" n="15" target="#p143-14">ἐάσειν V</note>
-                <lb n="16" xml:id="p143-15"/>ἐκκρεμῆ· μνείαν γὰρ τοῦ εἴδους ἐν τῷ ὁρισμῷ τοῦ γένους πεποιήμεθα.<note type="apparatus" n="16" target="#p143-15">ἐποιησάμεθα V</note>
-                <lb n="17" xml:id="p143-16"/>Ἐπεὶ οὖν τὴν τάξιν ἐγνώκαμεν, φέρε καὶ ἐπὶ τὴν λείπουσαν διδασκαλίαν<note type="apparatus" n="17" target="#p143-16">λείπουσαν] λοιπὴν K</note>
-                <lb n="18" xml:id="p143-17"/>χωρήσωμεν· δεῖ γὰρ πρῶτον Ἀριστοτελικῷ νόμῳ κεχρημένους διαστείλασθαι<note type="apparatus" n="18" target="#p143-17">Ἀριστ. νόμῳ] cf. p. 122,29</note>
-                <lb n="19" xml:id="p143-18"/>τὴν ὁμωνυμίαν καὶ εἰπεῖν <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="187r"/> περὶ ποίου σημαινομένου ἐστὶν ὁ
-                <lb n="20" xml:id="p143-19"/>λόγος καὶ ὕστερον τὴν περὶ τούτου διδασκαλίαν προαγαγεῖν· ὁμώνυμος<note type="apparatus" n="20" target="#p143-19">προσαγαγεῖν V</note>
-                <lb n="21" xml:id="p143-20"/>γὰρ φωνὴ τὸ εἶδος καὶ πάντως τοῦτο ἀπαιτεῖ. ἔστιν οὖν διττὸν τὸ εἶδος·
-                <lb n="22" xml:id="p143-21"/>λέγεται γὰρ εἶδος καὶ ἡ μορφή, ὥσπερ καὶ ἐν Φοινίσσαις ὁ Εὐριπίδης φησὶ<note type="apparatus" n="22" target="#p143-21">εἶδος καὶ ἡ μορφή] τὸ εἶδος καὶ μορφή T: καὶ τὸ εἶδος μορφή V ἐν φοινίκῃ V¹: ἐν φοινίσῃ V²; potius in Aeolo (cf. Nauck Trag. Gr. fr. p. 292)</note>
-                <lb n="23" xml:id="p143-22"/>πρῶτον μὲν εἶδος ἄξιον τυραννίδος.
-                <lb n="24" xml:id="p143-23"/>ἀλλὰ μὴν καὶ ἡ συνήθεια τοῦτο αὐτὸ δηλοῖ τὸν εὔμορφον εὐειδῆ καλοῦσα
-                <lb n="25" xml:id="p143-24"/>καὶ τὸν ἄμορφον δυσειδῆ. λέγεται δὲ καὶ εἶδος τὸ ὑποτασσόμενον τῷ<note type="apparatus" n="25" target="#p143-24">δὲ om. K εἶδος καὶ colloc. K</note>
-                <lb n="26" xml:id="p143-25"/>γένει, ὥσπερ ὁ ἄνθρωπος εἶδος τοῦ ζῴου λέγεται. ἐγνωκότες οὖν ποσαχῶς<note type="apparatus" n="26" target="#p143-25">ὁ om. V</note>
-                <lb n="27" xml:id="p143-26"/>λέγεται τὸ εἶδος, φέρε εἴπωμεν καὶ περὶ ποίου σημαινομένου ἐστὶν ὁ
-                <lb n="28" xml:id="p143-27"/>λόγος. περὶ τοῦ κατὰ φιλοσοφίαν τοίνυν εἴδους ὁ λόγος ἡμῖν ὑπάρχει.<note type="apparatus" n="28" target="#p143-27">ἡμῖν ante ὁ λόγος colloc. K</note>
-                <lb n="29" xml:id="p143-28"/>ἀλλὰ πρὸ τῆς τούτου διδασκαλίας ἀναγκαῖον εἰπεῖν τί φιλόψογοί τινες
-                <lb n="30" xml:id="p143-29"/>ἐγκαλοῦσι τῷ φιλοσόφῳ, καὶ ὕστερον ἐπ’ αὐτὴν βαδίσωμεν. ἐγκαλοῦσι δέ<note type="apparatus" n="30" target="#p143-29">βαδίσομεν (sic) ἐπ’ αὐτήν V δέ om. V</note>
-                <lb n="31" xml:id="p143-30"/>τινες λέγοντες ὅτι οὐκ εἶπεν ἐπὶ τοῦ εἴδους πολλαχῶς εἶναι τὸ σημαινόμενον<note type="apparatus" n="31" target="#p143-30">εἶπεν] ἔστιν K</note>
-                <lb n="32" xml:id="p143-31"/>ὥσπερ καὶ ἐπὶ τοῦ γένους. φαμὲν δὲ πρὸς τούτους ὅτι περὶ τοῦ γένους
-                <lb n="33" xml:id="p143-32"/>διαλαμβάνων εἶπε μὴ ἁπλῶς καὶ τὸ εἶδος λέγεσθαι, τοῦτ’ ἔστι μοναχῶς,
-                <lb n="34" xml:id="p143-33"/>λέγων ἔοικε δὲ τὸ γένος καὶ τὸ εἶδος μὴ ἁπλῶς λέγεσθαι. ἕτεροι<note type="apparatus" n="34" target="#p143-33">λέγων Paris. 2089: om. KTV μήτε τὸ γένος μήτε τὸ εἶδος ἁπλῶς Porph.</note>
-              </p>
-              <pb n="144" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n499.jpg"/>
-              <p>
-                <lb n="1" xml:id="p144-0"/>δὲ ἐγκαλοῦσι, καθὸ οὐ λέγει περὶ ποίου σημαινομένου τοῦ εἴδους ἐστὶν
-                <lb n="2" xml:id="p144-1"/>αὐτῷ ὁ λόγος. οἱ δὲ πάνυ κακῶς ἐπιλαμβάνονται· εἰ γὰρ ὅλως περὶ<note type="apparatus" n="2" target="#p144-1">ante ἐπιλαμβ. add. αὐτῶ V</note>
-                <lb n="3" xml:id="p144-2"/>εἴδους διαλαμβάνει, πάντως περὶ τοῦ κατὰ φιλοσοφίαν διαλήψεται, ἐπειδὴ<note type="apparatus" n="3" target="#p144-2">διαλήψεται—φιλοσοφίαν (4) om. V</note>
-                <lb n="4" xml:id="p144-3"/>καὶ περὶ τοῦ κατὰ φιλοσοφίαν γένους διέλαβεν. ἐπεὶ οὖν ἠλέγξαμεν τοὺς<note type="apparatus" n="4" target="#p144-3">γένους V2: εἴδους V1</note>
-                <lb n="5" xml:id="p144-4"/>μάτην ἐγκαλοῦντας τῷ φιλοσόφῳ, φέρε τὴν περὶ τοῦ εἴδους διδασκαλίαν, ὡς
-                <lb n="6" xml:id="p144-5"/>ἐπηγγειλάμεθα, σαφηνίσωμεν.<note type="apparatus" n="6" target="#p144-5">σαφην.] ἐμφανίσωμεν V</note>
-                <lb n="7" xml:id="p144-6"/>Τριχῶς τοίνυν ὁρίζεται τὸ εἶδος· λέγεται γὰρ εἶδος καὶ τὸ ὑποτασσόμενον<note type="apparatus" n="7" target="#p144-6">ὁρίζονται KT</note>
-                <lb n="8" xml:id="p144-7"/>τῷ γένει, λέγεται δὲ εἶδος καὶ οὗ κατηγορεῖται τὸ γένος,
-                <lb n="9" xml:id="p144-8"/>ἀλλὰ μὴν καὶ τὸ κατὰ πλειόνων καὶ διαφερόντων τῷ ἀριθμῷ ἐν
-                <lb n="10" xml:id="p144-9"/>τῷ τί ἐστι κατηγορούμενον. ἰστέον δὲ ὅτι οἱ πρῶτοι δύο ὁρισμοὶ κοινωνίαν<note type="apparatus" n="10" target="#p144-9">δὲ om. K δύο πρῶτοι colloc. T</note>
-                <lb n="11" xml:id="p144-10"/>ἔχουσι πρὸς ἀλλήλους καὶ διαφοράν· καὶ κοινωνίαν μέν, καθὸ οἱ δύο
-                <lb n="12" xml:id="p144-11"/>τὸ εἶδος ὁρίζονται, διαφορὰν δέ, καθὸ ὁ μὲν πρῶτος ἔχει τὴν σχέσιν ἀπὸ<note type="apparatus" n="12" target="#p144-11">καθὸ ὁ μὲν om. V</note>
-                <lb n="13" xml:id="p144-12"/>τοῦ εἴδους ἐπὶ τὸ γένος χωροῦσαν ὁ λέγων τὸ ὑποτασσόμενον τῷ γένει,
-                <lb n="14" xml:id="p144-13"/>ὁ δὲ ἕτερος ἀπὸ τοῦ γένους ἐπὶ τὸ εἶδος ὁ λέγων οὗ κατηγορεῖται τὸ
-                <lb n="15" xml:id="p144-14"/>γένος. ἀλλὰ μὴν καὶ ὁ τρίτος κοινωνίαν ἔχει πρὸς τούτους καὶ διαφοράν·<note type="apparatus" n="15" target="#p144-14">διαφορὰν ἔχει . . καὶ κοιν. colloc. TV</note>
-                <lb n="16" xml:id="p144-15"/>κοινωνίαν μέν, καθὸ καὶ αὐτὸς τὸ εἶδος ὁρίζεται, διαφορὰν δέ, καθὸ αὐτὸς
-                <lb n="17" xml:id="p144-16"/>μὲν τοῦ εἰδικωτάτου εἴδους κατηγορεῖται, αὐτοὶ δὲ τοῦ ἀλλεπαλλήλου. καὶ<note type="apparatus" n="17" target="#p144-16">ἀλλεπαλλήλου K: ἐπαλλήλου TV (cf. v. 21)</note>
-                <lb n="18" xml:id="p144-17"/>εἰδικώτατον μέν, ὅτι φησὶν εἶδός ἐστι τὸ κατὰ πλειόνων καὶ διαφερόντων<note type="apparatus" n="18" target="#p144-17">ὅτι om. V</note>
-                <lb n="19" xml:id="p144-18"/>τῷ ἀριθμῷ ἐν τῷ τί ἐστι κατηγορούμενον (τὸ τοιοῦτον
-                <lb n="20" xml:id="p144-19"/>δὲ σημαίνει τὸν ἄνθρωπον· ὁ γὰρ ἄνθρωπος πολλῶν κατηγορεῖται διαφερόντων<note type="apparatus" n="20-21" target="#p144-19 #p144-20">διαφερόντων om. TV</note>
-                <lb n="21" xml:id="p144-20"/>τῷ ἀριθμῷ), ἀλλεπαλλήλου δὲ οὗτοι κατηγοροῦνται, καθὸ οὐχ<note type="apparatus" n="21" target="#p144-20">τῷ om. K ἀλλεπάλληλοι T</note>
-                <lb n="22" xml:id="p144-21"/>ὁρίζουσι τὸ εἶδος τὸ κατὰ πλειόνων καὶ διαφερόντων τῷ ἀριθμῷ ἐν τῷ τί
-                <lb n="23" xml:id="p144-22"/>ἐστι κατηγορούμενον, ἀλλὰ τὸ εἶδος τὸ ὑποτασσόμενον <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="187v"/> τῷ γένει καὶ οὗ
-                <lb n="24" xml:id="p144-23"/>κατηγορεῖται τὸ γένος. δυνατὸν δὲ τοῦτο καὶ ἐπὶ τοῦ ἀνθρώπου λαμβάνεσθαι<note type="apparatus" n="24" target="#p144-23">δυνατὸν— γένος (26) om. K τοῦ (ante ἀνθρ.) Paris. 2089: om. TV</note>
-                <lb n="25" xml:id="p144-24"/>καὶ ἐπὶ τοῦ ζῴου· καὶ γὰρ τὸ ζῷον εἶδός ἐστιν ὑποτασσόμενον τῷ
-                <lb n="26" xml:id="p144-25"/>γένει καὶ οὗ κατηγορεῖται τὸ γένος. τινὲς δὲ διαβάλλουσι τὸν λόγον ὡς
-                <lb n="27" xml:id="p144-26"/>διάλληλον ὄντα· ἐν μὲν γὰρ τῷ ὁρισμῷ τοῦ γένους εἴδους ἐμνησάμεθα,<note type="apparatus" n="27" target="#p144-26">διάλληλον] δι’ ἄλλον V</note>
-                <lb n="28" xml:id="p144-27"/>ἐν δὲ τῷ ὁρισμῷ τοῦ εἴδους γένους ὡσαύτως ἐμνησάμεθα. ἀγνοοῦσι δὲ οἱ
-                <lb n="29" xml:id="p144-28"/>τοιοῦτοι ὅτι μᾶλλον ἐπὶ τῶν πρός τι δεκτέος ἐστὶν ὁ διάλληλος λόγος ἤπερ<note type="apparatus" n="29" target="#p144-28">ὁ διάλλ. δεκτέος ἐστὶν colloc. V δεκτός K λόγος Paris. 2089: om. KTV</note>
-                <lb n="30" xml:id="p144-29"/>ἀποβλητέος. τοὐναντίον δὲ εἰ μὴ δι’ ἀλλήλων ὡρίζοντο, ὑπὸ ἔγκλησιν ἔπιπτον.<note type="apparatus" n="30" target="#p144-29">ἔγκλισιν T</note>
-                <lb n="31" xml:id="p144-30"/>καὶ εὖγε τῆς ἐπιλύσεως, ὅτι οὐ μόνον ἐνέδραμεν εἰς τὰς ἡμετέρας ψυχάς,<note type="apparatus" n="31" target="#p144-30">ἐνέδραμεν] ἐνέδρασεν TV</note>
-                <lb n="32" xml:id="p144-31"/>ἀλλὰ καὶ ἐπὶ ἑτέραν ἡμᾶς ποδηγεῖ ἀπορίαν· εἰκὸς γάρ τινα ἀπορῆσαι διὰ<note type="apparatus" n="32" target="#p144-31">ἀπορίαν ποδηγεῖται V</note>
-                <lb n="33" xml:id="p144-32"/>τί ἐπὶ τοῦ ὑστέρου ὁρισμοῦ οὐκ ἔστι διάλληλος ὁ λόγος· οὔτε γάρ ἐστιν<note type="apparatus" n="33" target="#p144-32">ὑστέρου] scribas τρίτου οὐκ ἔστι] οὐκέτι V οὔτε] an οὐδὲ ?</note><note type="apparatus" n="33" target="#p144-32">p. 145,1 ὁ om. KT</note>
-                <lb n="34" xml:id="p144-33"/>ἐν αὐτῷ μνεία τοῦ γένους· ἄτοπον ἄρα ὑπάρχει τὸ τοιοῦτον. ἀλλ’ ἔστιν<note type="apparatus" n="34" target="#p144-33">ἄρα] γὰρ K τοιοῦτο V</note>
-              </p>
-              <pb n="145" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n500.jpg"/>
-              <p>
-                <lb n="1" xml:id="p145-0"/>εἰπεῖν ὅτι ἔστι μὲν ἐν αὐτῷ διάλληλος ὁ λόγος, ἀλλ’ οὐχ ὥσπερ οἱ πρῶτοι<note type="apparatus" n="1" target="#p145-0">ἔστι supra scr. K</note>
-                <lb n="2" xml:id="p145-1"/>ἔχουσι τὸν διάλληλον λόγον, οὕτω καὶ οὗτος· ἐπὶ μὲν γὰρ ἐκείνων διάλληλος
-                <lb n="3" xml:id="p145-2"/>ὁ λόγος ὑπάρχει, καθὸ τοῦ γένους ἐμνήσατο, ἐπὶ δὲ τούτου, καθὸ
-                <lb n="4" xml:id="p145-3"/>καὶ τὰ ἄτομα εἰσφέρει καὶ ὑπὸ ἀτόμων εἰσφέρεται. ἰστέον δὲ ὅτι ἐπὶ τῶν<note type="apparatus" n="4" target="#p145-3">ante ἐπὶ add. καὶ K</note>
-                <lb n="5" xml:id="p145-4"/>τριῶν ὁρισμῶν τρεῖς σχέσεις νοοῦνται· οἱ μὲν γὰρ δύο πρῶτοι τὴν ἀπὸ<note type="apparatus" n="5" target="#p145-4">πρῶτοι] μίαν V</note>
-                <lb n="6" xml:id="p145-5"/>τοῦ γένους ἐπὶ τὸ εἶδος καὶ τὴν ἀπὸ τοῦ εἴδους ἐπὶ τὸ γένος ἔχουσιν (ὁ<note type="apparatus" n="6" target="#p145-5">ἔχουσιν om. V</note>
-                <lb n="7" xml:id="p145-6"/>γὰρ λέγων οὗ κατηγορεῖται τὸ γένος δηλοῖ τὴν ἀπὸ τοῦ γένους ἐπὶ τὸ<note type="apparatus" n="7" target="#p145-6">γὰρ om. V λέγων ὅτι T</note>
-                <lb n="8" xml:id="p145-7"/>εἶδος, ὁ δὲ λέγων τὸ ὑποτασσόμενον τῷ γένει δηλοῖ τὴν ἀπὸ τοῦ εἴδους
-                <lb n="9" xml:id="p145-8"/>ἐπὶ τὸ γένος), ὁ δὲ τρίτος τὴν πρὸς τὰ ἄτομα ἔχει. οὐδεὶς δὲ τούτων<note type="apparatus" n="9" target="#p145-8">τούτων om. KT</note>
-                <lb n="10" xml:id="p145-9"/>τέλειος ὑπάρχει· οὔτε γὰρ οἱ πρῶτοι ἔχουσιν τὴν πρὸς τὰ ἄτομα σχέσιν
-                <lb n="11" xml:id="p145-10"/>οὔτε ὁ ὕστερος τὴν πρὸς τὸ γένος. διὰ τοῦτο χρὴ μᾶλλον οὕτως ὁρίζειν·<note type="apparatus" n="11" target="#p145-10">οὔτε] οὐδὲ V</note>
-                <lb n="12" xml:id="p145-11"/>εἶδός ἐστι τὸ ὑποτασσόμενον τῷ γένει κατὰ πλειόνων καὶ διαφερόντων τῷ<note type="apparatus" n="12" target="#p145-11">καὶ om. V διαφόρων K</note>
-                <lb n="13" xml:id="p145-12"/>ἀριθμῷ ἐν τῷ τί ἐστι κατηγορούμενον.
-              </p>
-            </div>
-            <div type="textpart" subtype="lemma" n="3">
               <milestone unit="bekker" n="3,21"/>
               <p>
                 <lb n="14" xml:id="p145-13"/>p. 3, 21 Τὸ δὲ εἶδος λέγεται μὲν καὶ ἐπὶ τῆς ἑκάστου μορφῆς.
@@ -2522,7 +2511,7 @@
                 <lb n="18" xml:id="p145-17"/>καλῶς ἔχει ἡ σύνταξις δηλονότι.<note type="apparatus" n="18" target="#p145-17">ante δηλ. add. καὶ V</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="4">
+            <div type="textpart" subtype="lemma" n="2">
               <milestone unit="bekker" n="4,3"/>
               <p>
                 <lb n="19" xml:id="p145-18"/>p. 4, 3 Τὸ λευκὸν τοῦ χρώματος εἶδος.<note type="apparatus" n="19" target="#p145-18">τὸ δὲ λευκὸν Porph. εἶδος τοῦ χρ. colloc. TV</note>
@@ -2530,7 +2519,7 @@
                 <lb n="21" xml:id="p145-20"/>τοῦ μέλανος καὶ ἐπὶ τοῦ ξανθοῦ. εἴδη δὲ αὐτοῦ τὰ τοιαῦτα.<note type="apparatus" n="21" target="#p145-20">ἐπὶ (ante τοῦ μέλ. et τοῦ ξανθ.) om. T</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="5">
+            <div type="textpart" subtype="lemma" n="3">
               <milestone unit="bekker" n="4,4"/>
               <p>
                 <lb n="22" xml:id="p145-21"/>p. 4, 4 Τὸ δὲ τρίγωνον τοῦ σχήματος εἶδος.
@@ -2548,7 +2537,7 @@
                 <lb n="3" xml:id="p146-2"/>εἶδος αὐτὸ ἐκάλεσεν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="6">
+            <div type="textpart" subtype="lemma" n="4">
               <milestone unit="bekker" n="4,4"/>
               <p>
                 <lb n="4" xml:id="p146-3"/>p. 4,4 Εἰ δὲ καὶ τὸ γένος ἀποδιδόντες τοῦ εἴδους μεμνήμεθα<note type="apparatus" n="4" target="#p146-3">καὶ om. K ἐμνησάμεθα KT</note>
@@ -2562,21 +2551,21 @@
                 <lb n="12" xml:id="p146-11"/>πρός τι ὄντα οὐκ ἀποβάλλεται τὸν διάλληλον λόγον, τοὐναντίον δὲ ἀσπάζεται.<note type="apparatus" n="12" target="#p146-11">ἀποβάλλει V</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="7">
+            <div type="textpart" subtype="lemma" n="5">
               <milestone unit="bekker" n="4,8"/>
               <p>
                 <lb n="13" xml:id="p146-12"/>p. 4,8 Ἑκάτερον ἑκατέρου.
                 <lb n="14" xml:id="p146-13"/>Τοῦτ’ ἔστι διττοῦ.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="8">
+            <div type="textpart" subtype="lemma" n="6">
               <milestone unit="bekker" n="4,9"/>
               <p>
                 <lb n="15" xml:id="p146-14"/>p. 4,9 Ἀποδιδόασιν.
                 <lb n="16" xml:id="p146-15"/>Ἀντὶ τοῦ ὁρίζουσιν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="9">
+            <div type="textpart" subtype="lemma" n="7">
               <milestone unit="bekker" n="4,13"/>
               <p>
                 <lb n="17" xml:id="p146-16"/>p. 4,13 Αἱ δὲ ἄλλαι εἶεν ἂν καὶ τῶν μὴ εἰδικωτάτων.
@@ -3626,108 +3615,104 @@
             </div>
           </div>
           <div type="textpart" subtype="section" n="23">
+            <head><lb n="21" xml:id="p172-20"/>Πρᾶξις κγʹ.<note type="apparatus" n="21" target="#p172-20">πρᾶξις κγʹ om. T κγʹ scripsi: κβʹ KV</note></head>
+            <milestone unit="topic" n="Περὶ διαφορᾶς"/>
+            <p>
+              <lb n="22" xml:id="p172-21"/>Περὶ διαφορᾶς.<note type="apparatus" n="22" target="#p172-21">τῆς διαφορᾶς V</note>
+              <lb n="23" xml:id="p172-22"/>Μετὰ τὴν ἑκατέρων τῶν ἄκρων διδασκαλίαν χωρητέον καὶ ἐπὶ τὴν
+              <lb n="24" xml:id="p172-23"/>διαφορὰν τρίτην εἰληφυῖαν τάξιν· παρακεχώρηκε δὲ τῷ εἴδει τῆς τάξεως,<note type="apparatus" n="24" target="#p172-23">et p. 173,2 παρακεχώρηκε scripsi: παρακεχωρήκασι libri</note>
+            </p>
+            <pb n="173" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n528.jpg"/>
+            <p>
+              <lb n="1" xml:id="p173-0"/>εἰ καὶ φύσει προτερεύει, διὰ τὸ γειτνιάζειν τῷ γένει. οὐ μόνον δὲ τούτου<note type="apparatus" n="1" target="#p173-0">πρωτερεύει V¹ μόνον Paris. 2089: μὴν KTV</note>
+              <lb n="2" xml:id="p173-1"/>ἕνεκα τῷ εἴδει παρακεχώρηκε τῆς τάξεως, ἀλλ’ ἵνα μὴ διασπασμὸς τῶν<note type="apparatus" n="2" target="#p173-1">εἵνεκα K</note><note type="apparatus" n="2-3" target="#p173-1 #p173-2">γένηται τῶν διδ. colloc. V</note>
+              <lb n="3" xml:id="p173-2"/>διδασκαλιῶν γένηται· τὸ γὰρ γένος καὶ τὸ εἶδος ἐν τῷ τί ἐστι κατηγοροῦνται,<note type="apparatus" n="3-4" target="#p173-2 #p173-3">κατηγοροῦνται Urb. 35: κατηγορεῖται KTV</note>
+              <lb n="4" xml:id="p173-3"/>ἡ δὲ διαφορὰ καὶ τὸ ἴδιον καὶ τὸ συμβεβηκὸς ἐν τῷ ὁποῖόν τί ἐστιν
+              <lb n="5" xml:id="p173-4"/>εἰ διέλαβεν οὖν μετὰ τὸ γένος περὶ διαφορᾶς, ἤμελλε διασπᾶν τὴν διδασκαλίαν<note type="apparatus" n="5-7" target="#p173-4 #p173-5 #p173-6">ἔμελλε TV</note>
+              <lb n="6" xml:id="p173-5"/>τῶν πρός τι, ἀλλὰ μὴν καὶ τῶν ὁποῖόν τί ἐστιν· ἡ γὰρ διαφορὰ
+              <lb n="7" xml:id="p173-6"/>ἤμελλε μεσάζεσθαι ἐκ γένους καὶ εἴδους διασπῶσα τὰ πρός τι, καὶ τὸ εἶδος
+              <lb n="8" xml:id="p173-7"/>δὲ μεσα<milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="198v"/>ζόμενον ἐκ διαφορᾶς καὶ ἰδίου ἔμελλε διασπᾶν τὰ ἐν τῷ ὁποῖον
+              <lb n="9" xml:id="p173-8"/>τί ἐστι κατηγορούμενα.
+              <lb n="10" xml:id="p173-9"/>Μαθόντες οὖν ἐκ τῶν ἀρτίως καὶ πρώην λεγομένων τὴν δέουσαν τάξιν
+              <lb n="11" xml:id="p173-10"/>εἰληφέναι τὴν διαφορὰν σπουδῇ ἐπ’ αὐτὴν χωρήσωμεν. πρῶτον δὲ τοῖς
+              <lb n="12" xml:id="p173-11"/>διηγορευμένοις κανόσι χρησάμενοι διαστείλωμεν τὴν ὁμωνυμίαν· ὁμώνυμος
+              <lb n="13" xml:id="p173-12"/>γὰρ φωνὴ καὶ ἡ διαφορά. λέγεται τοίνυν διαφορὰ τριχῶς· ἔστι γὰρ ἡ
+              <lb n="14" xml:id="p173-13"/>κοινῶς διαφορὰ καὶ ἡ ἰδίως καὶ ἡ ἰδιαίτατα. καὶ κοινῶς μέν ἐστιν ἡ<note type="apparatus" n="14" target="#p173-13">ἡ (ante ἰδίως) om. T ἡ (ante ἰδιαίτατα) om. KT</note>
+              <lb n="15" xml:id="p173-14"/>σημαίνουσα χωριστὸν συμβεβηκός, ἰδίως δὲ ἡ σημαίνουσα ἀχώριστον, ἰδιαίτατα
+              <lb n="16" xml:id="p173-15"/>δὲ ἡ οὐσίαν παριστῶσα. καὶ τοῦ μὲν πρώτου 〈ὑπόδειγμα〉 τὸ λευκὸν τὸ<note type="apparatus" n="16" target="#p173-15">ὑπόδειγμα inserui</note>
+              <lb n="17" xml:id="p173-16"/>ἐν ἐμοὶ χωριστόν ἐστι· δυνατὸν γάρ ἐστι γενέσθαι τὸ λευκὸν μέλαν. τοῦ δὲ<note type="apparatus" n="17" target="#p173-16">δυνατὸν γάρ ἐστι] δύναται γὰρ V</note>
+              <lb n="18" xml:id="p173-17"/>δευτέρου ἡ γλαυκότης ἡ ἐν ἐμοὶ ἀχώριστός ἐστιν. ὁ γὰρ γλαυκόφθαλμος
+              <lb n="19" xml:id="p173-18"/>οὐκέτι καὶ μελανόφθαλμος. τοῦ δὲ τρίτου· τὸ λογικὸν διακρίνει ἡμᾶς ἐκ<note type="apparatus" n="19" target="#p173-18">an διακρῖνον ? ἐκ] ἀπὸ T</note>
+              <lb n="20" xml:id="p173-19"/>τῶν ἀλόγων· αὕτη γὰρ ἡ διαφορὰ οὐσίαν δηλοῖ. διὰ τί δὲ τρεῖς εἰσιν αἱ
+              <lb n="21" xml:id="p173-20"/>διαφοραὶ καὶ οὔτε πλείους εἰσὶν οὔτε ἐλάττους λέξομεν, μετέπειτα δὲ καὶ<note type="apparatus" n="21" target="#p173-20">εἰσὶν (post πλείους) om. V λέξωμεν T</note>
+              <lb n="22" xml:id="p173-21"/>διὰ τί τοιούτων προσηγοριῶν ἐπέτυχον ἐροῦμεν. τὰ πράγματα διττά ἐστιν,<note type="apparatus" n="22" target="#p173-21">ἐροῦμεν om. K ἐστὶν] εἰσὶν K</note>
+              <lb n="23" xml:id="p173-22"/>ἢ συμβεβηκότα ἢ οὐσία, τὰ συμβεβηκότα ἢ χωριστὰ ἢ ἀχώριστα. καὶ εἰ
+              <lb n="24" xml:id="p173-23"/>μὲν χωριστὸν εἴη τὸ συμβεβηκός, τότε γίνεται ἡ κοινῶς διαφορὰ οἷον τὸ
+              <lb n="25" xml:id="p173-24"/>λευκὸν καὶ τὸ ἐκ τοῦ ἡλίου μέλαν (ταῦτα γὰρ δύναται χωρίζεσθαι), εἰ δὲ<note type="apparatus" n="25" target="#p173-24">τὸ (ante ἐκ) ex τοῦ corr. V</note>
+              <lb n="26" xml:id="p173-25"/>ἀχώριστον εἴη τὸ συμβεβηκός, γίνεται ἡ ἰδίως οἷον ἡ γλαυκότης ἡ σιμότης<note type="apparatus" n="26-27" target="#p173-25 #p173-26">ἡ γρυπ. ἡ σιμ. colloc. T</note>
+              <lb n="27" xml:id="p173-26"/>ἡ γρυπότης τὸ φαλακρὸν τὸ ἐν Αἰθίοπι μέλαν (ταῦτα γὰρ οὐ χωρίζεται),<note type="apparatus" n="27" target="#p173-26">αἰθιοπία V</note>
+              <lb n="28" xml:id="p173-27"/>εἰ δὲ οὐσία ἐστί, τότε γίνεται ἡ ἰδιαίτατα οἷον τὸ λογικὸν τὸ θνητόν· ταῦτα<note type="apparatus" n="28" target="#p173-27">οὐσίαι V</note>
+              <lb n="29" xml:id="p173-28"/>γὰρ οὐσία ἡμῶν εἰσιν. εἰ οὖν διττά ἐστι τὰ πράγματα εἰς τρία δὲ διαιρεῖται,
+              <lb n="30" xml:id="p173-29"/>εὐλόγως καὶ αἱ διαφοραὶ τριτταί εἰσι καὶ οὔτε πλείους οὔτε ἐλάττους.<note type="apparatus" n="30-31" target="#p173-29 #p173-30">ἐλάτους T</note>
+              <lb n="31" xml:id="p173-30"/>ἔστι δὲ καὶ ἄλλως εἰπεῖν· τὰ πράγματα διττά ἐστιν, ἢ χωριστὰ ἢ<note type="apparatus" n="31" target="#p173-30">εἰσὶν (alt. l.) V</note>
+              <lb n="32" xml:id="p173-31"/>ἀχώριστα, καὶ χωριστὰ μὲν οἷον τὸ λευκὸν καὶ τὸ ἐκ τοῦ ἡλίου μέλαν,
+              <lb n="33" xml:id="p173-32"/>τὰ ἀχώριστα δέ εἰσιν ἤτοι συμβεβηκότα ἢ οὐσία. καὶ τὰ χωριστὰ μὲν ποιεῖ<note type="apparatus" n="33-34" target="#p173-32 #p173-33">τὰ (ante ἀχώρ.) Par. 2089: om. KTV (bis)</note><note type="apparatus" n="33" target="#p173-32">ἤτοι καὶ τὰ συμβ. τῇ (πῆ m.²) οὐσία V</note>
+              <lb n="34" xml:id="p173-33"/>τὴν κοινῶς διαφοράν, τὰ ἀχώριστα δὲ εἰ μὲν συμβεβηκότα εἶεν, ποιεῖ τὴν<note type="apparatus" n="34" target="#p173-33">εἶεν] εἰσί V</note>
+              <lb n="35" xml:id="p173-34"/>ἰδίως, εἰ δὲ οὐσία, ποιεῖ τὴν ἰδιαίτατα. καὶ μὴ νομίσῃς τὴν αὐτὴν εἶναι τῇ
+            </p>
+            <pb n="174" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n529.jpg"/>
+            <p>
+              <lb n="1" xml:id="p174-0"/>πρώτῃ ταύτην τὴν διαίρεσιν· ἐν μὲν γὰρ τῇ πρώτῃ πάντα τὰ πράγματα<note type="apparatus" n="1" target="#p174-0">τὴν (post ταύτην) om. V</note>
+              <lb n="2" xml:id="p174-1"/>διελάβομεν εἰς οὐσίαν καὶ συμβεβηκότα καὶ τὰ συμβεβηκότα εἰς χωριστὰ<note type="apparatus" n="2" target="#p174-1">καὶ τὰ συμβεβηκότα om. V</note>
+              <lb n="3" xml:id="p174-2"/>καὶ ἀχώριστα, ἐν δὲ τῇ δευτέρᾳ εἰς χωριστὰ καὶ ἀχώριστα, τὰ ἀχώριστα<note type="apparatus" n="3" target="#p174-2">ἐν iter. V</note>
+              <lb n="4" xml:id="p174-3"/>δὲ εἰς συμβεβηκότα καὶ οὐσίαν. φθάνει οὖν ἐν τῇ πρώτῃ τὰ συμβεβηκότα
+              <lb n="5" xml:id="p174-4"/>ὁμοῦ εἶναι, τά τε χωριστὰ καὶ τὰ ἀχώριστα, ἐν δὲ τῇ δευτέρᾳ οὐχ οὕτως·<note type="apparatus" n="5" target="#p174-4">τὰ (ante ἀχώρ.) om. T*</note>
+              <lb n="6" xml:id="p174-5"/>τὸ γὰρ ἀχώριστον συμβεβηκὸς μετὰ τῆς οὐσίας εὑρίσκεται· οὕτω γὰρ<milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="199r"/>
+              <lb n="7" xml:id="p174-6"/>φαμεν τὸ ἀχώριστον διαιρεῖσθαι, εἰς οὐσίαν καὶ συμβεβηκότα. τάττεται δὲ
+              <lb n="8" xml:id="p174-7"/>μετὰ τῶν δύο, ὅτι καὶ τῶν δύο μετέχει· τῶν μὲν γὰρ συμβεβηκότων ἔχει τὸ<note type="apparatus" n="8" target="#p174-7">ἔχει] an μετέχει ?</note>
+              <lb n="9" xml:id="p174-8"/>ἐπουσιῶδες τῆς δὲ οὐσίας τὸ ἀχώριστον. τρίτην δὲ διαίρεσιν διαθησόμεθα,<note type="apparatus" n="9" target="#p174-8">διαθησ.] παραθησόμεθα V²</note>
+              <lb n="10" xml:id="p174-9"/>ἥν φησι καὶ ὁ Πορφύριος, ὀνόμασι μὲν τῶν προειρημένων διαφέρουσαν<note type="apparatus" n="10" target="#p174-9">φησι post προειρ. transp. KT καὶ ὁ V²: καὶ V¹: ὁ KT διαφέρουσαν Paris. 2089: διαφέρειν KTV</note>
+              <lb n="11" xml:id="p174-10"/>πράγμασι δὲ τὴν αὐτὴν οὖσαν. καὶ ἔστι μὲν ἡ οὐσία ἄλλο, τὸ συμβεβηκὸς<note type="apparatus" n="11" target="#p174-10">οὖσαν] οὐσίαν V¹</note>
+              <lb n="12" xml:id="p174-11"/>δὲ ἀλλοῖον. διὰ τί δὲ ἡ οὐσία ἄλλο καὶ τὸ συμβεβηκὸς ἀλλοῖον, τὸ κείμενον<note type="apparatus" n="12" target="#p174-11">διὰ τί — ἀλλοῖον in mrg. suppl. V² καὶ τὸ συμβ.] τὸ συμβ. δὲ V</note>
+              <lb n="13" xml:id="p174-12"/>ἡμᾶς διδάξει. θάτερον δὲ τούτων τῶν σκελῶν ποιεῖ δύο συζυγίας·<note type="apparatus" n="13" target="#p174-12">δὲ V²: γὰρ KTV¹</note>
+              <lb n="14" xml:id="p174-13"/>ἄλλο χωριστὸν καὶ ἄλλο ἀχώριστον καὶ ἀλλοῖον χωριστὸν καὶ ἀλλοῖον<note type="apparatus" n="14" target="#p174-13">καὶ ἀλλοῖον — δύο (15) om. K</note>
+              <lb n="15" xml:id="p174-14"/>ἀχώριστον. εἰσὶ δὲ καὶ ἄλλαι δύο· ἄλλο καὶ ἀλλοῖον, χωριστὸν καὶ ἀχώριστον.
+              <lb n="16" xml:id="p174-15"/>πᾶσαι δὲ ἕξ εἰσι, καὶ τούτων αἱ μὲν τρεῖς συνίστανται καὶ τρεῖς<note type="apparatus" n="16" target="#p174-15">τούτων ex τῶν corr. V² καὶ τρεῖς] αἱ δὲ τρεῖς in ras. V²</note>
+              <lb n="17" xml:id="p174-16"/>εἰσιν ἀσύστατοι. συνίστανται μὲν αἱ ὑπάλληλοι καὶ μία τῶν διαγωνίων,
+              <lb n="18" xml:id="p174-17"/>αἱ δὲ λοιπαὶ οὐκέτι, φημὶ δὲ αἱ ἐναντίως ἔχουσαι καὶ μία τῶν διαγωνίων·<note type="apparatus" n="18" target="#p174-17">αἱ δὲ λοιπαὶ — διαγωνίων om. V (ἐν ἄλλω οὕτως· συνίστανται μὲν αἱ διαγώνιοι καὶ μία τῶν ὑπαλλήλων, αἱ λοιπαὶ δὲ οὐκέτι, φημὶ δὲ τὰς ἐναντίως ἐχούσας καὶ μίαν τῶν ὑπαλλήλων· οὐ συνίσταται γὰρ ἡ λέγουσα τὸ ἄλλο καὶ τὸ ἀλλοῖον add. in mrg. V³) λοιπαὶ δὲ colloc. T αἱ (post δὲ)] καὶ K</note>
+              <lb n="19" xml:id="p174-18"/>οὐ συνίσταται γὰρ ἡ λέγουσα τὸ ἄλλο καὶ τὸ ἀλλοῖον (πῶς γὰρ τὸ διαφέρον<note type="apparatus" n="19" target="#p174-18">γὰρ Par. 2089: δὲ KTV</note>
+              <lb n="20" xml:id="p174-19"/>οὐσιωδῶς καὶ ἐπουσιωδῶς διαφέρει;), οὔτε ἡ λέγουσα τὸ χωριστὸν
+              <lb n="21" xml:id="p174-20"/>καὶ ἀχώριστον (πῶς γὰρ τὸ χωριστὸν καὶ ἀχώριστον;), οὔτε μὴν ἡ μία<note type="apparatus" n="21" target="#p174-20">καὶ ἀχώρ. — καὶ ἀχώρ. om. V (ἐν ἄλλω οὕτως· οὔτε ἡ λέγουσα τὸ χωριστὸν καὶ ἀχώριστον· πῶς γὰρ τὸ χωριστὸν καὶ ἀχώριστον; οὔτε μὴν ἡ μία τῶν ὑπαλλήλων, φημὶ δὲ τὴν λέγουσαν ἄλλο χωριστόν· τὸ οὐσιῶδες γὰρ ἀχώριστόν ἐστι add. in mrg. V³) πῶς γὰρ — καὶ ἀχώρ. om. K ante οὔτε add. καὶ V</note>
+              <lb n="22" xml:id="p174-21"/>τῶν διαγωνίων, φημὶ δὲ ἡ λέγουσα ἄλλο χωριστόν· τὸ οὐσιῶδες γὰρ ἀχώριστόν<note type="apparatus" n="22" target="#p174-21">τὴν λέγουσαν V</note>
+              <lb n="23" xml:id="p174-22"/>ἐστι. συνίσταται δὲ ἡ λέγουσα ἄλλο ἀχώριστον καὶ ἡ λέγουσα<note type="apparatus" n="23" target="#p174-22">ἄλλο ἀχώρ. — λέγουσα superscr. V²</note>
+              <lb n="24" xml:id="p174-23"/>ἀλλοῖον χωριστὸν καὶ ἀχώριστον. καὶ τὸ μὲν ἀλλοῖον χωριστὸν ποιεῖ τὴν
+              <lb n="25" xml:id="p174-24"/>κοινῶς διαφοράν, τὸ δὲ ἀλλοῖον ἀχώριστον τὴν ἰδίως, τὸ δὲ ἄλλο ἀχώριστον<note type="apparatus" n="25" target="#p174-24">ἀλλοῖον (ante ἀχώρ.) Paris. 2089: om. KTV</note>
+              <lb n="26" xml:id="p174-25"/>τὴν ἰδιαίτατα.
+              <lb n="27" xml:id="p174-26"/>Μαθόντες οὖν διὰ τί τρεῖς εἰσιν αἱ διαφοραί, φέρε κατὰ τὴν ἡμετέραν
+              <lb n="28" xml:id="p174-27"/>ἐπαγγελίαν εἴπωμεν διὰ τί καὶ τῶν τοιούτων ἔτυχον προσηγοριῶν. ἡ
+              <lb n="29" xml:id="p174-28"/>δηλοῦσα χωριστὸν συμβεβηκὸς κοινῶς διαφορὰ καλεῖται, ὅτι κοινῶς ἔχει<note type="apparatus" n="29" target="#p174-28">post συμβεβηκὸς VII fere litt. eras. V</note>
+            </p>
+            <pb n="175" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n530.jpg"/>
+            <p>
+              <lb n="1" xml:id="p175-0"/>τἀναντία, κἂν μὴ ἐν τῷ αὐτῷ χρόνῳ· τὸ γὰρ λευκὸν δύναται ἐν διαφόρῳ<note type="apparatus" n="1" target="#p175-0">post δύναται add. καὶ K</note>
+              <lb n="2" xml:id="p175-1"/>χρόνῳ καὶ μέλαν εἶναι, ὁ κινούμενος δύναται ἠρεμεῖν. ἰδίως δὲ διαφορὰ<note type="apparatus" n="2" target="#p175-1">ὁ κινούμενός τε δύναται καὶ ἠρεμεῖν V</note>
+              <lb n="3" xml:id="p175-2"/>λέγεται ἡ ἀχώριστον συμβεβηκὸς δηλοῦσα, ἐπειδὴ τἀναντία οὐ δηλοῖ ὑπὸ
+              <lb n="4" xml:id="p175-3"/>τοῦ αὐτοῦ μετέχεσθαί ποτε· οὔτε γὰρ ὁ φαλακρὸς δύναται κομήτης εἶναι,<note type="apparatus" n="4" target="#p175-3">αὐτοῦ om. V καὶ κομήτης V</note>
+              <lb n="5" xml:id="p175-4"/>κἂν ἀμειφθείη ὁ χρόνος, οὔτε τὸ μέλαν τοῦ Αἰθίοπος 〈ἐν〉 διαφόρῳ χρόνῳ εἰς<note type="apparatus" n="5" target="#p175-4">an ἀμειφθῇ? ἐν addidi</note>
+              <lb n="6" xml:id="p175-5"/>λευκὸν ἀμείβεται, οὔτε ὁ γλαυκόφθαλμος μελανόφθαλμος γίνεται. ταῦτα<note type="apparatus" n="6" target="#p175-5">καὶ μελανόφθ. V</note>
+              <lb n="7" xml:id="p175-6"/>οὖν ἐπειδὴ οὐ χωρίζεται, ἰδίως ἔχει τὴν διαφορὰν καὶ ἴδιά ἐστιν. ἰδιαίτατα<note type="apparatus" n="7" target="#p175-6">οὐ om. K</note>
+              <lb n="8" xml:id="p175-7"/>δὲ λέγεται ἡ οὐσίαν δηλοῦσα, ἐπειδὴ ἰδίως ὑπάρχει τινὶ καὶ ἀχωρίστως.
+              <lb n="9" xml:id="p175-8"/>καὶ καλῶς μὲν τὴν δηλοῦσαν ἀχώριστον συμβεβηκὸς ἰδίως καλοῦμεν,
+              <lb n="10" xml:id="p175-9"/>καλῶς δὲ καὶ τὴν δηλοῦσαν οὐσίαν ἰδιαίτατα ὑπερθετικῇ φωνῇ χρησάμενοι·<note type="apparatus" n="10" target="#p175-9">καὶ om. V</note>
+              <lb n="11" xml:id="p175-10"/>πλέον γὰρ τῆς ἀχώριστον συμβεβηκὸς δηλούσης ἡ σημαίνουσα
+              <lb n="12" xml:id="p175-11"/>οὐσίαν ἀχώριστόν ἐστιν· <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="199v"/> ἐπὶ γὰρ τῶν οὐσιωδῶν διαφορῶν οὐ δύνασαι<note type="apparatus" n="12" target="#p175-11">ἀχώριστος K</note>
+              <lb n="13" xml:id="p175-12"/>χωρισμὸν νοῆσαι οὔτε ἐννοίᾳ οὔτε ἐνεργείᾳ, ἐπὶ δὲ τῶν σημαινουσῶν
+              <lb n="14" xml:id="p175-13"/>ἀχώριστον συμβεβηκὸς δύνασαι χωρισμὸν νοῆσαι ἐννοίᾳ· τὸν γὰρ γλαυκόφθαλμον
+              <lb n="15" xml:id="p175-14"/>εἰ νοήσεις μελανόφθαλμον, οὐδὲν λυμαίνῃ τῷ ὑποκειμένῳ, ἄλογον<note type="apparatus" n="15" target="#p175-14">λυμαίνεις T</note><note type="apparatus" n="15-16" target="#p175-14 #p175-15">ἄλογον — ὑποκειμένῳ om. T ἄλογον δ’ εἰ] λογικὸν δὲ εἰ οὐ V</note>
+              <lb n="16" xml:id="p175-15"/>δ’ εἰ νοήσεις, λυμαίνῃ τῷ ὑποκειμένῳ· ἐκτὸς γὰρ τοῦ λογικοῦ οὐκ ἔστιν
+              <lb n="17" xml:id="p175-16"/>ἄνθρωπος.
+            </p>
             <div type="textpart" subtype="lemma" n="1">
-              <quote type="lemma">
-                <lb n="21" xml:id="p172-20"/>Πρᾶξις κγʹ.<note type="apparatus" n="21" target="#p172-20">πρᾶξις κγʹ om. T κγʹ scripsi: κβʹ KV</note>
-              </quote>
-              <milestone unit="topic" n="Περὶ διαφορᾶς"/>
-              <p>
-                <lb n="22" xml:id="p172-21"/>Περὶ διαφορᾶς.<note type="apparatus" n="22" target="#p172-21">τῆς διαφορᾶς V</note>
-                <lb n="23" xml:id="p172-22"/>Μετὰ τὴν ἑκατέρων τῶν ἄκρων διδασκαλίαν χωρητέον καὶ ἐπὶ τὴν
-                <lb n="24" xml:id="p172-23"/>διαφορὰν τρίτην εἰληφυῖαν τάξιν· παρακεχώρηκε δὲ τῷ εἴδει τῆς τάξεως,<note type="apparatus" n="24" target="#p172-23">et p. 173,2 παρακεχώρηκε scripsi: παρακεχωρήκασι libri</note>
-              </p>
-              <pb n="173" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n528.jpg"/>
-              <p>
-                <lb n="1" xml:id="p173-0"/>εἰ καὶ φύσει προτερεύει, διὰ τὸ γειτνιάζειν τῷ γένει. οὐ μόνον δὲ τούτου<note type="apparatus" n="1" target="#p173-0">πρωτερεύει V¹ μόνον Paris. 2089: μὴν KTV</note>
-                <lb n="2" xml:id="p173-1"/>ἕνεκα τῷ εἴδει παρακεχώρηκε τῆς τάξεως, ἀλλ’ ἵνα μὴ διασπασμὸς τῶν<note type="apparatus" n="2" target="#p173-1">εἵνεκα K</note><note type="apparatus" n="2-3" target="#p173-1 #p173-2">γένηται τῶν διδ. colloc. V</note>
-                <lb n="3" xml:id="p173-2"/>διδασκαλιῶν γένηται· τὸ γὰρ γένος καὶ τὸ εἶδος ἐν τῷ τί ἐστι κατηγοροῦνται,<note type="apparatus" n="3-4" target="#p173-2 #p173-3">κατηγοροῦνται Urb. 35: κατηγορεῖται KTV</note>
-                <lb n="4" xml:id="p173-3"/>ἡ δὲ διαφορὰ καὶ τὸ ἴδιον καὶ τὸ συμβεβηκὸς ἐν τῷ ὁποῖόν τί ἐστιν
-                <lb n="5" xml:id="p173-4"/>εἰ διέλαβεν οὖν μετὰ τὸ γένος περὶ διαφορᾶς, ἤμελλε διασπᾶν τὴν διδασκαλίαν<note type="apparatus" n="5-7" target="#p173-4 #p173-5 #p173-6">ἔμελλε TV</note>
-                <lb n="6" xml:id="p173-5"/>τῶν πρός τι, ἀλλὰ μὴν καὶ τῶν ὁποῖόν τί ἐστιν· ἡ γὰρ διαφορὰ
-                <lb n="7" xml:id="p173-6"/>ἤμελλε μεσάζεσθαι ἐκ γένους καὶ εἴδους διασπῶσα τὰ πρός τι, καὶ τὸ εἶδος
-                <lb n="8" xml:id="p173-7"/>δὲ μεσα<milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="198v"/>ζόμενον ἐκ διαφορᾶς καὶ ἰδίου ἔμελλε διασπᾶν τὰ ἐν τῷ ὁποῖον
-                <lb n="9" xml:id="p173-8"/>τί ἐστι κατηγορούμενα.
-                <lb n="10" xml:id="p173-9"/>Μαθόντες οὖν ἐκ τῶν ἀρτίως καὶ πρώην λεγομένων τὴν δέουσαν τάξιν
-                <lb n="11" xml:id="p173-10"/>εἰληφέναι τὴν διαφορὰν σπουδῇ ἐπ’ αὐτὴν χωρήσωμεν. πρῶτον δὲ τοῖς
-                <lb n="12" xml:id="p173-11"/>διηγορευμένοις κανόσι χρησάμενοι διαστείλωμεν τὴν ὁμωνυμίαν· ὁμώνυμος
-                <lb n="13" xml:id="p173-12"/>γὰρ φωνὴ καὶ ἡ διαφορά. λέγεται τοίνυν διαφορὰ τριχῶς· ἔστι γὰρ ἡ
-                <lb n="14" xml:id="p173-13"/>κοινῶς διαφορὰ καὶ ἡ ἰδίως καὶ ἡ ἰδιαίτατα. καὶ κοινῶς μέν ἐστιν ἡ<note type="apparatus" n="14" target="#p173-13">ἡ (ante ἰδίως) om. T ἡ (ante ἰδιαίτατα) om. KT</note>
-                <lb n="15" xml:id="p173-14"/>σημαίνουσα χωριστὸν συμβεβηκός, ἰδίως δὲ ἡ σημαίνουσα ἀχώριστον, ἰδιαίτατα
-                <lb n="16" xml:id="p173-15"/>δὲ ἡ οὐσίαν παριστῶσα. καὶ τοῦ μὲν πρώτου 〈ὑπόδειγμα〉 τὸ λευκὸν τὸ<note type="apparatus" n="16" target="#p173-15">ὑπόδειγμα inserui</note>
-                <lb n="17" xml:id="p173-16"/>ἐν ἐμοὶ χωριστόν ἐστι· δυνατὸν γάρ ἐστι γενέσθαι τὸ λευκὸν μέλαν. τοῦ δὲ<note type="apparatus" n="17" target="#p173-16">δυνατὸν γάρ ἐστι] δύναται γὰρ V</note>
-                <lb n="18" xml:id="p173-17"/>δευτέρου ἡ γλαυκότης ἡ ἐν ἐμοὶ ἀχώριστός ἐστιν. ὁ γὰρ γλαυκόφθαλμος
-                <lb n="19" xml:id="p173-18"/>οὐκέτι καὶ μελανόφθαλμος. τοῦ δὲ τρίτου· τὸ λογικὸν διακρίνει ἡμᾶς ἐκ<note type="apparatus" n="19" target="#p173-18">an διακρῖνον ? ἐκ] ἀπὸ T</note>
-                <lb n="20" xml:id="p173-19"/>τῶν ἀλόγων· αὕτη γὰρ ἡ διαφορὰ οὐσίαν δηλοῖ. διὰ τί δὲ τρεῖς εἰσιν αἱ
-                <lb n="21" xml:id="p173-20"/>διαφοραὶ καὶ οὔτε πλείους εἰσὶν οὔτε ἐλάττους λέξομεν, μετέπειτα δὲ καὶ<note type="apparatus" n="21" target="#p173-20">εἰσὶν (post πλείους) om. V λέξωμεν T</note>
-                <lb n="22" xml:id="p173-21"/>διὰ τί τοιούτων προσηγοριῶν ἐπέτυχον ἐροῦμεν. τὰ πράγματα διττά ἐστιν,<note type="apparatus" n="22" target="#p173-21">ἐροῦμεν om. K ἐστὶν] εἰσὶν K</note>
-                <lb n="23" xml:id="p173-22"/>ἢ συμβεβηκότα ἢ οὐσία, τὰ συμβεβηκότα ἢ χωριστὰ ἢ ἀχώριστα. καὶ εἰ
-                <lb n="24" xml:id="p173-23"/>μὲν χωριστὸν εἴη τὸ συμβεβηκός, τότε γίνεται ἡ κοινῶς διαφορὰ οἷον τὸ
-                <lb n="25" xml:id="p173-24"/>λευκὸν καὶ τὸ ἐκ τοῦ ἡλίου μέλαν (ταῦτα γὰρ δύναται χωρίζεσθαι), εἰ δὲ<note type="apparatus" n="25" target="#p173-24">τὸ (ante ἐκ) ex τοῦ corr. V</note>
-                <lb n="26" xml:id="p173-25"/>ἀχώριστον εἴη τὸ συμβεβηκός, γίνεται ἡ ἰδίως οἷον ἡ γλαυκότης ἡ σιμότης<note type="apparatus" n="26-27" target="#p173-25 #p173-26">ἡ γρυπ. ἡ σιμ. colloc. T</note>
-                <lb n="27" xml:id="p173-26"/>ἡ γρυπότης τὸ φαλακρὸν τὸ ἐν Αἰθίοπι μέλαν (ταῦτα γὰρ οὐ χωρίζεται),<note type="apparatus" n="27" target="#p173-26">αἰθιοπία V</note>
-                <lb n="28" xml:id="p173-27"/>εἰ δὲ οὐσία ἐστί, τότε γίνεται ἡ ἰδιαίτατα οἷον τὸ λογικὸν τὸ θνητόν· ταῦτα<note type="apparatus" n="28" target="#p173-27">οὐσίαι V</note>
-                <lb n="29" xml:id="p173-28"/>γὰρ οὐσία ἡμῶν εἰσιν. εἰ οὖν διττά ἐστι τὰ πράγματα εἰς τρία δὲ διαιρεῖται,
-                <lb n="30" xml:id="p173-29"/>εὐλόγως καὶ αἱ διαφοραὶ τριτταί εἰσι καὶ οὔτε πλείους οὔτε ἐλάττους.<note type="apparatus" n="30-31" target="#p173-29 #p173-30">ἐλάτους T</note>
-                <lb n="31" xml:id="p173-30"/>ἔστι δὲ καὶ ἄλλως εἰπεῖν· τὰ πράγματα διττά ἐστιν, ἢ χωριστὰ ἢ<note type="apparatus" n="31" target="#p173-30">εἰσὶν (alt. l.) V</note>
-                <lb n="32" xml:id="p173-31"/>ἀχώριστα, καὶ χωριστὰ μὲν οἷον τὸ λευκὸν καὶ τὸ ἐκ τοῦ ἡλίου μέλαν,
-                <lb n="33" xml:id="p173-32"/>τὰ ἀχώριστα δέ εἰσιν ἤτοι συμβεβηκότα ἢ οὐσία. καὶ τὰ χωριστὰ μὲν ποιεῖ<note type="apparatus" n="33-34" target="#p173-32 #p173-33">τὰ (ante ἀχώρ.) Par. 2089: om. KTV (bis)</note><note type="apparatus" n="33" target="#p173-32">ἤτοι καὶ τὰ συμβ. τῇ (πῆ m.²) οὐσία V</note>
-                <lb n="34" xml:id="p173-33"/>τὴν κοινῶς διαφοράν, τὰ ἀχώριστα δὲ εἰ μὲν συμβεβηκότα εἶεν, ποιεῖ τὴν<note type="apparatus" n="34" target="#p173-33">εἶεν] εἰσί V</note>
-                <lb n="35" xml:id="p173-34"/>ἰδίως, εἰ δὲ οὐσία, ποιεῖ τὴν ἰδιαίτατα. καὶ μὴ νομίσῃς τὴν αὐτὴν εἶναι τῇ
-              </p>
-              <pb n="174" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n529.jpg"/>
-              <p>
-                <lb n="1" xml:id="p174-0"/>πρώτῃ ταύτην τὴν διαίρεσιν· ἐν μὲν γὰρ τῇ πρώτῃ πάντα τὰ πράγματα<note type="apparatus" n="1" target="#p174-0">τὴν (post ταύτην) om. V</note>
-                <lb n="2" xml:id="p174-1"/>διελάβομεν εἰς οὐσίαν καὶ συμβεβηκότα καὶ τὰ συμβεβηκότα εἰς χωριστὰ<note type="apparatus" n="2" target="#p174-1">καὶ τὰ συμβεβηκότα om. V</note>
-                <lb n="3" xml:id="p174-2"/>καὶ ἀχώριστα, ἐν δὲ τῇ δευτέρᾳ εἰς χωριστὰ καὶ ἀχώριστα, τὰ ἀχώριστα<note type="apparatus" n="3" target="#p174-2">ἐν iter. V</note>
-                <lb n="4" xml:id="p174-3"/>δὲ εἰς συμβεβηκότα καὶ οὐσίαν. φθάνει οὖν ἐν τῇ πρώτῃ τὰ συμβεβηκότα
-                <lb n="5" xml:id="p174-4"/>ὁμοῦ εἶναι, τά τε χωριστὰ καὶ τὰ ἀχώριστα, ἐν δὲ τῇ δευτέρᾳ οὐχ οὕτως·<note type="apparatus" n="5" target="#p174-4">τὰ (ante ἀχώρ.) om. T*</note>
-                <lb n="6" xml:id="p174-5"/>τὸ γὰρ ἀχώριστον συμβεβηκὸς μετὰ τῆς οὐσίας εὑρίσκεται· οὕτω γὰρ<milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="199r"/>
-                <lb n="7" xml:id="p174-6"/>φαμεν τὸ ἀχώριστον διαιρεῖσθαι, εἰς οὐσίαν καὶ συμβεβηκότα. τάττεται δὲ
-                <lb n="8" xml:id="p174-7"/>μετὰ τῶν δύο, ὅτι καὶ τῶν δύο μετέχει· τῶν μὲν γὰρ συμβεβηκότων ἔχει τὸ<note type="apparatus" n="8" target="#p174-7">ἔχει] an μετέχει ?</note>
-                <lb n="9" xml:id="p174-8"/>ἐπουσιῶδες τῆς δὲ οὐσίας τὸ ἀχώριστον. τρίτην δὲ διαίρεσιν διαθησόμεθα,<note type="apparatus" n="9" target="#p174-8">διαθησ.] παραθησόμεθα V²</note>
-                <lb n="10" xml:id="p174-9"/>ἥν φησι καὶ ὁ Πορφύριος, ὀνόμασι μὲν τῶν προειρημένων διαφέρουσαν<note type="apparatus" n="10" target="#p174-9">φησι post προειρ. transp. KT καὶ ὁ V²: καὶ V¹: ὁ KT διαφέρουσαν Paris. 2089: διαφέρειν KTV</note>
-                <lb n="11" xml:id="p174-10"/>πράγμασι δὲ τὴν αὐτὴν οὖσαν. καὶ ἔστι μὲν ἡ οὐσία ἄλλο, τὸ συμβεβηκὸς<note type="apparatus" n="11" target="#p174-10">οὖσαν] οὐσίαν V¹</note>
-                <lb n="12" xml:id="p174-11"/>δὲ ἀλλοῖον. διὰ τί δὲ ἡ οὐσία ἄλλο καὶ τὸ συμβεβηκὸς ἀλλοῖον, τὸ κείμενον<note type="apparatus" n="12" target="#p174-11">διὰ τί — ἀλλοῖον in mrg. suppl. V² καὶ τὸ συμβ.] τὸ συμβ. δὲ V</note>
-                <lb n="13" xml:id="p174-12"/>ἡμᾶς διδάξει. θάτερον δὲ τούτων τῶν σκελῶν ποιεῖ δύο συζυγίας·<note type="apparatus" n="13" target="#p174-12">δὲ V²: γὰρ KTV¹</note>
-                <lb n="14" xml:id="p174-13"/>ἄλλο χωριστὸν καὶ ἄλλο ἀχώριστον καὶ ἀλλοῖον χωριστὸν καὶ ἀλλοῖον<note type="apparatus" n="14" target="#p174-13">καὶ ἀλλοῖον — δύο (15) om. K</note>
-                <lb n="15" xml:id="p174-14"/>ἀχώριστον. εἰσὶ δὲ καὶ ἄλλαι δύο· ἄλλο καὶ ἀλλοῖον, χωριστὸν καὶ ἀχώριστον.
-                <lb n="16" xml:id="p174-15"/>πᾶσαι δὲ ἕξ εἰσι, καὶ τούτων αἱ μὲν τρεῖς συνίστανται καὶ τρεῖς<note type="apparatus" n="16" target="#p174-15">τούτων ex τῶν corr. V² καὶ τρεῖς] αἱ δὲ τρεῖς in ras. V²</note>
-                <lb n="17" xml:id="p174-16"/>εἰσιν ἀσύστατοι. συνίστανται μὲν αἱ ὑπάλληλοι καὶ μία τῶν διαγωνίων,
-                <lb n="18" xml:id="p174-17"/>αἱ δὲ λοιπαὶ οὐκέτι, φημὶ δὲ αἱ ἐναντίως ἔχουσαι καὶ μία τῶν διαγωνίων·<note type="apparatus" n="18" target="#p174-17">αἱ δὲ λοιπαὶ — διαγωνίων om. V (ἐν ἄλλω οὕτως· συνίστανται μὲν αἱ διαγώνιοι καὶ μία τῶν ὑπαλλήλων, αἱ λοιπαὶ δὲ οὐκέτι, φημὶ δὲ τὰς ἐναντίως ἐχούσας καὶ μίαν τῶν ὑπαλλήλων· οὐ συνίσταται γὰρ ἡ λέγουσα τὸ ἄλλο καὶ τὸ ἀλλοῖον add. in mrg. V³) λοιπαὶ δὲ colloc. T αἱ (post δὲ)] καὶ K</note>
-                <lb n="19" xml:id="p174-18"/>οὐ συνίσταται γὰρ ἡ λέγουσα τὸ ἄλλο καὶ τὸ ἀλλοῖον (πῶς γὰρ τὸ διαφέρον<note type="apparatus" n="19" target="#p174-18">γὰρ Par. 2089: δὲ KTV</note>
-                <lb n="20" xml:id="p174-19"/>οὐσιωδῶς καὶ ἐπουσιωδῶς διαφέρει;), οὔτε ἡ λέγουσα τὸ χωριστὸν
-                <lb n="21" xml:id="p174-20"/>καὶ ἀχώριστον (πῶς γὰρ τὸ χωριστὸν καὶ ἀχώριστον;), οὔτε μὴν ἡ μία<note type="apparatus" n="21" target="#p174-20">καὶ ἀχώρ. — καὶ ἀχώρ. om. V (ἐν ἄλλω οὕτως· οὔτε ἡ λέγουσα τὸ χωριστὸν καὶ ἀχώριστον· πῶς γὰρ τὸ χωριστὸν καὶ ἀχώριστον; οὔτε μὴν ἡ μία τῶν ὑπαλλήλων, φημὶ δὲ τὴν λέγουσαν ἄλλο χωριστόν· τὸ οὐσιῶδες γὰρ ἀχώριστόν ἐστι add. in mrg. V³) πῶς γὰρ — καὶ ἀχώρ. om. K ante οὔτε add. καὶ V</note>
-                <lb n="22" xml:id="p174-21"/>τῶν διαγωνίων, φημὶ δὲ ἡ λέγουσα ἄλλο χωριστόν· τὸ οὐσιῶδες γὰρ ἀχώριστόν<note type="apparatus" n="22" target="#p174-21">τὴν λέγουσαν V</note>
-                <lb n="23" xml:id="p174-22"/>ἐστι. συνίσταται δὲ ἡ λέγουσα ἄλλο ἀχώριστον καὶ ἡ λέγουσα<note type="apparatus" n="23" target="#p174-22">ἄλλο ἀχώρ. — λέγουσα superscr. V²</note>
-                <lb n="24" xml:id="p174-23"/>ἀλλοῖον χωριστὸν καὶ ἀχώριστον. καὶ τὸ μὲν ἀλλοῖον χωριστὸν ποιεῖ τὴν
-                <lb n="25" xml:id="p174-24"/>κοινῶς διαφοράν, τὸ δὲ ἀλλοῖον ἀχώριστον τὴν ἰδίως, τὸ δὲ ἄλλο ἀχώριστον<note type="apparatus" n="25" target="#p174-24">ἀλλοῖον (ante ἀχώρ.) Paris. 2089: om. KTV</note>
-                <lb n="26" xml:id="p174-25"/>τὴν ἰδιαίτατα.
-                <lb n="27" xml:id="p174-26"/>Μαθόντες οὖν διὰ τί τρεῖς εἰσιν αἱ διαφοραί, φέρε κατὰ τὴν ἡμετέραν
-                <lb n="28" xml:id="p174-27"/>ἐπαγγελίαν εἴπωμεν διὰ τί καὶ τῶν τοιούτων ἔτυχον προσηγοριῶν. ἡ
-                <lb n="29" xml:id="p174-28"/>δηλοῦσα χωριστὸν συμβεβηκὸς κοινῶς διαφορὰ καλεῖται, ὅτι κοινῶς ἔχει<note type="apparatus" n="29" target="#p174-28">post συμβεβηκὸς VII fere litt. eras. V</note>
-              </p>
-              <pb n="175" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n530.jpg"/>
-              <p>
-                <lb n="1" xml:id="p175-0"/>τἀναντία, κἂν μὴ ἐν τῷ αὐτῷ χρόνῳ· τὸ γὰρ λευκὸν δύναται ἐν διαφόρῳ<note type="apparatus" n="1" target="#p175-0">post δύναται add. καὶ K</note>
-                <lb n="2" xml:id="p175-1"/>χρόνῳ καὶ μέλαν εἶναι, ὁ κινούμενος δύναται ἠρεμεῖν. ἰδίως δὲ διαφορὰ<note type="apparatus" n="2" target="#p175-1">ὁ κινούμενός τε δύναται καὶ ἠρεμεῖν V</note>
-                <lb n="3" xml:id="p175-2"/>λέγεται ἡ ἀχώριστον συμβεβηκὸς δηλοῦσα, ἐπειδὴ τἀναντία οὐ δηλοῖ ὑπὸ
-                <lb n="4" xml:id="p175-3"/>τοῦ αὐτοῦ μετέχεσθαί ποτε· οὔτε γὰρ ὁ φαλακρὸς δύναται κομήτης εἶναι,<note type="apparatus" n="4" target="#p175-3">αὐτοῦ om. V καὶ κομήτης V</note>
-                <lb n="5" xml:id="p175-4"/>κἂν ἀμειφθείη ὁ χρόνος, οὔτε τὸ μέλαν τοῦ Αἰθίοπος 〈ἐν〉 διαφόρῳ χρόνῳ εἰς<note type="apparatus" n="5" target="#p175-4">an ἀμειφθῇ? ἐν addidi</note>
-                <lb n="6" xml:id="p175-5"/>λευκὸν ἀμείβεται, οὔτε ὁ γλαυκόφθαλμος μελανόφθαλμος γίνεται. ταῦτα<note type="apparatus" n="6" target="#p175-5">καὶ μελανόφθ. V</note>
-                <lb n="7" xml:id="p175-6"/>οὖν ἐπειδὴ οὐ χωρίζεται, ἰδίως ἔχει τὴν διαφορὰν καὶ ἴδιά ἐστιν. ἰδιαίτατα<note type="apparatus" n="7" target="#p175-6">οὐ om. K</note>
-                <lb n="8" xml:id="p175-7"/>δὲ λέγεται ἡ οὐσίαν δηλοῦσα, ἐπειδὴ ἰδίως ὑπάρχει τινὶ καὶ ἀχωρίστως.
-                <lb n="9" xml:id="p175-8"/>καὶ καλῶς μὲν τὴν δηλοῦσαν ἀχώριστον συμβεβηκὸς ἰδίως καλοῦμεν,
-                <lb n="10" xml:id="p175-9"/>καλῶς δὲ καὶ τὴν δηλοῦσαν οὐσίαν ἰδιαίτατα ὑπερθετικῇ φωνῇ χρησάμενοι·<note type="apparatus" n="10" target="#p175-9">καὶ om. V</note>
-                <lb n="11" xml:id="p175-10"/>πλέον γὰρ τῆς ἀχώριστον συμβεβηκὸς δηλούσης ἡ σημαίνουσα
-                <lb n="12" xml:id="p175-11"/>οὐσίαν ἀχώριστόν ἐστιν· <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="199v"/> ἐπὶ γὰρ τῶν οὐσιωδῶν διαφορῶν οὐ δύνασαι<note type="apparatus" n="12" target="#p175-11">ἀχώριστος K</note>
-                <lb n="13" xml:id="p175-12"/>χωρισμὸν νοῆσαι οὔτε ἐννοίᾳ οὔτε ἐνεργείᾳ, ἐπὶ δὲ τῶν σημαινουσῶν
-                <lb n="14" xml:id="p175-13"/>ἀχώριστον συμβεβηκὸς δύνασαι χωρισμὸν νοῆσαι ἐννοίᾳ· τὸν γὰρ γλαυκόφθαλμον
-                <lb n="15" xml:id="p175-14"/>εἰ νοήσεις μελανόφθαλμον, οὐδὲν λυμαίνῃ τῷ ὑποκειμένῳ, ἄλογον<note type="apparatus" n="15" target="#p175-14">λυμαίνεις T</note><note type="apparatus" n="15-16" target="#p175-14 #p175-15">ἄλογον — ὑποκειμένῳ om. T ἄλογον δ’ εἰ] λογικὸν δὲ εἰ οὐ V</note>
-                <lb n="16" xml:id="p175-15"/>δ’ εἰ νοήσεις, λυμαίνῃ τῷ ὑποκειμένῳ· ἐκτὸς γὰρ τοῦ λογικοῦ οὐκ ἔστιν
-                <lb n="17" xml:id="p175-16"/>ἄνθρωπος.
-              </p>
-            </div>
-            <div type="textpart" subtype="lemma" n="2">
               <milestone unit="bekker" n="2,8"/>
               <p>
                 <lb n="18" xml:id="p175-17"/>p. 2,8 Διαφορὰ δὲ κοινῶς τε καὶ ἰδίως καὶ ἰδιαίτατα λεγέσθω.<note type="apparatus" n="18" target="#p175-17">ἰδιαιτάτως V</note>
@@ -3751,7 +3736,7 @@
                 <lb n="2" xml:id="p176-1"/>τὸ εἶδος ἐκ τοῦ γένους.<note type="apparatus" n="2" target="#p176-1">τὸ] τοῦτο T τοῦ om. T</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="3">
+            <div type="textpart" subtype="lemma" n="2">
               <milestone unit="bekker" n="8,9"/>
               <p>
                 <lb n="3" xml:id="p176-2"/>p. 8,9 Ὁπωσοῦν ἢ πρὸς ἑαυτὸ ἢ πρὸς ἄλλο.<note type="apparatus" n="3" target="#p176-2">ὁποσοῦν T αὐτὸ V</note>
@@ -3763,7 +3748,7 @@
                 <lb n="9" xml:id="p176-8"/>αὐτός ἐστι.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="4">
+            <div type="textpart" subtype="lemma" n="3">
               <milestone unit="bekker" n="8,11"/>
               <p>
                 <lb n="10" xml:id="p176-9"/>p. 8,11 Παιδός τε ὄντος καὶ ἀνδρωθέντος καὶ ἐνεργοῦντός τι ἢ<note type="apparatus" n="10" target="#p176-9">τι om. T</note>
@@ -3774,7 +3759,7 @@
                 <lb n="15" xml:id="p176-14"/>προκειμένων παραδειγμάτων.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="5">
+            <div type="textpart" subtype="lemma" n="4">
               <milestone unit="bekker" n="8,12"/>
               <p>
                 <lb n="16" xml:id="p176-15"/>p. 8,12 Καὶ ἀεί γε ἐν ταῖς τοῦ πῶς ἔχειν ἑτερότησιν.<note type="apparatus" n="16" target="#p176-15">γε om. V</note>
@@ -3783,7 +3768,7 @@
                 <lb n="19" xml:id="p176-18"/>εἰς χρόνον μεταπίπτει, οὕτω καὶ τὰ χωριστὰ συμβεβηκότα.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="6">
+            <div type="textpart" subtype="lemma" n="5">
               <milestone unit="bekker" n="8,14"/>
               <p>
                 <lb n="20" xml:id="p176-19"/>p. 8,14 Ἀχώριστον δὲ συμβεβηκός.
@@ -3797,7 +3782,7 @@
               </p>
               </div>
             <pb n="177" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n532.jpg"/>
-            <div type="textpart" subtype="lemma" n="7">
+            <div type="textpart" subtype="lemma" n="6">
               <milestone unit="bekker" n="8,15"/>
               <p>
                 <lb n="1" xml:id="p177-0"/>p. 8,15 Ἰδιαίτατα δὲ διαφέρειν ἕτερον ἑτέρου λέγεται, ὅταν<note type="apparatus" n="1" target="#p177-0">ἕτερον ἑτέρου Paris. 2089: τῆς ἰδίως KT: ἰδίως V παραλλάξῃ] διαλλάττῃ Porph.</note>
@@ -3811,7 +3796,7 @@
                 <lb n="9" xml:id="p177-8"/>οὐσιωδῶς συνίστα τὸν ἄνθρωπον.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="8">
+            <div type="textpart" subtype="lemma" n="7">
               <milestone unit="bekker" n="8,18"/>
               <p>
                 <lb n="10" xml:id="p177-9"/>p. 8,18 Ἀλλ’ αἱ μὲν κοινῶς καὶ ἰδίως ἀλλοῖον ποιοῦσιν.<note type="apparatus" n="10" target="#p177-9">post κοινῶς add. τε KT</note>
@@ -3819,7 +3804,7 @@
                 <lb n="12" xml:id="p177-11"/>ἡ σιμότης.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="9">
+            <div type="textpart" subtype="lemma" n="8">
               <milestone unit="bekker" n="8,19"/>
               <p>
                 <lb n="13" xml:id="p177-12"/>p. 8,19 Αἱ δὲ ἰδιαίτατα ἄλλο.<note type="apparatus" n="13" target="#p177-12">αἱ δὲ ἰδιαίτατα—εὑρίσκεται (16) om. K</note>
@@ -3828,7 +3813,7 @@
                 <lb n="16" xml:id="p177-15"/>εὑρίσκεται.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="10">
+            <div type="textpart" subtype="lemma" n="9">
               <milestone unit="bekker" n="9,1"/>
               <p>
                 <lb n="17" xml:id="p177-16"/>p. 9,1 Ἡ δὲ τοῦ κινεῖσθαι ἀλλοῖον μόνον παρὰ τὸ ἠρεμοῦν
@@ -3839,7 +3824,7 @@
                 <lb n="22" xml:id="p177-21"/>μόνον ὡς ἄλλο διαφέρει, ἀλλὰ καὶ ὡς ἀλλοῖον.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="11">
+            <div type="textpart" subtype="lemma" n="10">
               <milestone unit="bekker" n="9,2"/>
               <p>
                 <lb n="23" xml:id="p177-22"/>p. 9,2 Κατὰ μὲν οὖν τὰς ἄλλο ποιούσας αἵ τε διαιρέσεις γίνονται<note type="apparatus" n="23" target="#p177-22">οὖν om. V ποιούσας διαφορὰς Porph.</note><note type="apparatus" n="23-24" target="#p177-22 #p177-23">γίνωνται V</note>
@@ -3853,7 +3838,7 @@
                 <lb n="2" xml:id="p178-1"/>τῷ λέγειν οἵ τε ὅροι ἀποδίδονται δηλοῖ τὰς συστατικάς.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="12">
+            <div type="textpart" subtype="lemma" n="11">
               <milestone unit="bekker" n="9,5"/>
               <p>
                 <lb n="3" xml:id="p178-2"/>p. 9,5 Καὶ αἱ τοῦ πῶς ἔχοντος μεταβολαί.
@@ -4945,121 +4930,117 @@
             </div>
           </div>
           <div type="textpart" subtype="section" n="32">
+            <head><lb n="24" xml:id="p204-23"/>Πρᾶξις λβʹ.<note type="apparatus" n="24" target="#p204-23">πρᾶξις λαʹ K: om. TV (p. 200,8)</note></head>
+            <milestone unit="topic" n="Περὶ συμβεβηκότος"/>
+            <p>
+              <lb n="25" xml:id="p204-24"/>Περὶ συμβεβηκότος.
+              <lb n="26" xml:id="p204-25"/>Οἱ ὁρισμοὶ τοῦ συμβεβηκότος ἀποδιδόασι τὴν ὀφειλομένην αὐτῷ τάξιν·
+              <lb n="27" xml:id="p204-26"/>δηλοῦσι γὰρ ὅτι ἔσχατόν ἐστι καὶ ἀβληχρὸν καὶ ἀμενηνόν· τί γάρ ἐστι
+              <lb n="28" xml:id="p204-27"/>συμβεβηκός; ὃ γίνεται καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου<note type="apparatus" n="28" target="#p204-27">τὸ συμβ. V</note>
+              <lb n="29" xml:id="p204-28"/>φθορᾶς. <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="211r"/> ἀποροῦσι δέ τινες λέγοντες διὰ τί ἐπὶ τοῦ συμβεβηκότος
+              <lb n="30" xml:id="p204-29"/>παρέβη τοὺς διηγορευμένους κανόνας· ὁμωνύμου γὰρ ὄντος αὐτοῦ οὐκ εἶπε
+            </p>
+            <pb n="205" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n560.jpg"/>
+            <p>
+              <lb n="1" xml:id="p205-0"/>ποσαχῶς λαμβάνεται, οὔτε περὶ ποίου σημαινομένου ἐστὶν ὁ λόγος, ἀλλ’
+              <lb n="2" xml:id="p205-1"/>εὐθέως τῆς διδασκαλίας αὐτοῦ τὸν τρόπον ἐπήγαγεν. ἔστι δὲ εἰπεῖν πρὸς
+              <lb n="3" xml:id="p205-2"/>τούτους ὅτι τὸ ποσαχῶς παρῆκε διδάξας τοῦτο ἐν τοῖς φθάσασι· διττὸν<note type="apparatus" n="3" target="#p205-2">τούτους] αὐτοὺς V ante διδάξας add. ὡς T διδάξας] p. 1,10</note>
+              <lb n="4" xml:id="p205-3"/>γὰρ αὐτὸ εἶναι εἶπε, χωριστὸν καὶ ἀχώριστον. περὶ ποίου δὲ σημαινομένου<note type="apparatus" n="4" target="#p205-3">εἶναι om. V</note>
+              <lb n="5" xml:id="p205-4"/>λέγει, οὐκ ἐξέθετο βουλόμενος περὶ πάντων τῶν συμβεβηκότων διαλαβεῖν·
+              <lb n="6" xml:id="p205-5"/>τότε δὲ λέγομεν περὶ ποίου σημαινομένου βουλόμεθα διαλαβεῖν, ὅταν οὐ
+              <lb n="7" xml:id="p205-6"/>διδάσκωμεν περὶ ὅλων τῶν φωνῶν.
+              <lb n="8" xml:id="p205-7"/>Τριχῶς οὖν αὐτὸ ἀποδίδωσι· φησὶ γὰρ ὅτι συμβεβηκός ἐστιν ὃ<note type="apparatus" n="8" target="#p205-7">οὖν] δὲ K: τε V φησὶ] p. 12,24</note>
+              <lb n="9" xml:id="p205-8"/>γίνεται καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς, ἑτέρως
+              <lb n="10" xml:id="p205-9"/>δὲ ὃ ἐνδέχεται τῷ αὐτῷ ὑπάρχειν ἢ μὴ ὑπάρχειν, ἐξ ἀποφάσεως<note type="apparatus" n="10" target="#p205-9">δὲ om. V τὸ αὐτὸ KV</note>
+              <lb n="11" xml:id="p205-10"/>δὲ ὃ οὔτε γένος οὔτε εἶδος οὔτε διαφορὰ οὔτε ἴδιον δύναται εἶναι.<note type="apparatus" n="11" target="#p205-10">οὔτε διαφ. post εἶναι colloc. KT</note>
+              <lb n="12" xml:id="p205-11"/>ἐπειδὴ δέ τινες πειρῶνται κακίζειν τοὺς ἀποδεδομένους ὁρισμούς, φέρε τὰ<note type="apparatus" n="12" target="#p205-11">ἀποδιδομένους T</note>
+              <lb n="13" xml:id="p205-12"/>ἐξ αὐτῶν λεγόμενα παραθησόμεθα, εἶθ’ ὕστερον τοῖς ἐξ αὐτῶν ῥηθεῖσι<note type="apparatus" n="13" target="#p205-12">ἐξ] παρ’ T</note>
+              <lb n="14" xml:id="p205-13"/>πρέπουσαν ἀπολογίαν ἀποδώσομεν. φασὶ δὲ τὸν πρῶτον ὁρισμὸν ἐλλείπειν<note type="apparatus" n="14" target="#p205-13">δὲ om. V τὸν ὁρ. τὸν πρῶτον T</note>
+              <lb n="15" xml:id="p205-14"/>καὶ περισσεύειν. ἐλλείπειν δὲ οὕτως· εἰ ὁ ὁρισμὸς οὗτος τὰ γινόμενα καὶ<note type="apparatus" n="15" target="#p205-14">ὁ om. V</note>
+              <lb n="16" xml:id="p205-15"/>ἀπογινόμενα συμβεβηκότα δηλοῖ, μόνα τὰ χωριστὰ σημαίνει οἷον τὸ λευκόν·<note type="apparatus" n="16" target="#p205-15">δηλοῖ συμβ. colloc. TV</note>
+              <lb n="17" xml:id="p205-16"/>δύναται γὰρ ἐν ἐμοὶ γενέσθαι καὶ ἀπογενέσθαι χωρὶς τῆς τοῦ ὑποκειμένου
+              <lb n="18" xml:id="p205-17"/>φθορᾶς, τὸ ἀχώριστον δὲ οὐ γίνεται καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου<note type="apparatus" n="18" target="#p205-17">τὸ ἀχώριστον—φθορᾶς (19) om. KV</note>
+              <lb n="19" xml:id="p205-18"/>φθορᾶς· οὔτε γὰρ ἀπογίνεται τὸ μέλαν τοῦ Αἰθίοπος περιόντος τοῦ Αἰθίοπος,<note type="apparatus" n="19" target="#p205-18">παριόντος K alt. τοῦ αἰθίοπος om. KT</note>
+              <lb n="20" xml:id="p205-19"/>ὁμοίως οὐδὲ τοῦ κόρακος. ἔστι δὲ πρὸς τοῦτο εἰπεῖν ὅτι τῶν συμβεβηκότων<note type="apparatus" n="20" target="#p205-19">ἔστι] ἔτι V</note>
+              <lb n="21" xml:id="p205-20"/>τὰ μὲν ἐπινοίᾳ καὶ ἐνεργείᾳ χωρίζεται, τὰ δὲ μόνῃ ἐπινοίᾳ· ἐνεργείᾳ<note type="apparatus" n="21" target="#p205-20">ἐνεργ. καὶ ἐπιν. colloc. T χωρίζονται T</note>
+              <lb n="22" xml:id="p205-21"/>μὲν καὶ ἐπινοίᾳ τὰ χωριστά (δύνασαι γὰρ καὶ ἐνεργείᾳ ἀποχωρίσαι τὸ λευκὸν<note type="apparatus" n="22" target="#p205-21">ante καὶ ἐνεργείᾳ add. καὶ ἐπινοίᾳ (δύνασαι καὶ ἐπινοίᾳ ν.</note>
+              <lb n="23" xml:id="p205-22"/>τὸ ἐν ἐμοί, δύνασαι καὶ ἐπινοίᾳ), ἐπινοίᾳ δὲ μόνῃ τὰ ἀχώριστα· τὸ γὰρ<note type="apparatus" n="23" target="#p205-22">om.) V</note>
+              <lb n="24" xml:id="p205-23"/>μέλαν τοῦ Αἰθίοπος δύνασαι ἐπινοίᾳ νοῆσαι ἀπογινόμενον χωρὶς τῆς τοῦ
+              <lb n="25" xml:id="p205-24"/>ὑποκειμένου φθορᾶς· εἰ γὰρ νοήσεις λευκὸν Αἰθίοπα ἐπινοίᾳ, οὐδὲν λυμαίνῃ<note type="apparatus" n="25" target="#p205-24">τῇ ἐπινοίᾳ T λυμαίνει T</note>
+              <lb n="26" xml:id="p205-25"/>τῷ ὑποκειμένῳ. προστίθεσο οὖν τῷ ὁρισμῷ τὸ ἐνεργείᾳ καὶ ἐπινοίᾳ, καὶ<note type="apparatus" n="26" target="#p205-25">προστίθεσο scripsi: προστίθεται libri</note>
+              <lb n="27" xml:id="p205-26"/>οὐδὲν εὑρίσκεται ἐλλεῖπον· συμβεβηκός ἐστιν ὃ γίνεται καὶ ἀπογίνεται χωρὶς<note type="apparatus" n="27" target="#p205-26">ἐλλεῖπων T</note>
+              <lb n="28" xml:id="p205-27"/>τῆς τοῦ ὑποκειμένου φθορᾶς ἐνεργείᾳ ἢ ἐπινοίᾳ. περισσεύειν δέ φασιν<note type="apparatus" n="28" target="#p205-27">ante ἐνεργ. add. ἢ V</note>
+              <lb n="29" xml:id="p205-28"/>αὐτὸν οὕτως· εἰ ἐκεῖνό φαμεν συμβεβηκὸς ὃ γίνεται καὶ ἀπογίνεται χωρὶς<note type="apparatus" n="29" target="#p205-28">εἰ Paris. 2089: om. KTV</note>
+              <lb n="30" xml:id="p205-29"/>τῆς τοῦ ὑποκειμένου φθορᾶς, οὐκοῦν οὐ μόνον τὰ συμβεβηκότα συμπεριέλαβεν
+              <lb n="31" xml:id="p205-30"/>ὁ ὁρισμός, ἀλλὰ καί τινας οὐσίας· ἰδοὺ γὰρ ἡ θερμότης τοῦ πυρὸς γίνεται
+              <lb n="32" xml:id="p205-31"/>καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς, οὐσία δὲ αὐτοῦ ἡ θερμότης.
+              <lb n="33" xml:id="p205-32"/>εἰ δέ τις εἴποι ‘ἐὰν ἀπογίνηται ἡ θερμότης τοῦ πυρός, οὐ φθείρεται<note type="apparatus" n="33" target="#p205-32">εἰ—θερμότης om. V οὐ om. T</note>
+              <lb n="34" xml:id="p205-33"/>τὸ ὑποκείμενον;’ φαμὲν οὐχί· ἄποιον γὰρ τὸ σῶμα αὐτοῦ ἐστι, τὰ δὲ
+              <lb n="35" xml:id="p205-34"/>ἄποια σώματα οὐ φθείρεται. ὁμοίως καὶ τὸ ψυχρὸν τοῦ ὕδατος γίνεται<milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="211v"/>
+            </p>
+            <pb n="206" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n561.jpg"/>
+            <p>
+              <lb n="1" xml:id="p206-0"/>καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς, συμβεβηκὸς δὲ οὐκ
+              <lb n="2" xml:id="p206-1"/>ἔστιν, ἀλλ’ οὐσία τοῦ ὕδατος. λέγομεν δὲ πρὸς τούτους ὅτι οὔτε ὅλως ἀπορίας
+              <lb n="3" xml:id="p206-2"/>ἥψαντο· φανερὰ γάρ ἐστιν ἡ ἐπίλυσις· ἔστι γὰρ τὸ ψυχρὸν οὐσία καὶ
+              <lb n="4" xml:id="p206-3"/>συμβεβηκός, ἀλλ’ οὐ κατὰ τὸ αὐτό· πρὸς μὲν γὰρ τὸ ὕδωρ οὐσία ἐστίν
+              <lb n="5" xml:id="p206-4"/>(οὐκ ἔστι γὰρ ἐπινοῆσαι ὕδωρ χωρὶς ψυχροῦ), πρὸς δὲ τὸ σῶμα τοῦ ὕδατος
+              <lb n="6" xml:id="p206-5"/>συμβεβηκός ἐστιν. ὁμοίως δὲ καὶ ἡ θερμότης τοῦ πυρὸς πρὸς μὲν τὸ πῦρ<note type="apparatus" n="6" target="#p206-5">καὶ om. K</note>
+              <lb n="7" xml:id="p206-6"/>οὐσία ἐστίν (ἄνευ γὰρ θερμότητος οὐκ ἔστι τὸ πῦρ), πρὸς δὲ τὸ σῶμα<note type="apparatus" n="7" target="#p206-6">ἄνευ—πῦρ om. KT</note>
+              <lb n="8" xml:id="p206-7"/>τοῦ πυρὸς συμβεβηκός ἐστιν. ἄλλως τε οὐ συμπεριέλαβε τὰ τοιαῦτα ὁ
+              <lb n="9" xml:id="p206-8"/>ὁρισμός· ἐν γὰρ τῷ λέγειν χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς δηλοῖ
+              <lb n="10" xml:id="p206-9"/>ὅτι φθείρεται τούτων τὸ ὑποκείμενον· ἐξ οὗ γὰρ ἔχει φθορὰν ὅλως τὸ ὑποκείμενον,
+              <lb n="11" xml:id="p206-10"/>πάντως φθείρεται, κἂν μή, ὅτε ἀπογίνεται τὸ συμβεβηκός. εἰ οὖν<note type="apparatus" n="11" target="#p206-10">κἂν] καὶ K² ἀπογίνηται V</note>
+              <lb n="12" xml:id="p206-11"/>ταῦτα οὕτως ἔχει, τὸ δὲ ὑποκείμενον τοῦ πυρὸς καὶ τοῦ ὕδατος ἄφθαρτον
+              <lb n="13" xml:id="p206-12"/>ὑπάρχει (ἄποιον γὰρ αὐτῶν ἐστι τὸ σῶμα, καὶ τὰ ἄποια οὐ φθείρεται),<note type="apparatus" n="13" target="#p206-12">αὐτῶν om. V τὸ σῶμα—φημὶ δὲ (p. 207,18) om. V</note>
+              <lb n="14" xml:id="p206-13"/>σαφὲς ὅτι οὐ συμπεριέλαβεν ὁ ὁρισμὸς τὰ τοιαῦτα· λέγει γὰρ τὸ ὑποκείμενον
+              <lb n="15" xml:id="p206-14"/>φθειρόμενον, τούτων δὲ ἄφθαρτόν ἐστι τὸ ὑποκείμενον.
+              <lb n="16" xml:id="p206-15"/>Τῶν τοιούτων ὑπονοιῶν τὸν ὁρισμὸν ἐλευθερώσαντες φέρε καὶ ἐπὶ
+              <lb n="17" xml:id="p206-16"/>ἑτέραν ἀπορίαν χωρήσωμεν· λέγουσι γάρ τινες· εἰ οὐδέποτέ τι τῶν ὄντων τῆς
+              <lb n="18" xml:id="p206-17"/>ἑαυτοῦ ἀπωλείας ἐφίεται (κἂν γὰρ εἴπῃς τὰ ἄλογα ἑαυτὰ ἀπόλλυσιν ἀπὸ κρημνοῦ
+              <lb n="19" xml:id="p206-18"/>πηδῶντα ἢ εἰς ὕδωρ ῥιπτούμενα, οὐ τῆς ἀπωλείας ἐφιέμενα τὰ τοιαῦτα<note type="apparatus" n="19" target="#p206-18">κρυμνοῦ T ῥιπτόμενα T</note>
+              <lb n="20" xml:id="p206-19"/>ποιοῦσιν, ἀλλ’ ἢ διὰ διωγμὸν ἑτέρων ἀλόγων ἢ διὰ θυμόν· κατὰ συμβεβηκὸς<note type="apparatus" n="20" target="#p206-19">τὰ τοιαῦτα] ταῦτα T</note>
+              <lb n="21" xml:id="p206-20"/>γὰρ ἑαυτὰ ἀπόλλυσι), πῶς τὰ συμβεβηκότα ἑαυτὰ ἐφίεται ἀπολλύειν; ὅτι<note type="apparatus" n="21" target="#p206-20">συμβεβ.] συμβάντα T</note><note type="apparatus" n="21-22" target="#p206-20 #p206-21">ἀπόλλειν et ἀπόλλει libri</note>
+              <lb n="22" xml:id="p206-21"/>δὲ ἑαυτὰ ἀπολλύει, σαφὲς ἐντεῦθεν· εἰ ἐν ὑποκειμένῳ ἐστὶ τὰ συμβεβηκότα,<note type="apparatus" n="22" target="#p206-21">ἐντεῦθεν Par. 2089: ἔνθεν KT</note>
+              <lb n="23" xml:id="p206-22"/>ἀπόλλυσι δὲ τὸ ὑποκείμενον, ὁμολογουμένως καὶ ἑαυτὰ ἀπολλύει. πῶς δὲ
+              <lb n="24" xml:id="p206-23"/>ἀπόλλυται τὸ ὑποκείμενον, λέξομεν· ὁ ἑκτικὸς πυρετὸς ἀπόλλυσι τὸ ὑποκείμενον·<note type="apparatus" n="24" target="#p206-23">λέξωμεν T ἀπολλύει (alt. l.) T</note>
+              <lb n="25" xml:id="p206-24"/>ἀμήχανον γὰρ αὐτὸν ἀπογενέσθαι χωρὶς τῆς φθορᾶς τοῦ ὑποκειμένου·
+              <lb n="26" xml:id="p206-25"/>εἰ οὖν τὸ ὑποκείμενον αὐτῷ ἀπολλύει, ἑαυτὸν ἀπολλύει. ἔστι δὲ
+              <lb n="27" xml:id="p206-26"/>εἰπεῖν πρὸς τούτους· ὅτι οὐδὲν τῶν συμβεβηκότων ἑαυτὸ ἥδεται φθεῖραι,
+              <lb n="28" xml:id="p206-27"/>ἀλλὰ μὴν οὐδὲ τὸ ὑποκείμενον φθεῖραι (κατὰ συμβεβηκὸς γὰρ αὐτὸ ἀπολλύει,
+              <lb n="29" xml:id="p206-28"/>οὐχ ἑκόντως), καὶ σαφὲς ἔνθεν, ὅτι ὁ ἑκτικὸς πυρετὸς ἀμετρία ἐστίν,<note type="apparatus" n="29" target="#p206-28">ὅτι om. T</note>
+              <lb n="30" xml:id="p206-29"/>ἡ δὲ ὑγιὴς κρᾶσις συμμετρία· ταῦτα δὲ ἐναντία εἰσίν. ἡ οὖν ἀμετρία σπεύδει<note type="apparatus" n="30" target="#p206-29">εἰ οὖν ἡ (ut videtur) K¹</note>
+              <lb n="31" xml:id="p206-30"/>τὴν συμμετρίαν φθεῖραι, φθείρουσα δὲ αὐτὴν κατὰ συμβεβηκὸς φθείρει καὶ
+              <lb n="32" xml:id="p206-31"/>τὸ ὑποκείμενον, φθείρουσα δὲ τὸ ὑποκείμενον καὶ ἑαυτὴν φθείρει. οὕτω καὶ
+              <lb n="33" xml:id="p206-32"/>ἡ φαλάκρα οὐ τὸ ἴδιον ὑποκείμενον φθείρει, λέγω δὴ τὴν κεφαλήν, ἀλλὰ<note type="apparatus" n="33" target="#p206-32">δὴ] δὲ T</note>
+              <lb n="34" xml:id="p206-33"/>τὴν ἀντικειμένην αὐτῇ δασύτητα τῶν τριχῶν.<note type="apparatus" n="34" target="#p206-33">αὐτῇ om. K</note>
+              <lb n="35" xml:id="p206-34"/>Ὁ δεύτερος ὁρισμὸς <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="212r"/> πάλιν ἀτελῶς ἔχει· φησὶ γὰρ συμβεβηκός
+              <lb n="36" xml:id="p206-35"/>ἐστιν ὃ ἐνδέχεται τῷ αὐτῷ ὑπάρχειν ἢ μὴ ὑπάρχειν, τοῦτο δὲ
+              <lb n="37" xml:id="p206-36"/>οὐ συλλαμβάνει τὰ ἀχώριστα συμβεβηκότα· οὔτε γὰρ ἐνδέχεται μὴ ὑπάρχειν<note type="apparatus" n="37" target="#p206-36">συλαμβάνει T</note>
+              <lb n="38" xml:id="p206-37"/>αὐτά· τὸ μέλαν γὰρ τοῦ Αἰθίοπος οὐκ ἐνδέχεται μὴ ὑπάρχειν τῷ
+            </p>
+            <pb n="207" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n562.jpg"/>
+            <p>
+              <lb n="1" xml:id="p207-0"/>Αἰθίοπι. δεῖ οὖν προσθεῖναι ὅπερ καὶ τῷ πρώτῳ προσεθήκαμεν ‘ἢ ἐνεργείᾳ
+              <lb n="2" xml:id="p207-1"/>ἢ ἐπινοίᾳ’. ὁ τρίτος δὲ σχεδὸν οὔτε ὁρισμός ἐστιν· οὔτε γὰρ οἱ ὁρισμοὶ<note type="apparatus" n="2" target="#p207-1">δὲ om. K</note>
+              <lb n="3" xml:id="p207-2"/>τὰ μὴ ὄντα τινὶ δηλοῦν βούλονται, ἀλλὰ τὰ ὄντα· ἀμέλει ὁριζόμενοι τὸν
+              <lb n="4" xml:id="p207-3"/>ἄνθρωπον οὔ φαμεν ὅτι ἄνθρωπός ἐστιν ὃ οὐ πέτεται οὔτε ὑλακτεῖ οὔτε
+              <lb n="5" xml:id="p207-4"/>χρεμετίζει, ἀλλὰ τὰ ὄντα αὐτῷ λέγομεν, ζῷον λογικὸν καὶ τὰ τοιαῦτα. ὁ
+              <lb n="6" xml:id="p207-5"/>οὖν ὁρισμὸς οὗτος ἃ ἔχει οὐ λέγει, ἀλλ’ ἃ οὐκ ἔχει· συμβεβηκός ἐστιν
+              <lb n="7" xml:id="p207-6"/>ὃ οὔτε γένος οὔτε εἶδος οὔτε διαφορὰ οὔτε ἴδιον δύναται εἶναι
+              <lb n="8" xml:id="p207-7"/>* * τὸ γὰρ θεῖον διὰ τοῦτο ὁρίσασθαι οὐ δυνάμεθα, ἐπειδὴ τί ἐστιν οὐκ οἴδαμεν.<note type="apparatus" n="8" target="#p207-7">ante τὸ γὰρ θεῖον lacunam signavi τοῦτο] τοῦ T</note><note type="apparatus" n="8 et 13" target="#p207-7 #p207-12">ὁρίσθαι T</note>
+              <lb n="9" xml:id="p207-8"/>λέγουσι δέ τινες ‘διὰ τί μὴ πάσας τὰς φωνὰς οὕτως ὡρίσατο, ἀλλὰ μόνον
+              <lb n="10" xml:id="p207-9"/>τὸ συμβεβηκός;’. πρὸς οὓς ἐροῦμεν ὅτι εἰ ἥμαρτε προσάπαξ ὁ Πορφύριος,
+              <lb n="11" xml:id="p207-10"/>οὐκ ἔδει αὐτὸν καὶ πανταχοῦ ἁμαρτῆσαι. ἔπειτα καὶ εἰ οὐκ ἦν τὸ τοιοῦτον ὑφ’
+              <lb n="12" xml:id="p207-11"/>ἁμαρτίαν ἀγόμενον, ἀλλ’ οὖν ὅμως ἐπὶ τῶν ἄλλων φωνῶν οὐκ ἠδύνατο οὕτως
+              <lb n="13" xml:id="p207-12"/>ὁρίσασθαι· εἴρηται γὰρ ἡμῖν ὅτι τὰ ἀμφίβολα ἐξ ἀμφιβόλων οὐ πιστούμεθα,<note type="apparatus" n="13" target="#p207-12">εἴρηται] p. 188,14 ἀμφίβολα] ἀμφιβαλλόμενα T</note>
+              <lb n="14" xml:id="p207-13"/>ἀλλ’ ἐξ ὁμολογουμένων· πρὸ τοῦ οὖν παραδοῦναι ἡμᾶς τὸ εἶδος καὶ τὰς ὑπολοίπους
+              <lb n="15" xml:id="p207-14"/>φωνὰς πῶς ἠδυνάμεθα εἰπεῖν ἐπὶ τοῦ γένους ‘γένος ἐστὶν ὃ οὔτε εἶδος
+              <lb n="16" xml:id="p207-15"/>οὔτε διαφορὰ οὔτε ἴδιον οὔτε συμβεβηκὸς ὑπάρχει’; τὸ τοιοῦτον δὲ ποιοῦντες
+              <lb n="17" xml:id="p207-16"/>ἀμφίβολον ἐξ ἀμφιβόλου ἐμέλλομεν πιστοῦσθαι, ὅπερ ἄτοπον. ἐπὶ μόνου
+              <lb n="18" xml:id="p207-17"/>δὲ τοῦ ἐσχάτου, φημὶ δὲ τοῦ συμβεβηκότος, τὸ τοιοῦτον ποιῆσαι δυνάμεθα.
+            </p>
             <div type="textpart" subtype="lemma" n="1">
-              <quote type="lemma">
-                <lb n="24" xml:id="p204-23"/>Πρᾶξις λβʹ.<note type="apparatus" n="24" target="#p204-23">πρᾶξις λαʹ K: om. TV (p. 200,8)</note>
-              </quote>
-              <milestone unit="topic" n="Περὶ συμβεβηκότος"/>
-              <p>
-                <lb n="25" xml:id="p204-24"/>Περὶ συμβεβηκότος.
-                <lb n="26" xml:id="p204-25"/>Οἱ ὁρισμοὶ τοῦ συμβεβηκότος ἀποδιδόασι τὴν ὀφειλομένην αὐτῷ τάξιν·
-                <lb n="27" xml:id="p204-26"/>δηλοῦσι γὰρ ὅτι ἔσχατόν ἐστι καὶ ἀβληχρὸν καὶ ἀμενηνόν· τί γάρ ἐστι
-                <lb n="28" xml:id="p204-27"/>συμβεβηκός; ὃ γίνεται καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου<note type="apparatus" n="28" target="#p204-27">τὸ συμβ. V</note>
-                <lb n="29" xml:id="p204-28"/>φθορᾶς. <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="211r"/> ἀποροῦσι δέ τινες λέγοντες διὰ τί ἐπὶ τοῦ συμβεβηκότος
-                <lb n="30" xml:id="p204-29"/>παρέβη τοὺς διηγορευμένους κανόνας· ὁμωνύμου γὰρ ὄντος αὐτοῦ οὐκ εἶπε
-              </p>
-              <pb n="205" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n560.jpg"/>
-              <p>
-                <lb n="1" xml:id="p205-0"/>ποσαχῶς λαμβάνεται, οὔτε περὶ ποίου σημαινομένου ἐστὶν ὁ λόγος, ἀλλ’
-                <lb n="2" xml:id="p205-1"/>εὐθέως τῆς διδασκαλίας αὐτοῦ τὸν τρόπον ἐπήγαγεν. ἔστι δὲ εἰπεῖν πρὸς
-                <lb n="3" xml:id="p205-2"/>τούτους ὅτι τὸ ποσαχῶς παρῆκε διδάξας τοῦτο ἐν τοῖς φθάσασι· διττὸν<note type="apparatus" n="3" target="#p205-2">τούτους] αὐτοὺς V ante διδάξας add. ὡς T διδάξας] p. 1,10</note>
-                <lb n="4" xml:id="p205-3"/>γὰρ αὐτὸ εἶναι εἶπε, χωριστὸν καὶ ἀχώριστον. περὶ ποίου δὲ σημαινομένου<note type="apparatus" n="4" target="#p205-3">εἶναι om. V</note>
-                <lb n="5" xml:id="p205-4"/>λέγει, οὐκ ἐξέθετο βουλόμενος περὶ πάντων τῶν συμβεβηκότων διαλαβεῖν·
-                <lb n="6" xml:id="p205-5"/>τότε δὲ λέγομεν περὶ ποίου σημαινομένου βουλόμεθα διαλαβεῖν, ὅταν οὐ
-                <lb n="7" xml:id="p205-6"/>διδάσκωμεν περὶ ὅλων τῶν φωνῶν.
-                <lb n="8" xml:id="p205-7"/>Τριχῶς οὖν αὐτὸ ἀποδίδωσι· φησὶ γὰρ ὅτι συμβεβηκός ἐστιν ὃ<note type="apparatus" n="8" target="#p205-7">οὖν] δὲ K: τε V φησὶ] p. 12,24</note>
-                <lb n="9" xml:id="p205-8"/>γίνεται καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς, ἑτέρως
-                <lb n="10" xml:id="p205-9"/>δὲ ὃ ἐνδέχεται τῷ αὐτῷ ὑπάρχειν ἢ μὴ ὑπάρχειν, ἐξ ἀποφάσεως<note type="apparatus" n="10" target="#p205-9">δὲ om. V τὸ αὐτὸ KV</note>
-                <lb n="11" xml:id="p205-10"/>δὲ ὃ οὔτε γένος οὔτε εἶδος οὔτε διαφορὰ οὔτε ἴδιον δύναται εἶναι.<note type="apparatus" n="11" target="#p205-10">οὔτε διαφ. post εἶναι colloc. KT</note>
-                <lb n="12" xml:id="p205-11"/>ἐπειδὴ δέ τινες πειρῶνται κακίζειν τοὺς ἀποδεδομένους ὁρισμούς, φέρε τὰ<note type="apparatus" n="12" target="#p205-11">ἀποδιδομένους T</note>
-                <lb n="13" xml:id="p205-12"/>ἐξ αὐτῶν λεγόμενα παραθησόμεθα, εἶθ’ ὕστερον τοῖς ἐξ αὐτῶν ῥηθεῖσι<note type="apparatus" n="13" target="#p205-12">ἐξ] παρ’ T</note>
-                <lb n="14" xml:id="p205-13"/>πρέπουσαν ἀπολογίαν ἀποδώσομεν. φασὶ δὲ τὸν πρῶτον ὁρισμὸν ἐλλείπειν<note type="apparatus" n="14" target="#p205-13">δὲ om. V τὸν ὁρ. τὸν πρῶτον T</note>
-                <lb n="15" xml:id="p205-14"/>καὶ περισσεύειν. ἐλλείπειν δὲ οὕτως· εἰ ὁ ὁρισμὸς οὗτος τὰ γινόμενα καὶ<note type="apparatus" n="15" target="#p205-14">ὁ om. V</note>
-                <lb n="16" xml:id="p205-15"/>ἀπογινόμενα συμβεβηκότα δηλοῖ, μόνα τὰ χωριστὰ σημαίνει οἷον τὸ λευκόν·<note type="apparatus" n="16" target="#p205-15">δηλοῖ συμβ. colloc. TV</note>
-                <lb n="17" xml:id="p205-16"/>δύναται γὰρ ἐν ἐμοὶ γενέσθαι καὶ ἀπογενέσθαι χωρὶς τῆς τοῦ ὑποκειμένου
-                <lb n="18" xml:id="p205-17"/>φθορᾶς, τὸ ἀχώριστον δὲ οὐ γίνεται καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου<note type="apparatus" n="18" target="#p205-17">τὸ ἀχώριστον—φθορᾶς (19) om. KV</note>
-                <lb n="19" xml:id="p205-18"/>φθορᾶς· οὔτε γὰρ ἀπογίνεται τὸ μέλαν τοῦ Αἰθίοπος περιόντος τοῦ Αἰθίοπος,<note type="apparatus" n="19" target="#p205-18">παριόντος K alt. τοῦ αἰθίοπος om. KT</note>
-                <lb n="20" xml:id="p205-19"/>ὁμοίως οὐδὲ τοῦ κόρακος. ἔστι δὲ πρὸς τοῦτο εἰπεῖν ὅτι τῶν συμβεβηκότων<note type="apparatus" n="20" target="#p205-19">ἔστι] ἔτι V</note>
-                <lb n="21" xml:id="p205-20"/>τὰ μὲν ἐπινοίᾳ καὶ ἐνεργείᾳ χωρίζεται, τὰ δὲ μόνῃ ἐπινοίᾳ· ἐνεργείᾳ<note type="apparatus" n="21" target="#p205-20">ἐνεργ. καὶ ἐπιν. colloc. T χωρίζονται T</note>
-                <lb n="22" xml:id="p205-21"/>μὲν καὶ ἐπινοίᾳ τὰ χωριστά (δύνασαι γὰρ καὶ ἐνεργείᾳ ἀποχωρίσαι τὸ λευκὸν<note type="apparatus" n="22" target="#p205-21">ante καὶ ἐνεργείᾳ add. καὶ ἐπινοίᾳ (δύνασαι καὶ ἐπινοίᾳ ν.</note>
-                <lb n="23" xml:id="p205-22"/>τὸ ἐν ἐμοί, δύνασαι καὶ ἐπινοίᾳ), ἐπινοίᾳ δὲ μόνῃ τὰ ἀχώριστα· τὸ γὰρ<note type="apparatus" n="23" target="#p205-22">om.) V</note>
-                <lb n="24" xml:id="p205-23"/>μέλαν τοῦ Αἰθίοπος δύνασαι ἐπινοίᾳ νοῆσαι ἀπογινόμενον χωρὶς τῆς τοῦ
-                <lb n="25" xml:id="p205-24"/>ὑποκειμένου φθορᾶς· εἰ γὰρ νοήσεις λευκὸν Αἰθίοπα ἐπινοίᾳ, οὐδὲν λυμαίνῃ<note type="apparatus" n="25" target="#p205-24">τῇ ἐπινοίᾳ T λυμαίνει T</note>
-                <lb n="26" xml:id="p205-25"/>τῷ ὑποκειμένῳ. προστίθεσο οὖν τῷ ὁρισμῷ τὸ ἐνεργείᾳ καὶ ἐπινοίᾳ, καὶ<note type="apparatus" n="26" target="#p205-25">προστίθεσο scripsi: προστίθεται libri</note>
-                <lb n="27" xml:id="p205-26"/>οὐδὲν εὑρίσκεται ἐλλεῖπον· συμβεβηκός ἐστιν ὃ γίνεται καὶ ἀπογίνεται χωρὶς<note type="apparatus" n="27" target="#p205-26">ἐλλεῖπων T</note>
-                <lb n="28" xml:id="p205-27"/>τῆς τοῦ ὑποκειμένου φθορᾶς ἐνεργείᾳ ἢ ἐπινοίᾳ. περισσεύειν δέ φασιν<note type="apparatus" n="28" target="#p205-27">ante ἐνεργ. add. ἢ V</note>
-                <lb n="29" xml:id="p205-28"/>αὐτὸν οὕτως· εἰ ἐκεῖνό φαμεν συμβεβηκὸς ὃ γίνεται καὶ ἀπογίνεται χωρὶς<note type="apparatus" n="29" target="#p205-28">εἰ Paris. 2089: om. KTV</note>
-                <lb n="30" xml:id="p205-29"/>τῆς τοῦ ὑποκειμένου φθορᾶς, οὐκοῦν οὐ μόνον τὰ συμβεβηκότα συμπεριέλαβεν
-                <lb n="31" xml:id="p205-30"/>ὁ ὁρισμός, ἀλλὰ καί τινας οὐσίας· ἰδοὺ γὰρ ἡ θερμότης τοῦ πυρὸς γίνεται
-                <lb n="32" xml:id="p205-31"/>καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς, οὐσία δὲ αὐτοῦ ἡ θερμότης.
-                <lb n="33" xml:id="p205-32"/>εἰ δέ τις εἴποι ‘ἐὰν ἀπογίνηται ἡ θερμότης τοῦ πυρός, οὐ φθείρεται<note type="apparatus" n="33" target="#p205-32">εἰ—θερμότης om. V οὐ om. T</note>
-                <lb n="34" xml:id="p205-33"/>τὸ ὑποκείμενον;’ φαμὲν οὐχί· ἄποιον γὰρ τὸ σῶμα αὐτοῦ ἐστι, τὰ δὲ
-                <lb n="35" xml:id="p205-34"/>ἄποια σώματα οὐ φθείρεται. ὁμοίως καὶ τὸ ψυχρὸν τοῦ ὕδατος γίνεται<milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="211v"/>
-              </p>
-              <pb n="206" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n561.jpg"/>
-              <p>
-                <lb n="1" xml:id="p206-0"/>καὶ ἀπογίνεται χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς, συμβεβηκὸς δὲ οὐκ
-                <lb n="2" xml:id="p206-1"/>ἔστιν, ἀλλ’ οὐσία τοῦ ὕδατος. λέγομεν δὲ πρὸς τούτους ὅτι οὔτε ὅλως ἀπορίας
-                <lb n="3" xml:id="p206-2"/>ἥψαντο· φανερὰ γάρ ἐστιν ἡ ἐπίλυσις· ἔστι γὰρ τὸ ψυχρὸν οὐσία καὶ
-                <lb n="4" xml:id="p206-3"/>συμβεβηκός, ἀλλ’ οὐ κατὰ τὸ αὐτό· πρὸς μὲν γὰρ τὸ ὕδωρ οὐσία ἐστίν
-                <lb n="5" xml:id="p206-4"/>(οὐκ ἔστι γὰρ ἐπινοῆσαι ὕδωρ χωρὶς ψυχροῦ), πρὸς δὲ τὸ σῶμα τοῦ ὕδατος
-                <lb n="6" xml:id="p206-5"/>συμβεβηκός ἐστιν. ὁμοίως δὲ καὶ ἡ θερμότης τοῦ πυρὸς πρὸς μὲν τὸ πῦρ<note type="apparatus" n="6" target="#p206-5">καὶ om. K</note>
-                <lb n="7" xml:id="p206-6"/>οὐσία ἐστίν (ἄνευ γὰρ θερμότητος οὐκ ἔστι τὸ πῦρ), πρὸς δὲ τὸ σῶμα<note type="apparatus" n="7" target="#p206-6">ἄνευ—πῦρ om. KT</note>
-                <lb n="8" xml:id="p206-7"/>τοῦ πυρὸς συμβεβηκός ἐστιν. ἄλλως τε οὐ συμπεριέλαβε τὰ τοιαῦτα ὁ
-                <lb n="9" xml:id="p206-8"/>ὁρισμός· ἐν γὰρ τῷ λέγειν χωρὶς τῆς τοῦ ὑποκειμένου φθορᾶς δηλοῖ
-                <lb n="10" xml:id="p206-9"/>ὅτι φθείρεται τούτων τὸ ὑποκείμενον· ἐξ οὗ γὰρ ἔχει φθορὰν ὅλως τὸ ὑποκείμενον,
-                <lb n="11" xml:id="p206-10"/>πάντως φθείρεται, κἂν μή, ὅτε ἀπογίνεται τὸ συμβεβηκός. εἰ οὖν<note type="apparatus" n="11" target="#p206-10">κἂν] καὶ K² ἀπογίνηται V</note>
-                <lb n="12" xml:id="p206-11"/>ταῦτα οὕτως ἔχει, τὸ δὲ ὑποκείμενον τοῦ πυρὸς καὶ τοῦ ὕδατος ἄφθαρτον
-                <lb n="13" xml:id="p206-12"/>ὑπάρχει (ἄποιον γὰρ αὐτῶν ἐστι τὸ σῶμα, καὶ τὰ ἄποια οὐ φθείρεται),<note type="apparatus" n="13" target="#p206-12">αὐτῶν om. V τὸ σῶμα—φημὶ δὲ (p. 207,18) om. V</note>
-                <lb n="14" xml:id="p206-13"/>σαφὲς ὅτι οὐ συμπεριέλαβεν ὁ ὁρισμὸς τὰ τοιαῦτα· λέγει γὰρ τὸ ὑποκείμενον
-                <lb n="15" xml:id="p206-14"/>φθειρόμενον, τούτων δὲ ἄφθαρτόν ἐστι τὸ ὑποκείμενον.
-                <lb n="16" xml:id="p206-15"/>Τῶν τοιούτων ὑπονοιῶν τὸν ὁρισμὸν ἐλευθερώσαντες φέρε καὶ ἐπὶ
-                <lb n="17" xml:id="p206-16"/>ἑτέραν ἀπορίαν χωρήσωμεν· λέγουσι γάρ τινες· εἰ οὐδέποτέ τι τῶν ὄντων τῆς
-                <lb n="18" xml:id="p206-17"/>ἑαυτοῦ ἀπωλείας ἐφίεται (κἂν γὰρ εἴπῃς τὰ ἄλογα ἑαυτὰ ἀπόλλυσιν ἀπὸ κρημνοῦ
-                <lb n="19" xml:id="p206-18"/>πηδῶντα ἢ εἰς ὕδωρ ῥιπτούμενα, οὐ τῆς ἀπωλείας ἐφιέμενα τὰ τοιαῦτα<note type="apparatus" n="19" target="#p206-18">κρυμνοῦ T ῥιπτόμενα T</note>
-                <lb n="20" xml:id="p206-19"/>ποιοῦσιν, ἀλλ’ ἢ διὰ διωγμὸν ἑτέρων ἀλόγων ἢ διὰ θυμόν· κατὰ συμβεβηκὸς<note type="apparatus" n="20" target="#p206-19">τὰ τοιαῦτα] ταῦτα T</note>
-                <lb n="21" xml:id="p206-20"/>γὰρ ἑαυτὰ ἀπόλλυσι), πῶς τὰ συμβεβηκότα ἑαυτὰ ἐφίεται ἀπολλύειν; ὅτι<note type="apparatus" n="21" target="#p206-20">συμβεβ.] συμβάντα T</note><note type="apparatus" n="21-22" target="#p206-20 #p206-21">ἀπόλλειν et ἀπόλλει libri</note>
-                <lb n="22" xml:id="p206-21"/>δὲ ἑαυτὰ ἀπολλύει, σαφὲς ἐντεῦθεν· εἰ ἐν ὑποκειμένῳ ἐστὶ τὰ συμβεβηκότα,<note type="apparatus" n="22" target="#p206-21">ἐντεῦθεν Par. 2089: ἔνθεν KT</note>
-                <lb n="23" xml:id="p206-22"/>ἀπόλλυσι δὲ τὸ ὑποκείμενον, ὁμολογουμένως καὶ ἑαυτὰ ἀπολλύει. πῶς δὲ
-                <lb n="24" xml:id="p206-23"/>ἀπόλλυται τὸ ὑποκείμενον, λέξομεν· ὁ ἑκτικὸς πυρετὸς ἀπόλλυσι τὸ ὑποκείμενον·<note type="apparatus" n="24" target="#p206-23">λέξωμεν T ἀπολλύει (alt. l.) T</note>
-                <lb n="25" xml:id="p206-24"/>ἀμήχανον γὰρ αὐτὸν ἀπογενέσθαι χωρὶς τῆς φθορᾶς τοῦ ὑποκειμένου·
-                <lb n="26" xml:id="p206-25"/>εἰ οὖν τὸ ὑποκείμενον αὐτῷ ἀπολλύει, ἑαυτὸν ἀπολλύει. ἔστι δὲ
-                <lb n="27" xml:id="p206-26"/>εἰπεῖν πρὸς τούτους· ὅτι οὐδὲν τῶν συμβεβηκότων ἑαυτὸ ἥδεται φθεῖραι,
-                <lb n="28" xml:id="p206-27"/>ἀλλὰ μὴν οὐδὲ τὸ ὑποκείμενον φθεῖραι (κατὰ συμβεβηκὸς γὰρ αὐτὸ ἀπολλύει,
-                <lb n="29" xml:id="p206-28"/>οὐχ ἑκόντως), καὶ σαφὲς ἔνθεν, ὅτι ὁ ἑκτικὸς πυρετὸς ἀμετρία ἐστίν,<note type="apparatus" n="29" target="#p206-28">ὅτι om. T</note>
-                <lb n="30" xml:id="p206-29"/>ἡ δὲ ὑγιὴς κρᾶσις συμμετρία· ταῦτα δὲ ἐναντία εἰσίν. ἡ οὖν ἀμετρία σπεύδει<note type="apparatus" n="30" target="#p206-29">εἰ οὖν ἡ (ut videtur) K¹</note>
-                <lb n="31" xml:id="p206-30"/>τὴν συμμετρίαν φθεῖραι, φθείρουσα δὲ αὐτὴν κατὰ συμβεβηκὸς φθείρει καὶ
-                <lb n="32" xml:id="p206-31"/>τὸ ὑποκείμενον, φθείρουσα δὲ τὸ ὑποκείμενον καὶ ἑαυτὴν φθείρει. οὕτω καὶ
-                <lb n="33" xml:id="p206-32"/>ἡ φαλάκρα οὐ τὸ ἴδιον ὑποκείμενον φθείρει, λέγω δὴ τὴν κεφαλήν, ἀλλὰ<note type="apparatus" n="33" target="#p206-32">δὴ] δὲ T</note>
-                <lb n="34" xml:id="p206-33"/>τὴν ἀντικειμένην αὐτῇ δασύτητα τῶν τριχῶν.<note type="apparatus" n="34" target="#p206-33">αὐτῇ om. K</note>
-                <lb n="35" xml:id="p206-34"/>Ὁ δεύτερος ὁρισμὸς <milestone type="alt-edition" unit="folio" ed="cod. Marcianus gr. 599" n="212r"/> πάλιν ἀτελῶς ἔχει· φησὶ γὰρ συμβεβηκός
-                <lb n="36" xml:id="p206-35"/>ἐστιν ὃ ἐνδέχεται τῷ αὐτῷ ὑπάρχειν ἢ μὴ ὑπάρχειν, τοῦτο δὲ
-                <lb n="37" xml:id="p206-36"/>οὐ συλλαμβάνει τὰ ἀχώριστα συμβεβηκότα· οὔτε γὰρ ἐνδέχεται μὴ ὑπάρχειν<note type="apparatus" n="37" target="#p206-36">συλαμβάνει T</note>
-                <lb n="38" xml:id="p206-37"/>αὐτά· τὸ μέλαν γὰρ τοῦ Αἰθίοπος οὐκ ἐνδέχεται μὴ ὑπάρχειν τῷ
-              </p>
-              <pb n="207" facs="https://archive.org/download/commentariaina18pt13akaduoft/page/n562.jpg"/>
-              <p>
-                <lb n="1" xml:id="p207-0"/>Αἰθίοπι. δεῖ οὖν προσθεῖναι ὅπερ καὶ τῷ πρώτῳ προσεθήκαμεν ‘ἢ ἐνεργείᾳ
-                <lb n="2" xml:id="p207-1"/>ἢ ἐπινοίᾳ’. ὁ τρίτος δὲ σχεδὸν οὔτε ὁρισμός ἐστιν· οὔτε γὰρ οἱ ὁρισμοὶ<note type="apparatus" n="2" target="#p207-1">δὲ om. K</note>
-                <lb n="3" xml:id="p207-2"/>τὰ μὴ ὄντα τινὶ δηλοῦν βούλονται, ἀλλὰ τὰ ὄντα· ἀμέλει ὁριζόμενοι τὸν
-                <lb n="4" xml:id="p207-3"/>ἄνθρωπον οὔ φαμεν ὅτι ἄνθρωπός ἐστιν ὃ οὐ πέτεται οὔτε ὑλακτεῖ οὔτε
-                <lb n="5" xml:id="p207-4"/>χρεμετίζει, ἀλλὰ τὰ ὄντα αὐτῷ λέγομεν, ζῷον λογικὸν καὶ τὰ τοιαῦτα. ὁ
-                <lb n="6" xml:id="p207-5"/>οὖν ὁρισμὸς οὗτος ἃ ἔχει οὐ λέγει, ἀλλ’ ἃ οὐκ ἔχει· συμβεβηκός ἐστιν
-                <lb n="7" xml:id="p207-6"/>ὃ οὔτε γένος οὔτε εἶδος οὔτε διαφορὰ οὔτε ἴδιον δύναται εἶναι
-                <lb n="8" xml:id="p207-7"/>* * τὸ γὰρ θεῖον διὰ τοῦτο ὁρίσασθαι οὐ δυνάμεθα, ἐπειδὴ τί ἐστιν οὐκ οἴδαμεν.<note type="apparatus" n="8" target="#p207-7">ante τὸ γὰρ θεῖον lacunam signavi τοῦτο] τοῦ T</note><note type="apparatus" n="8 et 13" target="#p207-7 #p207-12">ὁρίσθαι T</note>
-                <lb n="9" xml:id="p207-8"/>λέγουσι δέ τινες ‘διὰ τί μὴ πάσας τὰς φωνὰς οὕτως ὡρίσατο, ἀλλὰ μόνον
-                <lb n="10" xml:id="p207-9"/>τὸ συμβεβηκός;’. πρὸς οὓς ἐροῦμεν ὅτι εἰ ἥμαρτε προσάπαξ ὁ Πορφύριος,
-                <lb n="11" xml:id="p207-10"/>οὐκ ἔδει αὐτὸν καὶ πανταχοῦ ἁμαρτῆσαι. ἔπειτα καὶ εἰ οὐκ ἦν τὸ τοιοῦτον ὑφ’
-                <lb n="12" xml:id="p207-11"/>ἁμαρτίαν ἀγόμενον, ἀλλ’ οὖν ὅμως ἐπὶ τῶν ἄλλων φωνῶν οὐκ ἠδύνατο οὕτως
-                <lb n="13" xml:id="p207-12"/>ὁρίσασθαι· εἴρηται γὰρ ἡμῖν ὅτι τὰ ἀμφίβολα ἐξ ἀμφιβόλων οὐ πιστούμεθα,<note type="apparatus" n="13" target="#p207-12">εἴρηται] p. 188,14 ἀμφίβολα] ἀμφιβαλλόμενα T</note>
-                <lb n="14" xml:id="p207-13"/>ἀλλ’ ἐξ ὁμολογουμένων· πρὸ τοῦ οὖν παραδοῦναι ἡμᾶς τὸ εἶδος καὶ τὰς ὑπολοίπους
-                <lb n="15" xml:id="p207-14"/>φωνὰς πῶς ἠδυνάμεθα εἰπεῖν ἐπὶ τοῦ γένους ‘γένος ἐστὶν ὃ οὔτε εἶδος
-                <lb n="16" xml:id="p207-15"/>οὔτε διαφορὰ οὔτε ἴδιον οὔτε συμβεβηκὸς ὑπάρχει’; τὸ τοιοῦτον δὲ ποιοῦντες
-                <lb n="17" xml:id="p207-16"/>ἀμφίβολον ἐξ ἀμφιβόλου ἐμέλλομεν πιστοῦσθαι, ὅπερ ἄτοπον. ἐπὶ μόνου
-                <lb n="18" xml:id="p207-17"/>δὲ τοῦ ἐσχάτου, φημὶ δὲ τοῦ συμβεβηκότος, τὸ τοιοῦτον ποιῆσαι δυνάμεθα.
-              </p>
-            </div>
-            <div type="textpart" subtype="lemma" n="2">
               <milestone unit="bekker" n="13,1"/>
               <p>
                 <lb n="19" xml:id="p207-18"/>p. 13,1 Δύναται δὲ ἐπινοηθῆναι κόραξ λευκὸς καὶ Αἰθίοψ ἀποβαλὼν<note type="apparatus" n="19" target="#p207-18">ante κόραξ add. καὶ Porph.</note>
@@ -5135,7 +5116,7 @@
                 <lb n="12" xml:id="p209-11"/>δυνάμενα οὖν εἰς ἄλληλα λαμβάνεσθαι διάφορά ἐστιν ὁμολογουμένως.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="3">
+            <div type="textpart" subtype="lemma" n="2">
               <milestone unit="bekker" n="13,10"/>
               <p>
                 <lb n="13" xml:id="p209-12"/>p. 13,10 Κοινὸν μὲν δὴ πάντων τὸ κατὰ πλειόνων κατηγορεῖσθαι.
@@ -5148,7 +5129,7 @@
                 <lb n="21" xml:id="p209-19"/>ψεύδονται γάρ· ἅμα γὰρ τὰς κοινωνίας καὶ τὰς διαφορὰς παραδίδωσι.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="4">
+            <div type="textpart" subtype="lemma" n="3">
               <milestone unit="bekker" n="13,15"/>
               <p>
                 <lb n="22" xml:id="p209-20"/>p. 13,15 Τὸ δὲ ἄλογον.<note type="apparatus" n="22" target="#p209-20">δὲ] γὰρ K</note>
@@ -5156,7 +5137,7 @@
                 <lb n="24" xml:id="p209-22"/>γὰρ ἀλογότητα 〈εἰπεῖν〉.<note type="apparatus" n="24" target="#p209-22">γὰρ Paris. 2089: δὲ KT εἰπεῖν Paris. 1973: om. KT</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="5">
+            <div type="textpart" subtype="lemma" n="4">
               <milestone unit="bekker" n="13,20"/>
               <p>
                 <lb n="25" xml:id="p209-23"/>p. 13,20 Ἀλλὰ προηγουμένως μὲν τῶν ἀτόμων, κατὰ δεύτερον δὲ<note type="apparatus" n="25" target="#p209-23">αὐτόμων K</note>
@@ -5233,7 +5214,7 @@
                 <lb n="17" xml:id="p211-16"/>ὀνόματος καὶ πράγματος, αἱ δὲ διαφοραὶ μόνου πράγματος.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="6">
+            <div type="textpart" subtype="lemma" n="5">
               <milestone unit="bekker" n="14,8"/>
               <p>
                 <lb n="18" xml:id="p211-17"/>p. 14,8 Οὐ μόνον τοῦ λογικοῦ ἀλλὰ καὶ τῶν ὑπὸ τὸ λογικὸν<note type="apparatus" n="18" target="#p211-17">μόνον δὲ Porph. λογικὸν] λογικῶν K</note>
@@ -5243,7 +5224,7 @@
                 <lb n="22" xml:id="p211-21"/>ἐνδιάθετον οὖν λόγον λέγει.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="7">
+            <div type="textpart" subtype="lemma" n="6">
               <milestone unit="bekker" n="14,14"/>
               <p>
                 <lb n="23" xml:id="p211-22"/>p. 14,14 Ἴδιον δὲ τοῦ γένους τὸ ἐπὶ πλειόνων κατηγορεῖσθαι.
@@ -5267,7 +5248,7 @@
                 <lb n="2" xml:id="p212-1"/>ὑπάρχει.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="8">
+            <div type="textpart" subtype="lemma" n="7">
               <milestone unit="bekker" n="14,14"/>
               <p>
                 <lb n="3" xml:id="p212-2"/>p. 14, 14 Ἴδιον δὲ τοῦ γένους τὸ ἐπὶ πλειόνων κατηγορεῖσθαι ἤπερ
@@ -5276,7 +5257,7 @@
                 <lb n="6" xml:id="p212-5"/>προέκειτο γὰρ αὐτῷ εἰπεῖν, εἰ μὴ τὴν διαφορὰν αὐτοῦ καὶ τῆς διαφορᾶς.<note type="apparatus" n="6" target="#p212-5">αὐτῷ] αὐτὸ K</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="9">
+            <div type="textpart" subtype="lemma" n="8">
               <milestone unit="bekker" n="14,15"/>
               <p>
                 <lb n="7" xml:id="p212-6"/>p. 14, 15 Τὸ μὲν γὰρ ζῷον ἐπ’ ἀνθρώπου καὶ ἵππου καὶ ὀρνέου<note type="apparatus" n="7" target="#p212-6">lemma om. T</note>
@@ -5285,7 +5266,7 @@
                 <lb n="10" xml:id="p212-9"/>Τὸ δὲ τετράπουν ἀντὶ τοῦ ἡ διαφορά.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="10">
+            <div type="textpart" subtype="lemma" n="9">
               <milestone unit="bekker" n="14,18"/>
               <p>
                 <lb n="11" xml:id="p212-10"/>p. 14, 18 Καὶ τὸ συμβεβηκὸς ὁμοίως ἐπ’ ἐλαττόνων ἤπερ τὸ γένος.<note type="apparatus" n="11" target="#p212-10">ἤπερ τὸ γένος om. Porph.</note>
@@ -5297,7 +5278,7 @@
                 <lb n="17" xml:id="p212-16"/>ὅλων τῶν ὑπὸ τὸ ζῷον εἰδῶν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="11">
+            <div type="textpart" subtype="lemma" n="10">
               <milestone unit="bekker" n="14,19"/>
               <p>
                 <lb n="18" xml:id="p212-17"/>p. 14, 19 Δεῖ δὲ διαφορὰς λαμβάνειν, αἷς τέμνεται τὸ γένος.
@@ -5306,14 +5287,14 @@
                 <lb n="21" xml:id="p212-20"/>κατηγοροῦνται τοῦ ζῴου, τὸ ἔμψυχον καὶ τὸ αἰσθητικόν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="12">
+            <div type="textpart" subtype="lemma" n="11">
               <milestone unit="bekker" n="14,21"/>
               <p>
                 <lb n="22" xml:id="p212-21"/>p. 14, 21 Καὶ τὰ μὲν γένη πρότερα τῶν ὑπ’ αὐτὰ διαφορῶν.<note type="apparatus" n="22" target="#p212-21">καὶ] ἔτι Porph.</note>
                 <lb n="23" xml:id="p212-22"/>Εἴπομεν ὅτι ὀφείλει προτάξαι τοῦτο πρῶτον.<note type="apparatus" n="23" target="#p212-22">εἴπομεν] p. 211, 30</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="13">
+            <div type="textpart" subtype="lemma" n="12">
               <milestone unit="bekker" n="15,4"/>
               <p>
                 <lb n="24" xml:id="p212-23"/>p. 15, 4 Ἔτι τὸ γένος μὲν ἓν καθ’ ἕκαστον εἶδος, οἷον ἀνθρώπου<note type="apparatus" n="24" target="#p212-23">τὸ om. Porph.</note>
@@ -5330,7 +5311,7 @@
                 <lb n="2" xml:id="p213-1"/>οὐσία ἔμψυχος αἰσθητικὴ καὶ τὸ ζῷον·
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="14">
+            <div type="textpart" subtype="lemma" n="13">
               <milestone unit="bekker" n="15,6"/>
               <p>
                 <lb n="3" xml:id="p213-2"/>p. 15,6 Τὸ μὲν γένος ἔοικεν ὕλῃ, μορφῇ δὲ ἡ διαφορά.
@@ -5401,7 +5382,7 @@
                 <lb n="27" xml:id="p214-26"/>ὥρισται. χωρητέον δὲ ἐπὶ τὴν λέξιν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="15">
+            <div type="textpart" subtype="lemma" n="14">
               <milestone unit="bekker" n="15,11"/>
               <p>
                 <lb n="28" xml:id="p214-27"/>p. 15,11 Εἰλήφθω δὲ τὸ εἶδος ὡς εἶδος ἀλλ’ οὐχ ὡς γένος.
@@ -5411,7 +5392,7 @@
                 <lb n="32" xml:id="p214-31"/>προτερεῦον.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="16">
+            <div type="textpart" subtype="lemma" n="15">
               <milestone unit="bekker" n="15,15"/>
               <p>
                 <lb n="33" xml:id="p214-32"/>p. 15,15 Διαφέρει δὲ ὅτι τὸ μὲν γένος περιέχει τὰ εἴδη, τὰ δὲ<note type="apparatus" n="33" target="#p214-32">ὅτι] ᾗ Porph.</note>
@@ -5425,7 +5406,7 @@
                 <lb n="2" xml:id="p215-1"/>τὰ γὰρ καθολικώτερα, ὡς εἴρηται, φύσει προτερεύει.<note type="apparatus" n="2" target="#p215-1">εἴρηται] p. 211,31</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="17">
+            <div type="textpart" subtype="lemma" n="16">
               <milestone unit="bekker" n="15,20"/>
               <p>
                 <lb n="3" xml:id="p215-2"/>p. 15,20 Καὶ τὰ μὲν γένη συνωνύμως τῶν εἰδῶν κατηγορεῖται,<note type="apparatus" n="3" target="#p215-2">κατ. τῶν ὑφ’ ἑαυτὰ εἰδῶν Porph.</note>
@@ -5433,7 +5414,7 @@
                 <lb n="5" xml:id="p215-4"/>Ταὐτόν ἐστι τῇ πρώτῃ διαφορᾷ.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="18">
+            <div type="textpart" subtype="lemma" n="17">
               <milestone unit="bekker" n="15,21"/>
               <p>
                 <lb n="6" xml:id="p215-5"/>p. 15,21 Ἔτι τὰ μὲν γένη πλεονάζει τῇ τῶν ὑπ’ αὐτὰ εἰδῶν
@@ -5461,7 +5442,7 @@
                 <lb n="28" xml:id="p215-27"/>χωρήσωμεν δὲ καὶ ἐπὶ τὴν λέξιν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="19">
+            <div type="textpart" subtype="lemma" n="18">
               <milestone unit="bekker" n="16,3"/>
               <p>
                 <lb n="29" xml:id="p215-28"/>p. 16,3 Καὶ τὸ ἐπίσης τὸ γένος κατηγορεῖσθαι τῶν εἰδῶν καὶ τὸ
@@ -5497,7 +5478,7 @@
                 <lb n="23" xml:id="p216-22"/>λέγει πολλῶν εἰδῶν κατηγορεῖσθαι.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="20">
+            <div type="textpart" subtype="lemma" n="19">
               <milestone unit="bekker" n="16,6"/>
               <p>
                 <lb n="24" xml:id="p216-23"/>p. 16,6 Κοινὸν δὲ καὶ τὸ συνωνύμως κατηγορεῖσθαι.
@@ -5508,7 +5489,7 @@
                 <lb xml:id="p216-28"/>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="21">
+            <div type="textpart" subtype="lemma" n="20">
               <milestone unit="bekker" n="16,9"/>
               <p>
                 <lb n="29" xml:id="p216-29"/>p. 16,9 Διαφέρει δὲ ὅτι τὸ μὲν γένος πρότερον, ὕστερον δὲ τὸ ἴδιον.
@@ -5529,7 +5510,7 @@
                 <lb n="7" xml:id="p217-6"/>κατηγορεῖσθαι, καὶ οὕτως ὕστερον τοῦ γένους εὑρίσκεται.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="22">
+            <div type="textpart" subtype="lemma" n="21">
               <milestone unit="bekker" n="16,9"/>
               <p>
                 <lb n="8" xml:id="p217-7"/>p. 16,9 Δεῖ γὰρ εἶναι ζῷον, εἶτα διαιρεῖσθαι διαφοραῖς καὶ ἰδίοις.
@@ -5537,7 +5518,7 @@
                 <lb n="10" xml:id="p217-9"/>γελαστικῷ.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="23">
+            <div type="textpart" subtype="lemma" n="22">
               <milestone unit="bekker" n="16,11"/>
               <p>
                 <lb n="11" xml:id="p217-10"/>p. 16,11 Καὶ τὸ μὲν ἴδιον ἀντικατηγορεῖται.
@@ -5545,7 +5526,7 @@
                 <lb n="13" xml:id="p217-12"/>ἴδιον ἀντιστρέφει.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="24">
+            <div type="textpart" subtype="lemma" n="23">
               <milestone unit="bekker" n="16,14"/>
               <p>
                 <lb n="14" xml:id="p217-13"/>p. 16,14 Ἔτι τὸ μὲν ἴδιον παντὶ τῷ εἴδει ὑπάρχει, οὗ ἐστιν ἴδιον,
@@ -5557,7 +5538,7 @@
                 <lb n="20" xml:id="p217-19"/>μόνῳ ὑπάρχει. ἐν τούτῳ δείκνυται ὅτι καὶ καθολικώτερόν ἐστι τὸ γένος.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="25">
+            <div type="textpart" subtype="lemma" n="24">
               <milestone unit="bekker" n="16,16"/>
               <p>
                 <lb n="21" xml:id="p217-20"/>p. 16,16 Ἔτι τὰ μὲν ἴδια ἀναιρούμενα οὐ συναναιρεῖ τὰ γένη,<note type="apparatus" n="21" target="#p217-20">τὰ γένη] τὸ γένος K¹</note>
@@ -5623,7 +5604,7 @@
                 <lb n="4" xml:id="p219-3"/>ἀναδιπλασιαζόμεναι· τέσσαρες τρεῖς δύο μία.<note type="apparatus" n="4" target="#p219-3">ἀναποδιζόμεναι (sed in mrg. corr.) K</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="26">
+            <div type="textpart" subtype="lemma" n="25">
               <milestone unit="bekker" n="17,5"/>
               <p>
                 <lb n="5" xml:id="p219-4"/>p. 17,5 Ἀλλ’ οὖν πρότερόν ἐστι τὸ ᾧ συμβέβηκε τοῦ συμβεβηκότος.
@@ -5633,7 +5614,7 @@
                 <lb n="9" xml:id="p219-8"/>ὡς ἄνθρωπος.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="27">
+            <div type="textpart" subtype="lemma" n="26">
               <milestone unit="bekker" n="17,9"/>
               <p>
                 <lb n="10" xml:id="p219-9"/>p. 17,9 Τὰ δὲ γένη καὶ τὰ εἴδη φύσει πρότερα τῶν ἀτόμων οὐσιῶν.<note type="apparatus" n="10" target="#p219-9">οὐσιῶν Par. 2089: ὦσι K: εἰσί T</note>
@@ -5641,7 +5622,7 @@
                 <lb n="12" xml:id="p219-11"/>γένη ἐν τοῖς εἴδεσι.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="28">
+            <div type="textpart" subtype="lemma" n="27">
               <milestone unit="bekker" n="17,12"/>
               <p>
                 <lb n="13" xml:id="p219-12"/>p. 17,12 Ποῖος γὰρ ὁ Αἰθίοψ ἐρωτηθεὶς ἐρεῖς μέλας, καὶ πῶς<note type="apparatus" n="13" target="#p219-12">ὁ om. Porph.</note>
@@ -5652,7 +5633,7 @@
                 <lb n="18" xml:id="p219-17"/>οὕτω καὶ τὰ χωριστά, ὡς εἴρηται.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="29">
+            <div type="textpart" subtype="lemma" n="28">
               <milestone unit="bekker" n="17,18"/>
               <p>
                 <lb n="19" xml:id="p219-18"/>p. 17,18 Καὶ τῶν μὲν δύο μιᾷ ἀπολειπομένων.<note type="apparatus" n="19" target="#p219-18">δύο] δευτέρων libri ἀπολειπόμων T: λειπομένων Porph.</note>
@@ -5660,7 +5641,7 @@
                 <lb n="21" xml:id="p219-20"/>προελήφθη δὲ τοῦτο, ὅτε ἐλέγετο ἡ τοῦ γένους πρὸς τέσσαρας.<note type="apparatus" n="21" target="#p219-20">ἐλέγετο Paris. 2089: ἔλεγεν KT</note>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="30">
+            <div type="textpart" subtype="lemma" n="29">
               <milestone unit="bekker" n="17,19"/>
               <p>
                 <lb n="22" xml:id="p219-21"/>p. 17,19 Τῶν δὲ πέντε τέτρασι.<note type="apparatus" n="22" target="#p219-21">τῶν δὲ πέντε Paris. 2089: τὸ δὲ πέμπτον KT</note>

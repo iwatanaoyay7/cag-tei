@@ -61,6 +61,7 @@
       <change when="2026-11-18" who="#NI">Bekker references of 3 lemmata misread by the OCR corrected on the page images: p. 38 (1096a → 1096a5), p. 296 (1139b → 1139b33), p. 516 (1170a → 1170a25).</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 92 errors of the transcription corrected; 49 evident misprints of the edition given as choice/sic/corr; 17 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text; 1 line that is not text (letters of a diagram, a mark at the foot of the page, a line of the apparatus) taken out of the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 2 lemmata misprinted in the edition, kept as printed and given with the right reference (sic/corr), checked on the page images: p. 8 (194a3 for 1094a3), p. 562 (1178a18 for 1175a18).</change>
+      <change when="2026-12-15" who="#NI">The lemma of p. 294, ll. 29–32 (1139b25) and its commentary, which had been split into two divisions, joined into one (checked on the page image); the following lemmata of the chapter renumbered in sequence.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -13626,8 +13627,6 @@
               <lb n="31" xml:id="p294-30"/>ὥσπερ καὶ ἐν τοῖς Ἀναλυτικοῖς λέγομεν. ἡ μὲν γὰρ δι’ ἐπαγωγῆς,<note type="apparatus" n="31" target="#p294-30">λέγομεν B et Aristot. vulg.: ἐλέγομεν a et Aristot. cod. Mb</note>
               <lb n="32" xml:id="p294-31"/>ἡ δὲ συλλογισμῷ.
             </quote>
-          </div>
-          <div type="textpart" subtype="lemma" n="23">
             <p>
               <lb n="33" xml:id="p294-32"/>Ἕτερον τῆς ἐπιστήμης προστίθησι γνώρισμα, ὅτι αὐτή τε διὰ διδασκαλίας<note type="apparatus" n="33" target="#p294-32">rhesis usque ad τῶν καθόλου (p. 1139b29) a αὐτή τε B: τὸ αὐτὴ a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="35"/>
               <lb n="34" xml:id="p294-33"/>ἡμῖν παραδίδοται πᾶσα, καὶ τὸ ὑποκείμενον αὐτῇ διὰ διδασκαλίας
@@ -13662,7 +13661,7 @@
               <lb n="25" xml:id="p295-24"/>ἐπάγει συμπεραινόμενος
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="24">
+          <div type="textpart" subtype="lemma" n="23">
             <milestone unit="bekker" n="1139b29"/>
             <quote type="lemma">
               <lb n="26" xml:id="p295-25"/>Εἰσὶν ἄρα ἀρχαὶ ἐξ ὧν ὁ συλλογισμός, ὧν οὐκ ἔστι<note type="apparatus" n="26" target="#p295-25">rhesis usque ad τοῖς ἀναλυτικοῖς (p. 1139 b 33) a</note>
@@ -13716,7 +13715,7 @@
               <lb n="31" xml:id="p296-30"/>ἕκαστα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="25">
+          <div type="textpart" subtype="lemma" n="24">
             <milestone unit="bekker" n="1139b33"/>
             <quote type="lemma">
               <lb n="32" xml:id="p296-31"/>Ὅταν γάρ, φησί, πιστεύῃ καὶ γνώριμοι αὐτῷ ὦσιν αἱ<note type="apparatus" n="32" target="#p296-31">φησι B: πως a et Aristoteles rhesis usque ad τὴν ἐπιστήμην (p. 1139b35) a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="35"/>
@@ -13780,7 +13779,7 @@
               <lb n="6" xml:id="p298-5"/>ταῖς ἐπιστήμαις ἐπισυμβέβηκε σύστασις.<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="20"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="26">
+          <div type="textpart" subtype="lemma" n="25">
             <milestone unit="bekker" n="1139b35"/>
             <quote type="lemma">
               <lb n="7" xml:id="p298-6"/>Περὶ μὲν οὖν ἐπιστήμης διωρίσθω τὸν τρόπον τοῦτον.<note type="apparatus" n="7" target="#p298-6">rhesis usque ad πρᾶξίς ἐστιν (p. 1140a6) a</note>
@@ -13840,7 +13839,7 @@
               <lb n="18" xml:id="p299-17"/>ἡ πρᾶξις περιέχει τὴν ποίησιν οὔτε ἡ ποίησις τὴν πρᾶξιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="27">
+          <div type="textpart" subtype="lemma" n="26">
             <milestone unit="bekker" n="1140a6"/>
             <quote type="lemma">
               <lb n="19" xml:id="p299-18"/>Ἐπεὶ δ’ ἡ οἰκοδομικὴ τέχνη τίς ἐστι καὶ ὅπερ ἕξις
@@ -13890,7 +13889,7 @@
               <lb n="22" xml:id="p300-21"/>ζήτησίν τε καὶ εὕρεσιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="28">
+          <div type="textpart" subtype="lemma" n="27">
             <milestone unit="bekker" n="1140a10"/>
             <quote type="lemma">
               <lb n="23" xml:id="p300-22"/>Ἔστι δὲ τέχνη πᾶσα περὶ γένεσιν καὶ φθορὰν καὶ τὸ<note type="apparatus" n="23" target="#p300-22">καὶ φθορὰν B: om. a et Aristoteles</note>
@@ -13928,7 +13927,7 @@
               <lb n="12" xml:id="p301-11"/>τὴν ποίησιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="29">
+          <div type="textpart" subtype="lemma" n="28">
             <milestone unit="bekker" n="1140a14"/>
             <quote type="lemma">
               <lb n="13" xml:id="p301-12"/>Οὔτε γὰρ τῶν ἐξ ἀνάγκης ὄντων ἢ γινομένων ἡ τέχνη<note type="apparatus" n="13" target="#p301-12">ἀνάγκης a et Aristoteles: ἀναγκαίων B</note>
@@ -13948,7 +13947,7 @@
               <lb n="25" xml:id="p301-24"/>κινήσεως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="30">
+          <div type="textpart" subtype="lemma" n="29">
             <milestone unit="bekker" n="1140a16"/>
             <quote type="lemma">
               <lb n="26" xml:id="p301-25"/>Ἐπεὶ δὲ ποίησις καὶ πρᾶξις ἕτερον, ἀνάγκη τὴν
@@ -13986,7 +13985,7 @@
               <lb n="19" xml:id="p302-18"/>τοῦ ἐνεργοῦντος τὸ τέλος καὶ ὡς ἐπ’ ἔλαττον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="31">
+          <div type="textpart" subtype="lemma" n="30">
             <milestone unit="bekker" n="1140a20"/>
             <quote type="lemma">
               <lb n="20" xml:id="p302-19"/>Ἡ μὲν οὖν τέχνη, ὥσπερ εἴρηται, ἕξις τις μετὰ λόγου
@@ -14008,7 +14007,7 @@
             </p>
             </div>
           <pb n="303" facs="https://archive.org/download/commentariainari20bero/page/n322.jpg"/>
-          <div type="textpart" subtype="lemma" n="32">
+          <div type="textpart" subtype="lemma" n="31">
             <milestone unit="bekker" n="1140a24"/>
             <quote type="lemma">
               <lb n="1" xml:id="p303-0"/>Περὶ δὲ φρονήσεως οὕτως ἂν λάβοιμεν, θεωρήσαντες
@@ -14069,7 +14068,7 @@
               <lb n="15" xml:id="p304-14"/>αὐτήν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="33">
+          <div type="textpart" subtype="lemma" n="32">
             <milestone unit="bekker" n="1140a28"/>
             <quote type="lemma">
               <lb n="16" xml:id="p304-15"/>Σημεῖον δ’ ὅτι καὶ τοὺς περί τι φρονίμους λέγομεν,
@@ -14099,7 +14098,7 @@
             </p>
             </div>
           <pb n="305" facs="https://archive.org/download/commentariainari20bero/page/n324.jpg"/>
-          <div type="textpart" subtype="lemma" n="34">
+          <div type="textpart" subtype="lemma" n="33">
             <milestone unit="bekker" n="1140a31"/>
             <quote type="lemma">
               <lb n="1" xml:id="p305-0"/>Βουλεύεται δ’ οὐθεὶς περὶ τῶν ἀδυνάτων ἄλλως ἔχειν,
@@ -14124,7 +14123,7 @@
               <lb n="18" xml:id="p305-17"/>φρόνησιν καί φησιν <milestone type="alt-edition" unit="folio" ed="Aldina 1536" n="92r"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="35">
+          <div type="textpart" subtype="lemma" n="34">
             <milestone unit="bekker" n="1140a33"/>
             <quote type="lemma">
               <lb n="19" xml:id="p305-18"/>Ὥστε εἴπερ ἐπιστήμη μὲν μετὰ ἀποδείξεως, ὧν δ’<note type="apparatus" n="19" target="#p305-18">ὥστε a et Aristoteles: ὡς B</note>
@@ -14163,7 +14162,7 @@
               <lb n="10" xml:id="p306-9"/>συμπεραινόμενα ἄλλως ἔχειν οὐκ ἐνδέχεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="36">
+          <div type="textpart" subtype="lemma" n="35">
             <milestone unit="bekker" n="1140b2"/>
             <quote type="lemma">
               <lb n="11" xml:id="p306-10"/>Ἐπιστήμη μέν, ὅτι ἐνδέχεται τὸ πρακτὸν ἄλλως<note type="apparatus" n="11" target="#p306-10">πρακτὸν B et Aristoteles: πρακτικὸν a</note>
@@ -14205,7 +14204,7 @@
               <lb n="4" xml:id="p307-3"/>περιέσεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="37">
+          <div type="textpart" subtype="lemma" n="36">
             <milestone unit="bekker" n="1140b6"/>
             <quote type="lemma">
               <lb n="5" xml:id="p307-4"/>Τῆς μὲν γὰρ ποιήσεως ἕτερον τὸ τέλος, τῆς δὲ πράξεως<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="45"/>
@@ -14251,7 +14250,7 @@
               <lb n="4" xml:id="p308-3"/>δέ, ὅτι ἐν τοῖς πρακτικοῖς ἐνεργεῖ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="38">
+          <div type="textpart" subtype="lemma" n="37">
             <milestone unit="bekker" n="1140b7"/>
             <quote type="lemma">
               <lb n="5" xml:id="p308-4"/>Διὰ τοῦτο Περικλέα καὶ τοὺς τοιούτους φρονίμους
@@ -14281,7 +14280,7 @@
               <lb n="27" xml:id="p308-26"/>θεὸν ἀποφέροιεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="39">
+          <div type="textpart" subtype="lemma" n="38">
             <milestone unit="bekker" n="1140b11"/>
             <quote type="lemma">
               <lb n="28" xml:id="p308-27"/>Ἔνθεν τοι καὶ τὴν σωφροσύνην τούτῳ προσαγορεύουσι<note type="apparatus" n="28" target="#p308-27">ἔνθεν τοι B: ἔνθεν a et Aristoteles</note><note type="apparatus" n="28-29" target="#p308-27 #p308-28">προσαγορεύουσι B: προσαγορεύομεν a et Aristoteles</note>
@@ -14404,7 +14403,7 @@
               <lb n="22" xml:id="p311-21"/>κατορθούμενα πρακτὰ ἀγαθὰ κοινῶς ἐστί τε καὶ ὀνομάζεται.<milestone type="alt-edition" unit="folio" ed="Aldina 1536" n="93v"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="40">
+          <div type="textpart" subtype="lemma" n="39">
             <milestone unit="bekker" n="1140b16"/>
             <quote type="lemma">
               <lb n="23" xml:id="p311-22"/>Αἱ μὲν γὰρ ἀρχαὶ τῶν πρακτῶν τὸ οὗ ἕνεκα τὰ πρακτά·
@@ -14454,7 +14453,7 @@
               <lb n="25" xml:id="p312-24"/>ἐστίν, οὐ πρακτικός.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="41">
+          <div type="textpart" subtype="lemma" n="40">
             <milestone unit="bekker" n="1140b21"/>
             <quote type="lemma">
               <lb n="26" xml:id="p312-25"/>Ἀλλὰ μὴν τέχνης μὲν ἔστιν ἀρετή, φρονήσεως δ’<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="30"/>
@@ -14480,7 +14479,7 @@
               <lb n="4" xml:id="p313-3"/>γένεσιν, ἵνα μὴ ἐπ’ ἄπειρον ἡ πρόβασις γίνοιτο.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="42">
+          <div type="textpart" subtype="lemma" n="41">
             <milestone unit="bekker" n="1140b22"/>
             <quote type="lemma">
               <lb n="5" xml:id="p313-4"/>Καὶ ἐν μὲν τέχνῃ ὁ ἑκὼν ἁμαρτάνων αἱρετώτερος,
@@ -14520,7 +14519,7 @@
             </p>
             </div>
           <pb n="314" facs="https://archive.org/download/commentariainari20bero/page/n333.jpg"/>
-          <div type="textpart" subtype="lemma" n="43">
+          <div type="textpart" subtype="lemma" n="42">
             <milestone unit="bekker" n="1140b25"/>
             <quote type="lemma">
               <lb n="1" xml:id="p314-0"/>Δυοῖν δ’ ὄντοιν μεροῖν τῆς ψυχῆς τῶν λόγον ἐχόντων,<note type="apparatus" n="1" target="#p314-0">δυοῖν a et Aristoteles: δυσὶν B</note>
@@ -14556,7 +14555,7 @@
               <lb n="29" xml:id="p314-28"/>ἀπαράβατα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="44">
+          <div type="textpart" subtype="lemma" n="43">
             <milestone unit="bekker" n="1140b28"/>
             <quote type="lemma">
               <lb n="30" xml:id="p314-29"/>Ἀλλὰ μὴν οὐδ’ ἕξις μετὰ λόγου μόνον, σημεῖον δ’<note type="apparatus" n="30" target="#p314-29">μόνον Aristoteles: μόνου Ba</note>
@@ -14593,7 +14592,7 @@
               <lb n="22" xml:id="p315-21"/>ἐν μέρει αὐτῆς ἐπιλανθάνεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="45">
+          <div type="textpart" subtype="lemma" n="44">
             <milestone unit="bekker" n="1140b31"/>
             <quote type="lemma">
               <lb n="23" xml:id="p315-22"/>Ἐπεὶ δ’ ἡ ἐπιστήμη περὶ τῶν καθόλου ἐστὶν ὑπόληψις<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="50"/>
@@ -14660,7 +14659,7 @@
             </p>
             </div>
           <pb n="317" facs="https://archive.org/download/commentariainari20bero/page/n336.jpg"/>
-          <div type="textpart" subtype="lemma" n="46">
+          <div type="textpart" subtype="lemma" n="45">
             <milestone unit="bekker" n="1141a3"/>
             <quote type="lemma">
               <lb n="1" xml:id="p317-0"/>Εἰ δὴ οἷς ἀληθεύομεν καὶ μηδέποτε διαψευδόμεθα<note type="apparatus" n="1" target="#p317-0">rhesis inde a verbis οὐδὲ δὴ σοφία (p. 1140a1) a</note>
@@ -14733,7 +14732,7 @@
               <lb n="26" xml:id="p318-25"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="47">
+          <div type="textpart" subtype="lemma" n="46">
             <milestone unit="bekker" n="1141a9"/>
             <quote type="lemma">
               <lb n="27" xml:id="p318-26"/>Τὴν δὲ σοφίαν ἐν ταῖς τέχναις τοῖς ἀκριβεστάτοις<note type="apparatus" n="27" target="#p318-26">ἐν ταῖς Ba: ἔν τε ταῖς Aristoteles vulg.</note>
@@ -14853,7 +14852,7 @@
               <lb n="15" xml:id="p321-14"/>ὅλως σοφὸς τούτων ἕτερος. ταῦτα εἰπὼν ἐπάγει συμπεραινόμενος
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="48">
+          <div type="textpart" subtype="lemma" n="47">
             <milestone unit="bekker" n="1141a16"/>
             <quote type="lemma">
               <lb n="16" xml:id="p321-15"/>Ὥστε δῆλον ὅτι ἡ ἀκριβεστάτη ἂν τῶν ἐπιστημῶν<note type="apparatus" n="16" target="#p321-15">rhesis usque ad ἀρχὰς ἀληθεύειν (p. 1141 a 18) a</note>
@@ -14960,7 +14959,7 @@
               <lb n="33" xml:id="p323-32"/>ἑαυτῆς πρὸς τὴν ἐπιστήμην ὑπεροχήν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="49">
+          <div type="textpart" subtype="lemma" n="48">
             <milestone unit="bekker" n="1141a18"/>
             <quote type="lemma">
               <lb n="34" xml:id="p323-33"/>Ὥστ’ εἴη ἂν ἡ σοφία νοῦς καὶ ἐπιστήμη, καὶ ὥσπερ<note type="apparatus" n="34" target="#p323-33">καὶ ὥσπερ Ba et Arist. codd. Lb Ob: ὥσπερ Arist. vulg.</note>
@@ -15023,7 +15022,7 @@
               <lb n="9" xml:id="p325-8"/>πορίζει, αὐτὴ πρώτως τὴν ταύτης ποιουμένη κατάληψιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="50">
+          <div type="textpart" subtype="lemma" n="49">
             <milestone unit="bekker" n="1141a20"/>
             <quote type="lemma">
               <lb n="10" xml:id="p325-9"/>Ἄτοπον γὰρ εἴ τις τὴν ἐπιστήμην πολιτικὴν ἢ τὴν<note type="apparatus" n="10" target="#p325-9">ἐπιστήμην πολιτικὴν Ba et Aristot. codd. LbOb: πολιτικὴν Arist. vulg.</note>
@@ -15055,7 +15054,7 @@
             </p>
             </div>
           <pb n="326" facs="https://archive.org/download/commentariainari20bero/page/n345.jpg"/>
-          <div type="textpart" subtype="lemma" n="51">
+          <div type="textpart" subtype="lemma" n="50">
             <milestone unit="bekker" n="1141a22"/>
             <quote type="lemma">
               <lb n="1" xml:id="p326-0"/>Εἰ δὴ ὑγιεινὸν μὲν καὶ ἀγαθὸν ἕτερον ἀνθρώποις καὶ
@@ -15124,7 +15123,7 @@
               <lb n="24" xml:id="p327-23"/>τῆς φωνῆς αὐτῶν καὶ τῆς στάσεως καὶ τῆς κινήσεως ἤρτηνται.<note type="apparatus" n="24" target="#p327-23">τῆς (alterum) B: om. a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="5"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="52">
+          <div type="textpart" subtype="lemma" n="51">
             <milestone unit="bekker" n="1141a26"/>
             <quote type="lemma">
               <lb n="25" xml:id="p327-24"/>Διὸ καὶ τῶν θηρίων ἔνια φρόνιμά φασιν εἶναι, ὅσα
@@ -15160,7 +15159,7 @@
               <lb n="15" xml:id="p328-14"/>τινα λόγου ἀπηχήματα φύσει προσοῦσαι αὐτοῖς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="53">
+          <div type="textpart" subtype="lemma" n="52">
             <milestone unit="bekker" n="1141a28"/>
             <quote type="lemma">
               <lb n="16" xml:id="p328-15"/>Φανερὸν δ’ εἴη ὅτι οὐκ ἂν εἴη ἡ πολιτικὴ καὶ ἡ σοφία<note type="apparatus" n="16" target="#p328-15">δ’ εἴη B: δ’ a: δὲ καὶ Aristoteles ἡ σοφία καὶ ἡ πολιτικὴ Arist.</note>
@@ -15187,7 +15186,7 @@
             </p>
             </div>
           <pb n="329" facs="https://archive.org/download/commentariainari20bero/page/n348.jpg"/>
-          <div type="textpart" subtype="lemma" n="54">
+          <div type="textpart" subtype="lemma" n="53">
             <milestone unit="bekker" n="1141a33"/>
             <quote type="lemma">
               <lb n="1" xml:id="p329-0"/>Εἰ δ’ ὅτι βέλτιστον ἄνθρωπος τῶν ἄλλων ζῴων, οὐδὲν
@@ -15246,7 +15245,7 @@
               <lb n="11" xml:id="p330-10"/>κρείττονα, περὶ ὧν ἐξετάζειν νῦν περιττόν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="55">
+          <div type="textpart" subtype="lemma" n="54">
             <milestone unit="bekker" n="1141b2"/>
             <quote type="lemma">
               <lb n="12" xml:id="p330-11"/>Ἐκ δὴ τῶν εἰρημένων δῆλον, ὅτι ἡ σοφία ἐστὶ ἐπιστήμη<note type="apparatus" n="12-13" target="#p330-11 #p330-12">ἐπιστήμη B et Arist. cod. Lb: καὶ ἐπιστήμη a et Arist. vulg.</note>
@@ -15284,7 +15283,7 @@
               <lb n="3" xml:id="p331-2"/>καὶ ταύτην, ὅτε δέει διὰ συλλογισμοῦ παριστᾶν τὰ γνωστά.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="56">
+          <div type="textpart" subtype="lemma" n="55">
             <milestone unit="bekker" n="1141b3"/>
             <quote type="lemma">
               <lb n="4" xml:id="p331-3"/>Διὸ Ἀναξαγόραν καὶ Θαλῆν καὶ τοὺς τοιούτους σοφοὺς
@@ -15329,7 +15328,7 @@
               <lb n="2" xml:id="p332-1"/>ἣν ἐν ἑαυτῷ τὸ πρῶτον αἴτιον πάντα καὶ πρὸ τοῦ γενέσθαι προείληφε.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="57">
+          <div type="textpart" subtype="lemma" n="56">
             <milestone unit="bekker" n="1141b9"/>
             <quote type="lemma">
               <lb n="3" xml:id="p332-2"/>Τοῦ γὰρ φρονίμου μάλιστα τοῦτ’ ἔργον εἶναί φαμεν,
@@ -15395,7 +15394,7 @@
               <lb n="21" xml:id="p333-20"/>κατορθούμενον, θεωρία δὲ πράξεως ἑτέρα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="58">
+          <div type="textpart" subtype="lemma" n="57">
             <milestone unit="bekker" n="1141b12"/>
             <quote type="lemma">
               <lb n="22" xml:id="p333-21"/>Ὁ δὲ ἁπλῶς εὔβουλος ὁ τοῦ ἀρίστου ἀνθρώπου τῶν<note type="apparatus" n="22" target="#p333-21">ἀνθρώπου Ba: ἀνθρώπῳ Aristoteles</note>
@@ -15438,7 +15437,7 @@
               <lb n="17" xml:id="p334-16"/>πᾶσι 〈τῶν〉 φρονίμων ἐστὶν ὁ ἀκρότατος.<note type="apparatus" n="17" target="#p334-16">τῶν a: om. B</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="59">
+          <div type="textpart" subtype="lemma" n="58">
             <milestone unit="bekker" n="1141b14"/>
             <quote type="lemma">
               <lb n="18" xml:id="p334-17"/>Οὐδ’ ἐστὶν ἡ φρόνησις τῶν καθόλου μόνον, ἀλλὰ
@@ -15461,7 +15460,7 @@
             </p>
             </div>
           <pb n="335" facs="https://archive.org/download/commentariainari20bero/page/n354.jpg"/>
-          <div type="textpart" subtype="lemma" n="60">
+          <div type="textpart" subtype="lemma" n="59">
             <milestone unit="bekker" n="1141b16"/>
             <quote type="lemma">
               <lb n="1" xml:id="p335-0"/>Διὸ καὶ ἔνιοι οὐκ εἰδότες ἐνίων εἰδότων πρακτικώτεροι,<note type="apparatus" n="1" target="#p335-0">ἐνίων Ba: ἑτέρων Aristoteles</note>
@@ -15522,7 +15521,7 @@
               <lb n="13" xml:id="p336-12"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="61">
+          <div type="textpart" subtype="lemma" n="60">
             <milestone unit="bekker" n="1141b22"/>
             <quote type="lemma">
               <lb n="14" xml:id="p336-13"/>Εἴη δ’ ἄν τις καὶ ἐνταῦθα ἀρχιτεκτονική.<note type="apparatus" n="14" target="#p336-13">rhesis usque ad αὐτὸ αὐταῖς (p. 1141 b 24) a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="35"/>
@@ -15561,7 +15560,7 @@
               <lb n="5" xml:id="p337-4"/>καὶ αὐταὶ διαφέρουσιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="62">
+          <div type="textpart" subtype="lemma" n="61">
             <milestone unit="bekker" n="1141b24"/>
             <quote type="lemma">
               <lb n="6" xml:id="p337-5"/>Τῆς δὲ περὶ πόλιν ἡ μὲν ὡς ἀρχιτεκτονικὴ φρόνησις
@@ -15600,7 +15599,7 @@
             </p>
             </div>
           <pb n="338" facs="https://archive.org/download/commentariainari20bero/page/n357.jpg"/>
-          <div type="textpart" subtype="lemma" n="63">
+          <div type="textpart" subtype="lemma" n="62">
             <milestone unit="bekker" n="1141b28"/>
             <quote type="lemma">
               <lb n="1" xml:id="p338-0"/>Διὸ πολιτεύεσθαι τούτους μόνον λέγουσι· μόνοι γὰρ<note type="apparatus" n="1" target="#p338-0">μόνον Ba et Arist. codd. Kb Mb Ob: μόνους Arist. vulg.</note>
@@ -15621,7 +15620,7 @@
               <lb n="14" xml:id="p338-13"/>χειροτέχνης δὲ ὡς πράττων καὶ τὰ καθ’ ἕκαστα μεταχειριζόμενος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="64">
+          <div type="textpart" subtype="lemma" n="63">
             <milestone unit="bekker" n="1141b29"/>
             <quote type="lemma">
               <lb n="15" xml:id="p338-14"/>Δοκεῖ δὲ καὶ φρόνησις 〈μάλιστ’〉 εἶναι ἡ περὶ αὐτὸν<note type="apparatus" n="15" target="#p338-14">μάλιστ’ a et Aristoteles: om. B</note>
@@ -15655,7 +15654,7 @@
               <lb n="3" xml:id="p339-2"/>διορθουμένη τοὺς ἁμαρτάνοντας. <milestone type="alt-edition" unit="folio" ed="Aldina 1536" n="100v"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="65">
+          <div type="textpart" subtype="lemma" n="64">
             <milestone unit="bekker" n="1141b33"/>
             <quote type="lemma">
               <lb n="4" xml:id="p339-3"/>Εἶδος μὲν οὖν ἄν τι εἴη γνώσεως τὸ αὑτῷ εἰδέναι·<note type="apparatus" n="4" target="#p339-3">ἄν τι B: τι ἂν a et Aristoteles τὸ αὑτῷ B et Aristoteles: ὡς τὸ αὑτὸν a</note>
@@ -15704,7 +15703,7 @@
               <lb n="5" xml:id="p340-4"/>μαρτυρίαν οὑτωσὶ λέγοντα ἐν τῷ Φιλοκτήτῃ
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="66">
+          <div type="textpart" subtype="lemma" n="65">
             <milestone unit="bekker" n="1142a2"/>
             <quote type="lemma">
               <lb n="6" xml:id="p340-5"/>Πῶς δ’ ἄν φρονοίην, ᾧ παρῆν ἀπραγμόνως ἐν τοῖσι<note type="apparatus" n="6" target="#p340-5">Διὸ καὶ εὐριπίδης a (cum Aristotele) in rhesis principio: om. B</note>
@@ -15776,7 +15775,7 @@
               <lb n="30" xml:id="p341-29"/>καὶ κοινῇ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="67">
+          <div type="textpart" subtype="lemma" n="66">
             <milestone unit="bekker" n="1142a7"/>
             <quote type="lemma">
               <lb n="31" xml:id="p341-30"/>Ζητοῦσι γὰρ τὸ αὑτοῖς ἀγαθόν, καὶ οἴονται δεῖν<note type="apparatus" n="31" target="#p341-30">οἴονται δεῖν B: οἴονται τοῦτο δεῖν a et Aristoteles</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="20"/>
@@ -15799,7 +15798,7 @@
               <lb n="6" xml:id="p342-5"/>ὥστε καὶ πολιτικὸς ὀνομάζεσθαι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="68">
+          <div type="textpart" subtype="lemma" n="67">
             <milestone unit="bekker" n="1142a8"/>
             <quote type="lemma">
               <lb n="7" xml:id="p342-6"/>Ἐκ ταύτης οὖν τῆς δόξης ἐλήλυθε τὸ περὶ τούτους<note type="apparatus" n="7" target="#p342-6">τούτους B et Arist. vulg.: περὶ τοὺς a et Arist. cod. Mb</note>
@@ -15843,7 +15842,7 @@
               <lb n="6" xml:id="p343-5"/>ἀγαθόν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="69">
+          <div type="textpart" subtype="lemma" n="68">
             <milestone unit="bekker" n="1142b11"/>
             <quote type="lemma">
               <lb n="7" xml:id="p343-6"/>Σημεῖον δ’ ἐστὶ τοῦ εἰρημένου καὶ διότι γεωμετρικοὶ
@@ -15881,7 +15880,7 @@
             </p>
             </div>
           <pb n="344" facs="https://archive.org/download/commentariainari20bero/page/n363.jpg"/>
-          <div type="textpart" subtype="lemma" n="70">
+          <div type="textpart" subtype="lemma" n="69">
             <milestone unit="bekker" n="1142a14"/>
             <quote type="lemma">
               <lb n="1" xml:id="p344-0"/>Αἴτιον δ’ ὅτι καὶ τῶν καθ’ ἕκαστά ἐστιν ἡ φρόνησις,<note type="apparatus" n="1" target="#p344-0">ὅτι καὶ Ba et Arist. codd. Kb Lb Ob: ὅτι Arist. vulg. rhesis usque ad τὴν ἐμπειρίαν (p. 1142 a 16) a</note>
@@ -15903,7 +15902,7 @@
               <lb n="15" xml:id="p344-14"/>πεῖράν τε πολλῶν πραγμάτων λαβεῖν καὶ ἀφικέσθαι εἰς ἕξιν φρονήσεως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="71">
+          <div type="textpart" subtype="lemma" n="70">
             <milestone unit="bekker" n="1142a16"/>
             <quote type="lemma">
               <lb n="16" xml:id="p344-15"/>Ἐπεὶ καὶ τοῦτ’ ἄν τις σκέψαιτο, διὰ τί μαθηματικὸς<note type="apparatus" n="16" target="#p344-15">διὰ τί Ba: διὰ τί δὴ Arist.</note>
@@ -16112,7 +16111,7 @@
               <lb n="10" xml:id="p349-9"/>ἢ καὶ μετὰ τὴν ἥβην μικρόν.<note type="apparatus" n="10-11" target="#p349-9 #p349-10">βουλεύεσθαι corr. ex βούλεσθαι B: βουλεύσασθαι a et Aristoteles</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="72">
+          <div type="textpart" subtype="lemma" n="71">
             <milestone unit="bekker" n="1142a20"/>
             <quote type="lemma">
               <lb n="11" xml:id="p349-10"/>Ἔτι ἡ ἁμαρτία ἢ περὶ τὸ καθόλου ἐν τῷ βουλεύεσθαι
@@ -16145,7 +16144,7 @@
             </p>
             </div>
           <pb n="350" facs="https://archive.org/download/commentariainari20bero/page/n369.jpg"/>
-          <div type="textpart" subtype="lemma" n="73">
+          <div type="textpart" subtype="lemma" n="72">
             <milestone unit="bekker" n="1142a23"/>
             <quote type="lemma">
               <lb n="1" xml:id="p350-0"/>Ὅτι δ’ ἡ φρόνησις οὐκ ἐπιστήμη, φανερόν. τοῦ γὰρ
@@ -16165,7 +16164,7 @@
               <lb n="13" xml:id="p350-12"/>δὲ οὔ, διὰ τὸ δεῖσθαι μακροῦ χρόνου καὶ πολλῆς ἐμπειρίας τὴν φρόνησιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="74">
+          <div type="textpart" subtype="lemma" n="73">
             <milestone unit="bekker" n="1142a25"/>
             <quote type="lemma">
               <lb n="14" xml:id="p350-13"/>Ἀντίκειται μὲν δὴ τῷ νῷ. ὁ μὲν γὰρ νοῦς τῶν ὅρων,
@@ -16284,7 +16283,7 @@
               <lb n="3" xml:id="p353-2"/>ἕτερον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="75">
+          <div type="textpart" subtype="lemma" n="74">
             <milestone unit="bekker" n="1142a31"/>
             <quote type="lemma">
               <lb n="4" xml:id="p353-3"/>Τὸ ζητεῖν δὲ καὶ τὸ βουλεύεσθαι διαφέρει· τὸ γὰρ<note type="apparatus" n="4" target="#p353-3">τὸ (ante βουλεύεσθαι) B et Arist.: om. a</note>
@@ -16316,7 +16315,7 @@
               <lb n="28" xml:id="p353-27"/>καί τι ζητεῖν τὸ βουλεύεσθαι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="76">
+          <div type="textpart" subtype="lemma" n="75">
             <milestone unit="bekker" n="1142a32"/>
             <quote type="lemma">
               <lb n="29" xml:id="p353-28"/>Δεῖ δὲ διαλαβεῖν καὶ περὶ εὐβουλίας τί ἐστι, πότερον<note type="apparatus" n="29" target="#p353-28">διαλαβεῖν Ba et Arist. cod. Ob: λαβεῖν Arist. vulg.</note>
@@ -16331,7 +16330,7 @@
             </p>
             </div>
           <pb n="354" facs="https://archive.org/download/commentariainari20bero/page/n373.jpg"/>
-          <div type="textpart" subtype="lemma" n="77">
+          <div type="textpart" subtype="lemma" n="76">
             <milestone unit="bekker" n="1142a34"/>
             <quote type="lemma">
               <lb n="1" xml:id="p354-0"/>Ἐπιστήμη μὲν δὴ οὐκ ἔστιν· οὐ γὰρ ζητοῦσι περὶ
@@ -16360,7 +16359,7 @@
               <lb n="22" xml:id="p354-21"/>ἐκτός.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="78">
+          <div type="textpart" subtype="lemma" n="77">
             <milestone unit="bekker" n="1142b2"/>
             <quote type="lemma">
               <lb n="23" xml:id="p354-22"/>Ἀλλὰ μὴν οὐδ’ εὐστοχία· ἄνευ γὰρ λόγου καὶ ταχύ<note type="apparatus" n="23" target="#p354-22">ἄνευ γὰρ B: ἄνευ τε γὰρ a et Aristoteles</note>
@@ -16393,7 +16392,7 @@
               <lb n="9" xml:id="p355-8"/>τὸ ὁ βουλόμενος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="79">
+          <div type="textpart" subtype="lemma" n="78">
             <milestone unit="bekker" n="1142b5"/>
             <quote type="lemma">
               <lb n="10" xml:id="p355-9"/>Ἔτι ἡ ἀγχίνοια ἕτερον καὶ ἡ εὐβουλία· ἔστι δὲ εὐστοχία<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="5"/>
@@ -16434,7 +16433,7 @@
               <lb n="4" xml:id="p356-3"/>ἄλλως γὰρ σπουδαῖον εἶναι ἀδύνατον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="80">
+          <div type="textpart" subtype="lemma" n="79">
             <milestone unit="bekker" n="1142b6"/>
             <quote type="lemma">
               <lb n="5" xml:id="p356-4"/>Οὐδὲ δὴ δόξα ἡ εὐβουλία 〈οὐδεμία〉, ἀλλ’ ἐπεὶ ὁ μὲν<note type="apparatus" n="5" target="#p356-4">οὐδεμία a et Aristoteles: om. B</note>
@@ -16499,7 +16498,7 @@
               <lb n="22" xml:id="p357-21"/>οὔπω τι πρᾶγμα ἀπηρτισμένον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="81">
+          <div type="textpart" subtype="lemma" n="80">
             <milestone unit="bekker" n="1142b12"/>
             <quote type="lemma">
               <lb n="23" xml:id="p357-22"/>Ἀλλὰ μὴν οὐδ’ ἄνευ λόγου ἡ εὐβουλία. διανοίας
@@ -16531,7 +16530,7 @@
               <lb n="8" xml:id="p358-7"/>εἴρηται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="82">
+          <div type="textpart" subtype="lemma" n="81">
             <milestone unit="bekker" n="1142b14"/>
             <quote type="lemma">
               <lb n="9" xml:id="p358-8"/>Ὁ δὲ βουλευόμενος, ἐάν τε εὖ ἐάν τε κακῶς βουλεύηται,
@@ -16557,7 +16556,7 @@
               <lb n="27" xml:id="p358-26"/>ἤδη τὸ γένος τῆς εὐβουλίας καθαρῶς καὶ ἀναμφιβόλως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="83">
+          <div type="textpart" subtype="lemma" n="82">
             <milestone unit="bekker" n="1142b16"/>
             <quote type="lemma">
               <lb n="28" xml:id="p358-27"/>Ἀλλὰ ὀρθότης τίς ἐστιν ἡ εὐβουλία βουλῆς. διὸ ἡ
@@ -16584,7 +16583,7 @@
               <lb n="9" xml:id="p359-8"/>ἐρεῖ ἑξῆς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="84">
+          <div type="textpart" subtype="lemma" n="83">
             <milestone unit="bekker" n="1142b17"/>
             <quote type="lemma">
               <lb n="10" xml:id="p359-9"/>Ἐπεὶ δὲ ἡ ὀρθότης πλεοναχῶς, δῆλον ὅτι οὐ πᾶσα.
@@ -16620,7 +16619,7 @@
             </p>
             </div>
           <pb n="360" facs="https://archive.org/download/commentariainari20bero/page/n379.jpg"/>
-          <div type="textpart" subtype="lemma" n="85">
+          <div type="textpart" subtype="lemma" n="84">
             <milestone unit="bekker" n="1142b22"/>
             <quote type="lemma">
               <lb n="1" xml:id="p360-0"/>Ἀλλ’ ἔστι καὶ τούτου ψευδεῖ συλλογισμῷ τυχεῖν,<note type="apparatus" n="1" target="#p360-0">τούτου B et Aristoteles: τοῦτο a</note>
@@ -16704,7 +16703,7 @@
             </p>
             </div>
           <pb n="362" facs="https://archive.org/download/commentariainari20bero/page/n381.jpg"/>
-          <div type="textpart" subtype="lemma" n="86">
+          <div type="textpart" subtype="lemma" n="85">
             <milestone unit="bekker" n="1142b26"/>
             <quote type="lemma">
               <lb n="1" xml:id="p362-0"/>Ἔτι ἔστι πολὺν χρόνον βουλευόμενον τυχεῖν, τὸν δὲ
@@ -16734,7 +16733,7 @@
               <lb n="23" xml:id="p362-22"/>τὸ οὗ δεῖ ἀντὶ τοῦ οὗ χρεία ἐστὶν ὡς συμφέροντος καὶ συμβαλλομένου.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="87">
+          <div type="textpart" subtype="lemma" n="86">
             <milestone unit="bekker" n="1142b28"/>
             <quote type="lemma">
               <lb n="24" xml:id="p362-23"/>Ἔτι ἔστι καὶ ἁπλῶς εὖ βεβουλεῦσθαι καὶ πρός τι
@@ -16860,7 +16859,7 @@
               <lb n="18" xml:id="p365-17"/>αὐτῶν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="88">
+          <div type="textpart" subtype="lemma" n="87">
             <milestone unit="bekker" n="1142b34"/>
             <quote type="lemma">
               <lb n="19" xml:id="p365-18"/>Ἔστι δὲ καὶ ἡ σύνεσις καὶ ἡ ἀσυνεσία, καθ’ ἃς λέγομεν
@@ -16933,7 +16932,7 @@
               <lb n="7" xml:id="p367-6"/>ποιεῖται ἡ σύνεσις, ἀλλὰ περὶ ὧν ἀπορήσειεν ἄν τις καὶ βουλεύσαιτο.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="89">
+          <div type="textpart" subtype="lemma" n="88">
             <milestone unit="bekker" n="1143a6"/>
             <quote type="lemma">
               <lb n="8" xml:id="p367-7"/>Διὸ περὶ αὐτὰ μὲν τῇ φρονήσει ἐστίν, οὐκ ἔστι δὲ<note type="apparatus" n="8" target="#p367-7">αὐτὰ Ba: τὰ αὐτὰ Aristoteles</note>
@@ -17006,7 +17005,7 @@
               <lb n="31" xml:id="p368-30"/>ποτε ἄνδρα συνετὸν ὑπάρχειν κακοσύνετον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="90">
+          <div type="textpart" subtype="lemma" n="89">
             <milestone unit="bekker" n="1143a11"/>
             <quote type="lemma">
               <lb n="32" xml:id="p368-31"/>Ἔστι δ’ οὔτε τὸ ἔχειν τὴν φρόνησιν οὔτε τὸ λαμβάνειν
@@ -17105,7 +17104,7 @@
             </p>
             </div>
           <pb n="371" facs="https://archive.org/download/commentariainari20bero/page/n390.jpg"/>
-          <div type="textpart" subtype="lemma" n="91">
+          <div type="textpart" subtype="lemma" n="90">
             <milestone unit="bekker" n="1143a19"/>
             <quote type="lemma">
               <lb n="1" xml:id="p371-0"/>Ἡ δὲ καλουμένη γνώμη, καθ’ ἣν εὐγνώμονας καὶ<note type="apparatus" n="1" target="#p371-0">εὐγνώμονας B et Aristoteles: εὐγνώμονα a</note>
@@ -17183,7 +17182,7 @@
               <lb n="31" xml:id="p372-30"/>κρεῖττον ἐκ τοῦ χείρονος μεταφέρουσα τὰ παρὰ τῶν φιλαιτίων διασυρόμενα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="92">
+          <div type="textpart" subtype="lemma" n="91">
             <milestone unit="bekker" n="1143a21"/>
             <quote type="lemma">
               <lb n="32" xml:id="p372-31"/>Σημεῖον δέ· τὸν γὰρ ἐπιεικῆ μάλιστά φαμεν εἶναι<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="50"/>
@@ -17248,7 +17247,7 @@
               <lb n="7" xml:id="p374-6"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="93">
+          <div type="textpart" subtype="lemma" n="92">
             <milestone unit="bekker" n="1143a25"/>
             <quote type="lemma">
               <lb n="8" xml:id="p374-7"/>Εἰσὶ δὲ πᾶσαι αἱ ἕξεις εὐλόγως εἰς ταὐτὸ τείνουσαι.
@@ -17289,7 +17288,7 @@
               <lb n="2" xml:id="p375-1"/>ἥτις οὕτω πρὸς τὴν προχείρισιν ὀνομάζεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="94">
+          <div type="textpart" subtype="lemma" n="93">
             <milestone unit="bekker" n="1143a29"/>
             <quote type="lemma">
               <lb n="3" xml:id="p375-2"/>Καὶ ἐν μὲν τῷ κριτικὸς εἶναι περὶ ὧν ὁ φρόνιμος,<milestone type="alt-edition" unit="folio" ed="Aldina 1536" n="109v"/>
@@ -17319,7 +17318,7 @@
               <lb n="25" xml:id="p375-24"/>πεποίηκεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="95">
+          <div type="textpart" subtype="lemma" n="94">
             <milestone unit="bekker" n="1143a32"/>
             <quote type="lemma">
               <lb n="26" xml:id="p375-25"/>Ἔστι δὲ τῶν καθ’ ἕκαστα καὶ τῶν ἐσχάτων ἁπάντων<note type="apparatus" n="26" target="#p375-25">ἁπάντων Ba: πάντων Arist. codd. Lb Ob: πάντα Arist. vulg.</note>
@@ -17354,7 +17353,7 @@
               <lb n="15" xml:id="p376-14"/>προσγίνεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="96">
+          <div type="textpart" subtype="lemma" n="95">
             <milestone unit="bekker" n="1143a35"/>
             <quote type="lemma">
               <lb n="16" xml:id="p376-15"/>Ταῦτα δ’ ἔσχατα. καὶ ὁ νοῦς τῶν ἐσχάτων ἐπ’ ἀμφότερα.<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="35"/>
@@ -17531,7 +17530,7 @@
               <lb n="20" xml:id="p380-19"/>καθόλου ἀνενεχθέντες ἐχθρὸν Ἀθηναίων ἀπεδείξαμεν Φίλιππον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="97">
+          <div type="textpart" subtype="lemma" n="96">
             <milestone unit="bekker" n="1143b6"/>
             <quote type="lemma">
               <lb n="21" xml:id="p380-20"/>Διὸ καὶ φυσικὰ εἶναι δοκεῖ ταῦτα, καὶ φύσει σοφὸς<note type="apparatus" n="21" target="#p380-20">εἶναι δοκεῖ B: δοκεῖ εἶναι a et Aristoteles</note>
@@ -17557,7 +17556,7 @@
               <lb n="2" xml:id="p381-1"/>γνώμην δ’ ἔχει φύσει καὶ σύνεσιν καὶ νοῦν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="98">
+          <div type="textpart" subtype="lemma" n="97">
             <milestone unit="bekker" n="1143b7"/>
             <quote type="lemma">
               <lb n="3" xml:id="p381-2"/>Σημεῖον δ’ ὅτι καὶ ταῖς ἡλικίαις οἰόμεθα ἀκολουθεῖν
@@ -17575,7 +17574,7 @@
               <lb n="13" xml:id="p381-12"/>αὐτῷ καὶ νοῦν καὶ γνώμην προσκτήσασθαι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="99">
+          <div type="textpart" subtype="lemma" n="98">
             <milestone unit="bekker" n="1143b9"/>
             <quote type="lemma">
               <lb n="14" xml:id="p381-13"/>Διὸ καὶ ἀρχὴ καὶ τέλος νοῦς. ἐκ τούτων γὰρ αἱ ἀποδείξεις
@@ -17604,7 +17603,7 @@
             </p>
             </div>
           <pb n="382" facs="https://archive.org/download/commentariainari20bero/page/n401.jpg"/>
-          <div type="textpart" subtype="lemma" n="100">
+          <div type="textpart" subtype="lemma" n="99">
             <milestone unit="bekker" n="1143b11"/>
             <quote type="lemma">
               <lb n="1" xml:id="p382-0"/>Ὥστε δεῖ προσέχειν τῶν ἐμπείρων καὶ πρεσβυτέρων
@@ -17638,7 +17637,7 @@
               <lb n="27" xml:id="p382-26"/>ἕτερα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="101">
+          <div type="textpart" subtype="lemma" n="100">
             <milestone unit="bekker" n="1143b14"/>
             <quote type="lemma">
               <lb n="28" xml:id="p382-27"/>Τί μὲν οὖν ἐστιν ἡ φρόνησις καὶ ἡ σοφία, καὶ περὶ<note type="apparatus" n="28" target="#p382-27">ἡ φρόνησις καὶ ἡ σοφία B et Arist.: ἡ σοφία καὶ φρόνησις a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="40"/>
@@ -17692,7 +17691,7 @@
             </p>
             </div>
           <pb n="384" facs="https://archive.org/download/commentariainari20bero/page/n403.jpg"/>
-          <div type="textpart" subtype="lemma" n="102">
+          <div type="textpart" subtype="lemma" n="101">
             <milestone unit="bekker" n="1143b18"/>
             <quote type="lemma">
               <lb n="1" xml:id="p384-0"/>Διαπορήσειε δ’ ἄν τις περὶ αὐτῶν τί χρήσιμοί εἰσιν.
@@ -17806,7 +17805,7 @@
               <lb n="28" xml:id="p386-27"/>σοφίας; ἀλλ’ ἡ σοφία φρονήσεως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="103">
+          <div type="textpart" subtype="lemma" n="102">
             <milestone unit="bekker" n="1143b35"/>
             <quote type="lemma">
               <lb n="29" xml:id="p386-28"/>Περὶ δὲ τούτων λεκτέον· νῦν μὲν γὰρ ἠπόρηται περὶ<note type="apparatus" n="29" target="#p386-28">δὲ Ba: δὴ Aristoteles rhesis usque ad μηδ’ ἑτέρα αὐτῶν (p. 1144a3) a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="35"/>
@@ -17862,7 +17861,7 @@
             </p>
             </div>
           <pb n="388" facs="https://archive.org/download/commentariainari20bero/page/n407.jpg"/>
-          <div type="textpart" subtype="lemma" n="104">
+          <div type="textpart" subtype="lemma" n="103">
             <milestone unit="bekker" n="1144a3"/>
             <quote type="lemma">
               <lb n="1" xml:id="p388-0"/>Ἔπειτα καὶ ποιοῦσι μέν, οὐχ ὡς ἰατρικὴ ὑγίειαν,<note type="apparatus" n="1" target="#p388-0">ἰατρικὴ B: ἰατρικὴ δὲ a et Aristoteles</note>
@@ -17910,7 +17909,7 @@
               <lb n="2" xml:id="p389-1"/>καὶ αὐτὴ τὴν εὐδαιμονίαν τῷ ἔχεσθαι τῇ ψυχῇ καὶ τῷ ἐνεργεῖν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="105">
+          <div type="textpart" subtype="lemma" n="104">
             <milestone unit="bekker" n="1144a6"/>
             <quote type="lemma">
               <lb n="3" xml:id="p389-2"/>Ἔτι τὸ ἔργον ἀποτελεῖται κατὰ τὴν φρόνησιν καὶ τὴν<note type="apparatus" n="3" target="#p389-2">κατὰ τὴν B et Aristoteles: κατά τε τὴν a</note>
@@ -17942,7 +17941,7 @@
               <lb n="27" xml:id="p389-26"/>κατ’ αὐτὰς πράξεσιν ἡ φρόνησις κέκτηται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="106">
+          <div type="textpart" subtype="lemma" n="105">
             <milestone unit="bekker" n="1144a9"/>
             <quote type="lemma">
               <lb n="28" xml:id="p389-27"/>Τοῦ δὲ τετάρτου μορίου τῆς ψυχῆς οὐκ ἔστιν ἀρετὴ
@@ -17978,7 +17977,7 @@
               <lb n="17" xml:id="p390-16"/>τοῦτο οὐδέ τις κατ’ αὐτὰς ἀρετή.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="107">
+          <div type="textpart" subtype="lemma" n="106">
             <milestone unit="bekker" n="1144a11"/>
             <quote type="lemma">
               <lb n="18" xml:id="p390-17"/>Περὶ δὲ τοῦ μηδὲν εἶναι πρακτικωτέρους διὰ τὴν<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="25"/>
@@ -18022,7 +18021,7 @@
               <lb n="13" xml:id="p391-12"/>ἵν’ εἴη ἀγαθὰ καὶ σπουδαῖα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="108">
+          <div type="textpart" subtype="lemma" n="107">
             <milestone unit="bekker" n="1144a20"/>
             <quote type="lemma">
               <lb n="14" xml:id="p391-13"/>Τὴν μὲν οὖν προαίρεσιν ποιεῖ ὀρθὴν ἡ ἀρετή, τὸ δ’<note type="apparatus" n="14" target="#p391-13">ποιεῖ ὀρθὴν B: ὀρθὴν ποιεῖ a et Aristoteles</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="50"/>
@@ -18051,7 +18050,7 @@
             </p>
             </div>
           <pb n="392" facs="https://archive.org/download/commentariainari20bero/page/n411.jpg"/>
-          <div type="textpart" subtype="lemma" n="109">
+          <div type="textpart" subtype="lemma" n="108">
             <milestone unit="bekker" n="1144a22"/>
             <quote type="lemma">
               <lb n="1" xml:id="p392-0"/>Λεκτέον δ’ ἐπιστήσασι σαφέστερον περὶ αὐτῶν.
@@ -18112,7 +18111,7 @@
               <lb n="14" xml:id="p393-13"/>φησὶ γὰρ
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="110">
+          <div type="textpart" subtype="lemma" n="109">
             <milestone unit="bekker" n="1144a28"/>
             <quote type="lemma">
               <lb n="15" xml:id="p393-14"/>Ἔστι δ’ ἡ φρόνησις οὐχ ἡ δύναμις, ἀλλ’ οὐκ ἄνευ<note type="apparatus" n="15" target="#p393-14">δ’ ἡ B et Aristoteles: δὲ a δύναμις Ba et Arist. codd. Kb Lb Ob: δεινότης Arist. vulg.</note>
@@ -18146,7 +18145,7 @@
               <lb n="3" xml:id="p394-2"/>ἡ φρόνησις.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="111">
+          <div type="textpart" subtype="lemma" n="110">
             <milestone unit="bekker" n="1144a31"/>
             <quote type="lemma">
               <lb n="4" xml:id="p394-3"/>Οἱ γὰρ συλλογισμοὶ τῶν πρακτῶν ἀρχὴν ἔχοντές εἰσιν,<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="10"/>
@@ -18178,7 +18177,7 @@
               <lb n="28" xml:id="p394-27"/>κρίνεται ἐπιμελείας καὶ σπουδῆς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="112">
+          <div type="textpart" subtype="lemma" n="111">
             <milestone unit="bekker" n="1144a33"/>
             <quote type="lemma">
               <lb n="29" xml:id="p394-28"/>Ἔστω γὰρ λόγου χάριν τὸ τυχόν. τοῦτο δ’ εἰ μὴ τῷ
@@ -18218,7 +18217,7 @@
               <lb n="22" xml:id="p395-21"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="113">
+          <div type="textpart" subtype="lemma" n="112">
             <milestone unit="bekker" n="1144b1"/>
             <quote type="lemma">
               <lb n="23" xml:id="p395-22"/>Σκεπτέον δὴ πάλιν καὶ περὶ ἀρετῆς· καὶ γὰρ ἡ ἀρετὴ
@@ -18251,7 +18250,7 @@
               <lb n="7" xml:id="p396-6"/>ἀρετὴν ἐνταῦθα ὡς ἐκεῖ τὴν φρόνησιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="114">
+          <div type="textpart" subtype="lemma" n="113">
             <milestone unit="bekker" n="1144b4"/>
             <quote type="lemma">
               <lb n="8" xml:id="p396-7"/>Πᾶσι γὰρ δοκεῖ ἕκαστα τῶν ἠθῶν ὑπάρχειν φύσει<milestone type="alt-edition" unit="line" ed="Aldina 1536" n="15"/>
@@ -18310,7 +18309,7 @@
               <lb n="19" xml:id="p397-18"/>ἐξ ἀνάγκης καὶ μελέτης καὶ μετὰ νοῦ ἐπιστατοῦντος καὶ προστατεύοντος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="115">
+          <div type="textpart" subtype="lemma" n="114">
             <milestone unit="bekker" n="1144b8"/>
             <quote type="lemma">
               <lb n="20" xml:id="p397-19"/>Καὶ γὰρ παισὶ καὶ θηρίοις αἱ φυσικαὶ ὑπάρχουσιν
@@ -18328,7 +18327,7 @@
               <lb n="30" xml:id="p397-29"/>φαίνονται, τὸ μετροῦν αὐτὰς καὶ τάττον μὴ ἔχουσαι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="116">
+          <div type="textpart" subtype="lemma" n="115">
             <milestone unit="bekker" n="1144b10"/>
             <quote type="lemma">
               <lb n="31" xml:id="p397-30"/>Πλὴν τοσοῦτον ἔοικεν ὁρᾶσθαι, ὅτι ὥσπερ σώματι<note type="apparatus" n="31" target="#p397-30">σώματι B et Aristoteles: ἐν σώματι a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="5"/>
@@ -18378,7 +18377,7 @@
               <lb n="32" xml:id="p398-31"/>ἐξ ἔθους καὶ ἀσκήσεως τὸ βέβαιον ἕξει πρὸς τὸ κατὰ λόγον καὶ ὀρθῶς ἐνεργεῖν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="117">
+          <div type="textpart" subtype="lemma" n="116">
             <milestone unit="bekker" n="1144b14"/>
             <quote type="lemma">
               <lb n="33" xml:id="p398-32"/>Ὥστε καθάπερ ἐπὶ τοῦ δοξαστικοῦ δύο εἴδη, δεινότης<note type="apparatus" n="33" target="#p398-32">δύο B: δύο ἐστὶν a et Aristoteles</note>
@@ -18457,7 +18456,7 @@
               <lb n="21" xml:id="p400-20"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="118">
+          <div type="textpart" subtype="lemma" n="117">
             <milestone unit="bekker" n="1144b17"/>
             <quote type="lemma">
               <lb n="22" xml:id="p400-21"/>Διό τινές φασι πάσας τὰς ἀρετὰς φρονήσεις εἶναι, καὶ<note type="apparatus" n="22" target="#p400-21">διό τινες B: διόπερ a: διόπερ τινές Aristoteles</note>
@@ -18502,7 +18501,7 @@
               <lb n="20" xml:id="p401-19"/>παρὰ τοῦ Σωκράτους καὶ ἐπιστῆμαι καὶ φρονήσεις κατωνομάσθησαν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="119">
+          <div type="textpart" subtype="lemma" n="118">
             <milestone unit="bekker" n="1144b21"/>
             <quote type="lemma">
               <lb n="21" xml:id="p401-20"/>Σημεῖον δέ· καὶ γὰρ πάντες νῦν, ὅταν ὁρίζωνται τὴν<note type="apparatus" n="21" target="#p401-20">πάντες νῦν B: νῦν πάντες a et Aristoteles</note>
@@ -18539,7 +18538,7 @@
               <lb n="10" xml:id="p402-9"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="120">
+          <div type="textpart" subtype="lemma" n="119">
             <milestone unit="bekker" n="1144b25"/>
             <quote type="lemma">
               <lb n="11" xml:id="p402-10"/>Δεῖ δὲ μικρὸν μεταβῆναι· οὐ γὰρ μόνον ἡ κατὰ τὸν
@@ -18569,7 +18568,7 @@
               <lb n="33" xml:id="p402-32"/>ἀποτελοῖντο, μὴ τοῦ λόγου παρ’ ἑαυτοῦ χορηγοῦντος τὰ δέοντα.<note type="apparatus" n="33" target="#p402-32">rhesis usque ad ἠθικῆς ἀρετῆς (p. 1144 b 32) a</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="35"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="121">
+          <div type="textpart" subtype="lemma" n="120">
             <milestone unit="bekker" n="1144b28"/>
             <quote type="lemma">
               <lb n="34" xml:id="p402-33"/>Σωκράτης μὲν οὖν λόγους τὰς ἀρετὰς ᾤετο εἶναι
@@ -18604,7 +18603,7 @@
               <lb n="22" xml:id="p403-21"/>ἀσκήσεως, ἵν’ αἱ κατ’ ἀρετὴν ἕξεις τῇ ψυχῇ προσγένωνται. <milestone type="alt-edition" unit="folio" ed="Aldina 1536" n="116v"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="122">
+          <div type="textpart" subtype="lemma" n="121">
             <milestone unit="bekker" n="1144b32"/>
             <quote type="lemma">
               <lb n="23" xml:id="p403-22"/>Ἀλλὰ καὶ ὁ λόγος ταύτῃ λύοιτ’ ἄν, ᾧ διαλεχθείη
@@ -18648,7 +18647,7 @@
               <lb n="21" xml:id="p404-20"/>ταύτῃ λύοιτ’ ἂν ὁ λόγος οὗτος ὁ ἄπορος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="123">
+          <div type="textpart" subtype="lemma" n="122">
             <milestone unit="bekker" n="1145a2"/>
             <quote type="lemma">
               <lb n="22" xml:id="p404-21"/>Δῆλον δέ, κἂν εἰ μὴ πρακτικὴ ἦν, ὅτι ἔδει ἂν αὐτῆς<note type="apparatus" n="22" target="#p404-21">ἔδει B et Aristoteles: ἐδεῖτο a</note>
@@ -18677,7 +18676,7 @@
               <lb n="2" xml:id="p405-1"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="124">
+          <div type="textpart" subtype="lemma" n="123">
             <milestone unit="bekker" n="1145a6"/>
             <quote type="lemma">
               <lb n="3" xml:id="p405-2"/>Ἀλλὰ μὴν οὐδὲ κυρία τ’ ἐστὶ τῆς σοφίας οὐδὲ τοῦ<note type="apparatus" n="3" target="#p405-2">τε B: τι a: γ’ Aristoteles</note><milestone type="alt-edition" unit="line" ed="Aldina 1536" n="40"/>
@@ -18715,7 +18714,7 @@
               <lb n="33" xml:id="p405-32"/>ἐν ταῖς ψυχαῖς γίνοιτο.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="125">
+          <div type="textpart" subtype="lemma" n="124">
             <milestone unit="bekker" n="1145a10"/>
             <quote type="lemma">
               <lb n="34" xml:id="p405-33"/>Ἔτι ὅμοιον κἂν εἴ τις τὴν πολιτικὴν φαίη ἀρχὴν<note type="apparatus" n="34" target="#p405-33">ἀρχὴν Ba: ἄρχειν Aristoteles</note>

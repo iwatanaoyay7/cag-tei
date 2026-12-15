@@ -58,6 +58,7 @@
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) corrected: the automatic division had closed every lemma after its first printed line, leaving the remaining lines of lemmata printed over two or more lines at the head of the following paragraph. Candidates were found from the letter-spacing of the lines on the page images (lemmata are printed spaced) and from the line geometry (centred last line, indented paragraph start), and every candidate was decided on the page image (Claude work teams; about 7,700 places in the corpus); the lines so decided are now inside the quotation, with pb inside the quotation where a lemma runs on to the next page. Where the lemma runs on in the same line as the commentary (Stephanus in De interpretatione), the quotation ends after the last spaced word and the paragraph continues in the same line without a new lb; where no lemma is printed and the paraphrase follows the Bekker reference directly (Michael in De partibus animalium from p. 37), the quotation is dropped and the division kept; centred last lines the edition does not count are inside the quotation as unnumbered lines.</change>
       <change when="2026-11-18" who="#NI">Bekker references of 2 lemmata misread by the OCR corrected on the page images: p. 17 (1a → 1a1), p. 68 (3a → 3a29).</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 14 errors of the transcription corrected; 6 evident misprints of the edition given as choice/sic/corr; 5 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
+      <change when="2026-12-15" who="#NI">The lemma of p. 80, ll. 20–23 (4a22) and its commentary, which had been split into two divisions, joined into one (checked on the page image); the following lemmata of the chapter renumbered in sequence.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -3028,8 +3029,6 @@
               <lb n="22" xml:id="p80-21"/>δοκεῖ εἶναι, οἷον εἰ ἀληθὴς εἴη ὁ λόγος, τὸ καθῆσθαί τινα,<note type="apparatus" n="22" target="#p80-21">εἶναι δοκ. coll. Arist. τὸ] τοῦ F</note>
               <lb n="23" xml:id="p80-22"/>ἀναστάντος αὐτοῦ ὁ αὐτὸς οὗτος λόγος ψευδὴς ἔσται.<note type="apparatus" n="23" target="#p80-22">λόγος om. C</note>
             </quote>
-          </div>
-          <div type="textpart" subtype="lemma" n="31">
             <p>
               <lb n="24" xml:id="p80-23"/>Ἀπορίαν τινὰ ἑαυτῷ ἐπάγει, ἣν εἰκὸς ἦν τινα ἀπορῆσαι, καὶ<note type="apparatus" n="24" target="#p80-23">ἑαυτοῦ a εἰκὸς] ἐκεῖνος F</note>
               <lb n="25" xml:id="p80-24"/>ταύτην ὡς οἷόν τε ἦν ἐπιλύεται· ἠπόρησε γὰρ ἄν τις πῶς μόνης τῆς<note type="apparatus" n="25" target="#p80-24">ταύτην om. a ἐπιλῦσαι C</note>
@@ -3079,7 +3078,7 @@
               <lb n="4" xml:id="p82-3"/>ὁ λόγος καὶ ἡ δόξα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="32">
+          <div type="textpart" subtype="lemma" n="31">
             <milestone unit="bekker" n="4b4"/>
             <quote type="lemma">
               <lb n="5" xml:id="p82-4"/>Εἰ καί τις ταῦτα παραδέχοιτο, τὸν λόγον καὶ τὴν δόξαν<note type="apparatus" n="5" target="#p82-4">εἰ δέ τις a: εἰ δέ τις καὶ Arist.</note><note type="apparatus" n="5-6" target="#p82-4 #p82-5">τὴν δ. καὶ τὸν λ. φάσκων τῶν ἐν. δεκτικά F</note>
@@ -3090,7 +3089,7 @@
               <lb n="8" xml:id="p82-7"/>ἐπιλύεται τὴν ἀπορίαν·<note type="apparatus" n="8" target="#p82-7">ἀπολύεται C</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="33">
+          <div type="textpart" subtype="lemma" n="32">
             <milestone unit="bekker" n="4b5"/>
             <quote type="lemma">
               <lb n="9" xml:id="p82-8"/>Οὐκ ἔστι δὲ ἀληθὲς τοῦτο.<milestone type="alt-edition" unit="line" ed="Aldina 1546" n="10"/>
@@ -3112,7 +3111,7 @@
               <lb n="23" xml:id="p82-22"/>τὸν αὐτὸν τῷ ἀριθμῷ. ὡσαύτως δὲ καὶ ἐπὶ τῆς δόξης ἐροῦμεν.<milestone type="alt-edition" unit="line" ed="Aldina 1546" n="5"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="34">
+          <div type="textpart" subtype="lemma" n="33">
             <milestone unit="bekker" n="4b17"/>
             <quote type="lemma">
               <lb n="24" xml:id="p82-23"/>Ὥστε ἴδιον ἂν εἴη τῆς οὐσίας τὸ ταὐτὸν καὶ ἓν<note type="apparatus" n="24" target="#p82-23">τῆς οὐσίας ἂν εἴη φησὶ a: ἂν οὐσίας εἴη Arist.</note>

@@ -61,6 +61,7 @@
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) corrected: the automatic division had closed every lemma after its first printed line, leaving the remaining lines of lemmata printed over two or more lines at the head of the following paragraph. Candidates were found from the letter-spacing of the lines on the page images (lemmata are printed spaced) and from the line geometry (centred last line, indented paragraph start), and every candidate was decided on the page image (Claude work teams; about 7,700 places in the corpus); the lines so decided are now inside the quotation, with pb inside the quotation where a lemma runs on to the next page. Where the lemma runs on in the same line as the commentary (Stephanus in De interpretatione), the quotation ends after the last spaced word and the paragraph continues in the same line without a new lb; where no lemma is printed and the paraphrase follows the Bekker reference directly (Michael in De partibus animalium from p. 37), the quotation is dropped and the division kept; centred last lines the edition does not count are inside the quotation as unnumbered lines.</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 96 errors of the transcription corrected; 23 evident misprints of the edition given as choice/sic/corr; 13 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text; 13 lines that are not text (letters of a diagram, a mark at the foot of the page, a line of the apparatus) taken out of the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 3 lemmata misprinted in the edition, kept as printed and given with the right reference (sic/corr), checked on the page images: p. 125 (288b28 for 188b28), p. 280 (297a30 for 197a30), p. 863 (132b14 for 232b14).</change>
+      <change when="2026-12-15" who="#NI">The lemma of p. 635, ll. 20–23 (214b24) and its commentary, which had been split into two divisions, joined into one (checked on the page image); the following lemmata of the chapter renumbered in sequence.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -25084,8 +25085,6 @@
               <lb n="22" xml:id="p635-21"/>σώματι· τὸ γὰρ μέρος, ἐὰν μὴ χωρὶς τεθῇ, οὐκ ἔσται ἐν τόπῳ,<note type="apparatus" n="22" target="#p635-21">τεθῇ Mt: τιθῆται G Aristoteles, at cf. p. 636,20 ἐν τῷ τόπῳ t</note>
               <lb n="23" xml:id="p635-22"/>ἀλλ’ ἐν τῷ ὅλῳ.<note type="apparatus" n="23" target="#p635-22">ἀλλὰ G</note>
             </quote>
-          </div>
-          <div type="textpart" subtype="lemma" n="153">
             <p>
               <lb n="24" xml:id="p635-23"/>Τὸ αὐτὸ ἤδη εἶπε καὶ ἐν τοῖς περὶ τοῦ τόπου λόγοις, ἀλλ’ ἐκεῖ μὲν<note type="apparatus" n="24" target="#p635-23">ἤδη KM: δὴ Gt τοῦ om. M et Brandis Scholl. p. 383 a 14</note>
               <lb n="25" xml:id="p635-24"/>πάνυ ἀμυδρῶς καὶ ἀσαφῶς, ἐνταῦθα δὲ σαφέστερον. ἔνθεν γὰρ κἀκεῖνο
@@ -25116,7 +25115,7 @@
               <lb n="22" xml:id="p636-21"/>ἄμφω, ὡς εἴρηται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="154">
+          <div type="textpart" subtype="lemma" n="153">
             <milestone unit="bekker" n="214b28"/>
             <quote type="lemma">
               <lb n="23" xml:id="p636-22"/>Συμβαίνει δὲ τοῖς λέγουσιν εἶναι ὡς ἀναγκαῖον, εἴπερ<note type="apparatus" n="23" target="#p636-22">lemma om. Κ συμβαίνουσι Μ εἶναι Μ: εἶναι κενὸν t Aristoteles</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="20"/>
@@ -25323,7 +25322,7 @@
               <lb n="26" xml:id="p642-25"/>ῥιπτοῦντος καὶ τοῦ ῥιπτουμένου καὶ τῆς χώρας;
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="155">
+          <div type="textpart" subtype="lemma" n="154">
             <milestone unit="bekker" n="215a2"/>
             <quote type="lemma">
               <lb n="27" xml:id="p642-26"/>Ἀνάγκη δὲ ἄνπερ ᾖ βίαιος, 〈εἶναι καὶ τὴν κατὰ φύσιν·<note type="apparatus" n="27-28" target="#p642-26 #p642-27">-περ ᾖ βίαιος — παρὰ φύσιν om. K εἶναι — γὰρ βίαιος t: om. M</note>
@@ -25348,7 +25347,7 @@
               <lb n="8" xml:id="p643-7"/>ἦν, οὐδὲν ἐκώλυεν εἶναι κίνησιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="156">
+          <div type="textpart" subtype="lemma" n="155">
             <milestone unit="bekker" n="215a11"/>
             <quote type="lemma">
               <lb n="9" xml:id="p643-8"/>Τὸ δὲ κενὸν μὴ ὄν τι καὶ στέρησις δοκεῖ εἶναι. <milestone type="alt-edition" unit="folio" ed="Trincavelli 1535" n="q 6r"/><note type="apparatus" n="9" target="#p643-8">lemma habet G καὶ στέρησις om. G: καὶ στέρησις δοκεῖ εἶναι om. K</note>
@@ -25360,7 +25359,7 @@
               <lb n="13" xml:id="p643-12"/>σωμάτων καὶ στέρησις λέγοιτ’ ἂν καὶ τὸ μὴ ὄν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="157">
+          <div type="textpart" subtype="lemma" n="156">
             <milestone unit="bekker" n="215a11"/>
             <quote type="lemma">
               <lb n="14" xml:id="p643-13"/>Ἡ δὲ φύσει φορὰ διάφορος.<note type="apparatus" n="14" target="#p643-13">lemma habet G διάφορος om. K</note>
@@ -25370,7 +25369,7 @@
               <lb n="16" xml:id="p643-15"/>αἱ φυσικαὶ κινήσεις.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="158">
+          <div type="textpart" subtype="lemma" n="157">
             <milestone unit="bekker" n="215a12"/>
             <quote type="lemma">
               <lb n="17" xml:id="p643-16"/>Ὥστε ἔσται τὰ φύσει διάφορα.<note type="apparatus" n="17" target="#p643-16">lemma habet G ἔσται Gt: om. KM</note>
@@ -25381,7 +25380,7 @@
               <lb n="20" xml:id="p643-19"/>θάτερον, ἢ μὴ γίνεσθαι ἐπὶ κενοῦ κίνησιν, ἢ μηδὲν κατὰ φύσιν κινεῖσθαι.<note type="apparatus" n="20" target="#p643-19">γενέσθαι Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="159">
+          <div type="textpart" subtype="lemma" n="158">
             <milestone unit="bekker" n="215a14"/>
             <quote type="lemma">
               <lb n="21" xml:id="p643-20"/>Ἔτι νῦν μὲν κινεῖται τοῦ ὤσαντος οὐχ ἁπτομένου.<note type="apparatus" n="21" target="#p643-20">κινεῖται M et K, qui cetera lemmatis verba omittit: κινεῖται τὰ ῥιπτούμενα t et Aristotelis codices (praeter E), at cf. Simplic. p. 668, 8. Themist. p. 293,15</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="10"/>
@@ -25411,7 +25410,7 @@
               <lb n="14" xml:id="p644-13"/>ἢ διὰ σώματος γενέσθαι.<note type="apparatus" n="14" target="#p644-13">γενέσθαι KM: κινεῖσθαι Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="160">
+          <div type="textpart" subtype="lemma" n="159">
             <milestone unit="bekker" n="215a19"/>
             <quote type="lemma">
               <lb n="15" xml:id="p644-14"/>Ἔτι οὐδεὶς ἂν εἰπεῖν ἔχοι [ὅτι] διὰ τί κινηθὲν στήσεται.<note type="apparatus" n="15" target="#p644-14">εἰπεῖν ἔχοι (ἔχει K) KM: ἔχοι εἰπεῖν t Aristoteles ὅτι διὰ τί κινηθὲν στήσεται om. K ὅτι delevit t, qui mox στήσεταί που</note>
@@ -25426,7 +25425,7 @@
               <lb n="22" xml:id="p644-21"/>τοῦ τὴν ἀρχὴν ὤσαντος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="161">
+          <div type="textpart" subtype="lemma" n="160">
             <milestone unit="bekker" n="215a22"/>
             <quote type="lemma">
               <lb n="23" xml:id="p644-22"/>Ἔτι νῦν μὲν εἰς τὸ κενὸν διὰ τὸ ὑπείκειν φέρεσθαι<note type="apparatus" n="23" target="#p644-22">ἔτι M: ἔτι δὲ (K)t</note><note type="apparatus" n="23-24" target="#p644-22 #p644-23">διὰ τὸ ὑπείκειν — τοιοῦτον om. K</note>
@@ -25467,7 +25466,7 @@
               <lb n="26" xml:id="p645-25"/>ὥστε τοῖς ἑξῆς μᾶλλον συντακτέον αὐτό, οὐ τοῖς ἔμπροσθεν.<note type="apparatus" n="26" target="#p645-25">ἑξοῖς K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="162">
+          <div type="textpart" subtype="lemma" n="161">
             <milestone unit="bekker" n="215a24"/>
             <quote type="lemma">
               <lb n="27" xml:id="p645-26"/>Ἔτι δὲ ἐκ τῶνδε φανερὸν τὸ λεγόμενον· ὁρῶμεν γὰρ τὸ<note type="apparatus" n="27" target="#p645-26">lemma om. K ἐκ M: καὶ ἐκ t Arist.</note><milestone type="alt-edition" unit="folio" ed="Trincavelli 1535" n="q 6v"/>
@@ -25654,7 +25653,7 @@
               <lb n="4" xml:id="p651-3"/>ἀληθείας τὸ τοῦ ἀνδρὸς ὑπειλημμένον ἐπίπροσθεν θέντας.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="163">
+          <div type="textpart" subtype="lemma" n="162">
             <milestone unit="bekker" n="215a26"/>
             <quote type="lemma">
               <lb n="5" xml:id="p651-4"/>Οἷον δι’ ὕδατος ἢ γῆς.
@@ -25665,7 +25664,7 @@
               <lb n="8" xml:id="p651-7"/>μεταβαίνων τὸν ἀέρα λαμβάνει καὶ τὸ ὕδωρ.<note type="apparatus" n="8" target="#p651-7">μεταβαῖνον K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="164">
+          <div type="textpart" subtype="lemma" n="163">
             <milestone unit="bekker" n="215a27"/>
             <quote type="lemma">
               <lb n="9" xml:id="p651-8"/>Ἢ τῷ διαφέρειν τὸ φερόμενον, ἂν τὰ ἄλλα τὰ αὐτὰ<note type="apparatus" n="9-10" target="#p651-8 #p651-9">ἂν — κουφότητος om. K</note><note type="apparatus" n="9" target="#p651-8">τὰ ἄλλα τὰ αὐτὰ (cf. Arist. cod. E) M: τ’ ἄλλα ταυτὰ t, cf. v. 16. 21. p. 660,9</note>
@@ -25688,7 +25687,7 @@
             </p>
             </div>
           <pb n="652" facs="https://archive.org/download/commentariaina17akaduoft/page/n169.jpg"/>
-          <div type="textpart" subtype="lemma" n="165">
+          <div type="textpart" subtype="lemma" n="164">
             <milestone unit="bekker" n="215a29"/>
             <quote type="lemma">
               <lb n="1" xml:id="p652-0"/>Τὸ μὲν οὖν δι’ οὗ φέρεται αἴτιον, ὅτι ἐμποδίζει μάλιστα<note type="apparatus" n="1" target="#p652-0">lemma habet G αἴτιον Gt: αἴτιον ὂν (h. e. ὄν) K: αἴτιον ὃ M, at cf. p. 678,16</note><note type="apparatus" n="1-2" target="#p652-0 #p652-1">ὅτι—μένον om. K</note>
@@ -25705,7 +25704,7 @@
               <lb n="10" xml:id="p652-9"/>δυσδιαιρετώτερον.<note type="apparatus" n="10" target="#p652-9">δυσδιαίρετον G</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="166">
+          <div type="textpart" subtype="lemma" n="165">
             <milestone unit="bekker" n="215a31"/>
             <quote type="lemma">
               <lb n="11" xml:id="p652-10"/>Τὸ δὴ ἐφ’ οὗ ᾱ οἰσθήσεται διὰ τοῦ β τὸν ἐφ’ ᾧ γ<note type="apparatus" n="11-12" target="#p652-10 #p652-11">οἰσθήσεται—χρόνον] ὅπερ ἐστὶ τὸ δ K cf. ad v. 21</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="25"/>
@@ -25719,7 +25718,7 @@
               <lb n="17" xml:id="p652-16"/>χρόνῳ τινί, οἷον τῷ γ.<note type="apparatus" n="17" target="#p652-16">τῷ] τὸ Mt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="167">
+          <div type="textpart" subtype="lemma" n="166">
             <milestone unit="bekker" n="215b1"/>
             <quote type="lemma">
               <lb n="18" xml:id="p652-17"/>Διὰ δὲ τοῦ δ λεπτομεροῦς ὄντος, 〈εἰ〉 ἴσον τὸ μῆκος τὸ<note type="apparatus" n="18" target="#p652-17">ὄντος τὸν ἐφ’ ᾧ ε t εἰ ἴσον t: ἴσον K: ἴσως M</note>
@@ -25749,7 +25748,7 @@
               <lb n="13" xml:id="p653-12"/>τοῦ ὕδατος τοῦ χρόνου τῆς κινήσεως τῆς διὰ τοῦ ἀέρος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="168">
+          <div type="textpart" subtype="lemma" n="167">
             <milestone unit="bekker" n="215b8"/>
             <quote type="lemma">
               <lb n="14" xml:id="p653-13"/>Ἐν διπλασίῳ χρόνῳ τὴν τὸ β̄ δίεισιν ἢ τὴν τὸ γ̄.<note type="apparatus" n="14" target="#p653-13">Ἐν] ἐ (sic) K</note><note type="apparatus" n="14-16" target="#p653-13 #p653-14 #p653-15">pro γ̄ scribendum ubique δ̄</note><note type="apparatus" n="14" target="#p653-13">δίεισιν ἢ τὴν τὸ γ̄ om. K δίεισιν M: δίεισι t</note>
@@ -25759,7 +25758,7 @@
               <lb n="16" xml:id="p653-15"/>τὸ γ̄.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="169">
+          <div type="textpart" subtype="lemma" n="168">
             <milestone unit="bekker" n="215b10"/>
             <quote type="lemma">
               <lb n="17" xml:id="p653-16"/>Καὶ ἀεὶ δὴ ὅσῳ ἂν ᾖ ἀσωματώτερον καὶ ἧττον ἐμποδιστικόν,
@@ -25772,7 +25771,7 @@
               <lb n="22" xml:id="p653-21"/>θᾶττον δι’ ἐκείνου ἐνεχθήσεται.<note type="apparatus" n="22" target="#p653-21">τοσούτω θᾶττον t, at cf. Aristoteles</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="170">
+          <div type="textpart" subtype="lemma" n="169">
             <milestone unit="bekker" n="215b12"/>
             <quote type="lemma">
               <lb n="23" xml:id="p653-22"/>Τὸ δὲ κενὸν οὐδένα ἔχει λόγον ᾧ ὑπερέχεται ὑπὸ τοῦ<note type="apparatus" n="23-24" target="#p653-22 #p653-23">ᾧ—ἀριθμόν om. K</note><note type="apparatus" n="23" target="#p653-22">ᾧ t: ὃ M</note>
@@ -25797,7 +25796,7 @@
               <lb n="12" xml:id="p654-11"/>ἐν χρόνῳ. οὐκ ἄρα ἐνδέχεται κίνησιν διὰ κενοῦ γενέσθαι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="171">
+          <div type="textpart" subtype="lemma" n="170">
             <milestone unit="bekker" n="215b13"/>
             <quote type="lemma">
               <lb n="13" xml:id="p654-12"/>Εἰ γὰρ τὰ τέτταρα τῶν τριῶν ὑπερέχει ἑνί, πλέον δὲ<note type="apparatus" n="13" target="#p654-12">τὰ om. M</note><note type="apparatus" n="13-14" target="#p654-12 #p654-13">-περέχει—δυοῖν om. K</note><note type="apparatus" n="13" target="#p654-12">πλέον M: πλείονι cum Aristotele (πλεῖον cod. G) t</note>
@@ -25815,7 +25814,7 @@
               <lb n="23" xml:id="p654-22"/>προστίθησιν, εἴπομεν δὲ ἤδη καὶ ἡμεῖς ἐντελῶς.<note type="apparatus" n="23" target="#p654-22">καὶ ἡμεῖς ἤδη Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="172">
+          <div type="textpart" subtype="lemma" n="171">
             <milestone unit="bekker" n="215b18"/>
             <quote type="lemma">
               <lb n="24" xml:id="p654-23"/>Διὸ οὐδὲ γραμμὴ στιγμῆς ὑπερέχει, εἰ μὴ σύγκειται<note type="apparatus" n="24" target="#p654-23">lemma habet G διὸ δὲ γραμμὴ (litterae ὁ δὲ ex corr.) M</note><note type="apparatus" n="24-25" target="#p654-23 #p654-24">εἰ— στιγμῶν om. K</note>
@@ -25846,7 +25845,7 @@
               <lb n="15" xml:id="p655-14"/>οὕτως δ’ ἂν οὐδὲ κίνησις εἴη διὰ κενοῦ, ὡς πολλάκις εἴρηται.<note type="apparatus" n="15" target="#p655-14">οὐδὲ κίνησις εἴη KM: οὐ κινηθείη Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="173">
+          <div type="textpart" subtype="lemma" n="172">
             <milestone unit="bekker" n="215b21"/>
             <quote type="lemma">
               <lb n="16" xml:id="p655-15"/>Ἀλλ’ εἰ διὰ τοῦ λεπτοτάτου ἐν τοσῷδε τὴν τοσήνδε<note type="apparatus" n="16-17" target="#p655-15 #p655-16">ἐν τοσῷδε—λόγου om. K</note><note type="apparatus" n="16" target="#p655-15">τοσῶδε M: τοσωδὶ t</note>
@@ -25885,7 +25884,7 @@
               <lb n="15" xml:id="p656-14"/>καὶ οὐκ ἔσται κίνησις οὐδεμία.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="174">
+          <div type="textpart" subtype="lemma" n="173">
             <milestone unit="bekker" n="215b22"/>
             <quote type="lemma">
               <lb n="16" xml:id="p656-15"/>Ἔστω γὰρ τὸ ζ κενόν, ἴσον δὲ τῷ μεγέθει τοῖς β<note type="apparatus" n="16" target="#p656-15">γὰρ] δὲ M</note><note type="apparatus" n="16-17" target="#p656-15 #p656-16">ἴσον—δ om. K</note>
@@ -25907,7 +25906,7 @@
             </p>
             </div>
           <pb n="657" facs="https://archive.org/download/commentariaina17akaduoft/page/n174.jpg"/>
-          <div type="textpart" subtype="lemma" n="175">
+          <div type="textpart" subtype="lemma" n="174">
             <milestone unit="bekker" n="215b23"/>
             <quote type="lemma">
               <lb n="1" xml:id="p657-0"/>Τὸ δὴ ᾱ̄ εἰ δίεισι, καὶ κινηθήσεται.<note type="apparatus" n="1" target="#p657-0">lemma om. t, ubi superius lemma continuatur usque ad πρὸς τὸ πλῆρες</note>
@@ -25924,7 +25923,7 @@
               <lb n="10" xml:id="p657-9"/>τοῦτον ἕξει τὸν λόγον καὶ τὸ πλῆρες καὶ τὸ κενόν.<note type="apparatus" n="10" target="#p657-9">fort. πρὸς τὸ κενόν</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="176">
+          <div type="textpart" subtype="lemma" n="175">
             <milestone unit="bekker" n="215b26"/>
             <quote type="lemma">
               <lb n="11" xml:id="p657-10"/>Ἀλλ’ ἐν τοσούτῳ χρόνῳ, ὅσος ἐφ’ οὗ τὸ η̄, τῆς δ̄ τὸ ᾱ<note type="apparatus" n="11" target="#p657-10">ὅσον ἐ- ceteris omissis K τῆς (Arist. codd. EG, Simplic. cod. E p. 674,24) Mt: τοῦ Aristoteles</note>
@@ -25956,7 +25955,7 @@
               <lb n="4" xml:id="p658-3"/>ἐγένετο ἂν ὅπερ τὸ κενόν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="177">
+          <div type="textpart" subtype="lemma" n="176">
             <milestone unit="bekker" n="215b27"/>
             <quote type="lemma">
               <lb n="5" xml:id="p658-4"/>Δίεισι δέ γε, κἂν ᾖ τι λεπτότητι διαφέρον τοῦ ἀέρος<note type="apparatus" n="5" target="#p658-4">γε om. M et Aristotelis cod. H, cf. Diels ad Simplic. p. 675,27</note><note type="apparatus" n="5-6" target="#p658-4 #p658-5">διαφέρον — ἐφ’ ᾧ ε om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
@@ -25970,7 +25969,7 @@
               <lb n="11" xml:id="p658-10"/>χρόνος ὁ τοῦ κενοῦ πρὸς τὸν ε χρόνον τὸν τοῦ ἀέρος.<milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="35"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="178">
+          <div type="textpart" subtype="lemma" n="177">
             <milestone unit="bekker" n="215b30"/>
             <quote type="lemma">
               <lb n="12" xml:id="p658-11"/>Ἐὰν γὰρ ᾖ τοσούτῳ λεπτότερον τὸ ἐφ’ ᾧ ζ σῶμα τοῦ<note type="apparatus" n="12" target="#p658-11">ἂν (h. e. ἂν) K</note><note type="apparatus" n="12-13" target="#p658-11 #p658-12">ἐφ’ ᾧ — τοῦ η om. K</note>
@@ -25993,7 +25992,7 @@
             </p>
             </div>
           <pb n="659" facs="https://archive.org/download/commentariaina17akaduoft/page/n176.jpg"/>
-          <div type="textpart" subtype="lemma" n="179">
+          <div type="textpart" subtype="lemma" n="178">
             <milestone unit="bekker" n="216a2"/>
             <quote type="lemma">
               <lb n="1" xml:id="p659-0"/>Ἐὰν τοίνυν μηδὲν ᾖ σῶμα ἐν τῷ ζ, ἔτι θᾶττον. ἀλλ’<note type="apparatus" n="1-3" target="#p659-0 #p659-1 #p659-2">ἔτι — ἀδύνατον om. K</note>
@@ -26015,7 +26014,7 @@
               <lb n="15" xml:id="p659-14"/>ἐλάττονι χρόνῳ κινηθήσεται, ὅπερ ἄτοπον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="180">
+          <div type="textpart" subtype="lemma" n="179">
             <milestone unit="bekker" n="216a4"/>
             <quote type="lemma">
               <lb n="16" xml:id="p659-15"/>Φανερὸν τοίνυν ὅτι εἰ ἔσται τις χρόνος ἐν ᾧ τοῦ κενοῦ<note type="apparatus" n="16" target="#p659-15">ὅτι om. K ἔσται K: ἔστι Mt</note><note type="apparatus" n="16-17" target="#p659-15 #p659-16">τις — οἰσθήσεται om. K</note>
@@ -26032,7 +26031,7 @@
               <lb n="25" xml:id="p659-24"/>ἀέρος πρὸς τὸν χρόνον ἐν ᾧ ἐκινεῖτο διὰ τοῦ κενοῦ, συμβήσεται τὰ εἰρημένα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="181">
+          <div type="textpart" subtype="lemma" n="180">
             <milestone unit="bekker" n="216a8"/>
             <quote type="lemma">
               <lb n="26" xml:id="p659-25"/>Ὡς δὴ ἐν κεφαλαίῳ εἰπεῖν, δῆλον τὸ τοῦ συμβαίνοντος<note type="apparatus" n="26" target="#p659-25">lemma habet G δὴ GK: δὲ M: δ’ t</note><note type="apparatus" n="26-27" target="#p659-25 #p659-26">δῆλον — ἐστι om. K</note>
@@ -26052,7 +26051,7 @@
               <lb n="6" xml:id="p660-5"/>ψευδεῖ ὑποθέσει τὸ ἄτοπον ἕπεται.<note type="apparatus" n="6" target="#p660-5">ψευδῆ K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="182">
+          <div type="textpart" subtype="lemma" n="181">
             <milestone unit="bekker" n="216a12"/>
             <quote type="lemma">
               <lb n="7" xml:id="p660-6"/>Κατὰ δὲ τὴν τῶν φερομένων ὑπεροχὴν τάδε.<note type="apparatus" n="7" target="#p660-6">τὴν om. K</note>
@@ -26146,7 +26145,7 @@
               <lb n="27" xml:id="p662-26"/>τὴν κίνησιν, ἔοικε μηδαμῶς εἶναι τὸ κενόν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="183">
+          <div type="textpart" subtype="lemma" n="182">
             <milestone unit="bekker" n="216a13"/>
             <quote type="lemma">
               <lb n="28" xml:id="p662-27"/>Ὁρῶμεν γὰρ τὸ μείζω ῥοπὴν ἔχον βάρους ἢ κουφότητος,<note type="apparatus" n="28" target="#p662-27">τὸ μείζω ῥοπὴν ἔχον βάρους (βάρος K) KM: τὰ μείζω ῥοπὴν ἔχοντα ἢ βάρους t cum Aristotele</note><note type="apparatus" n="28-29" target="#p662-27 #p662-28">ἢ κουφότητος — σχήμασι om. K</note>
@@ -26166,7 +26165,7 @@
               <lb n="4" xml:id="p663-3"/>τοῦ σχήματος.<note type="apparatus" n="4" target="#p663-3">τῆς τοῦ σχήματος t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="184">
+          <div type="textpart" subtype="lemma" n="183">
             <milestone unit="bekker" n="216a19"/>
             <quote type="lemma">
               <lb n="5" xml:id="p663-4"/>Ἢ γὰρ σχήματι διαιρεῖ ἢ ῥοπῇ.<note type="apparatus" n="5" target="#p663-4">ἡ ῥοπή K</note>
@@ -26182,7 +26181,7 @@
               <lb n="13" xml:id="p663-12"/>ἰσοταχῶς πάντα κινεῖσθαι· ὥστε καὶ κενὸν εἶναι ἀδύνατον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="185">
+          <div type="textpart" subtype="lemma" n="184">
             <milestone unit="bekker" n="216a26"/>
             <quote type="lemma">
               <lb n="14" xml:id="p663-13"/>Καὶ καθ’ αὑτὸ δὲ σκοποῦσι φανείη τὸ λεγόμενον κενὸν<note type="apparatus" n="14-15" target="#p663-13 #p663-14">φανείη — ἀληθῶς κενόν om. K</note><note type="apparatus" n="14" target="#p663-13">φανείη M: φανείη ἄν t Aristoteles, at cf. ad p. 661, 13</note>
@@ -26201,7 +26200,7 @@
               <lb n="25" xml:id="p663-24"/>τῷ διαστηματικῷ τόπῳ, δειχθείη ἂν μὴ δυνάμενον ὑπάρχειν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="186">
+          <div type="textpart" subtype="lemma" n="185">
             <milestone unit="bekker" n="216a29"/>
             <quote type="lemma">
               <lb n="26" xml:id="p663-25"/>Οὕτω καὶ ἐν ἀέρι· ἀλλὰ τῇ αἰσθήσει ἄδηλον.<note type="apparatus" n="26" target="#p663-25">ἀλλὰ τῇ αἰσθήσει ἄδηλον om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="5"/>
@@ -26222,7 +26221,7 @@
               <lb n="5" xml:id="p664-4"/>ἄρα πᾶσα ὑπεξίστασθαι τὸν ἀέρα τῷ ἐντιθεμένῳ ἐν αὐτῷ σώματι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="187">
+          <div type="textpart" subtype="lemma" n="186">
             <milestone unit="bekker" n="216a29"/>
             <quote type="lemma">
               <lb n="6" xml:id="p664-5"/>Καὶ ἀεὶ δὴ ἐν παντὶ σώματι ἔχοντι μετάστασιν, ἐφ’ ὃ<note type="apparatus" n="6" target="#p664-5">δὴ] δὲ K</note><note type="apparatus" n="6-7" target="#p664-5 #p664-6">ἔχοντι—μεθίστασθαι om. K</note><note type="apparatus" n="6" target="#p664-5">ἐφ’ ὃ t: ὑφ’ ᾧ M</note>
@@ -26271,7 +26270,7 @@
               <lb n="15" xml:id="p665-14"/>ἐν τῷ τόπῳ αὐτοῦ τὸ ἐντιθέμενον.<note type="apparatus" n="15" target="#p665-14">τῷ om. t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="188">
+          <div type="textpart" subtype="lemma" n="187">
             <milestone unit="bekker" n="216a33"/>
             <quote type="lemma">
               <lb n="16" xml:id="p665-15"/>Ἐν δὲ δὴ τῷ κενῷ τοῦτο μὲν ἀδύνατον.<note type="apparatus" n="16" target="#p665-15">τὸ κενὸν K τοῦτο μὲν ἀδύνατον om. K: ante explanationem iterat t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
@@ -26285,7 +26284,7 @@
               <lb n="22" xml:id="p665-21"/>διάστημα διὰ ἴσου διαστήματος τοῦ κενοῦ· ταὐτὸν γάρ ἐστι.<note type="apparatus" n="22" target="#p665-21">δι’ ἴσου t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="189">
+          <div type="textpart" subtype="lemma" n="188">
             <milestone unit="bekker" n="216b4"/>
             <quote type="lemma">
               <lb n="23" xml:id="p665-22"/>Ὃ εἰ καὶ θερμὸν καὶ ψυχρόν ἐστιν ἢ βαρὺ ἢ κοῦφον,<note type="apparatus" n="23" target="#p665-22">Ὃ rubro addendum om. K καὶ ψυχρόν ἐστιν KM: ἐστιν ἢ ψυχρόν t: hoc vel ἢ ψυχρόν ἐστιν Aristotelis libri</note>
@@ -26324,7 +26323,7 @@
               <lb n="24" xml:id="p666-23"/>μάταιον ἄρα τὸ κενόν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="190">
+          <div type="textpart" subtype="lemma" n="189">
             <milestone unit="bekker" n="216b12"/>
             <quote type="lemma">
               <lb n="25" xml:id="p666-24"/>Ἔτι δὲ φανερὸν ὅτι τοῦτο ὁ κύβος ἕξει καὶ μεθιστάμενος,<note type="apparatus" n="25-26" target="#p666-24 #p666-25">ἕξει — ἔχει om. K</note>
@@ -26347,7 +26346,7 @@
               <lb n="5" xml:id="p667-4"/>τὸ κενὸν ἐν κενῷ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="191">
+          <div type="textpart" subtype="lemma" n="190">
             <milestone unit="bekker" n="216b22"/>
             <quote type="lemma">
               <lb n="6" xml:id="p667-5"/>Εἰσὶ δέ τινες οἳ διὰ τοῦ μανοῦ καὶ πυκνοῦ οἴονται<note type="apparatus" n="6" target="#p667-5">lemma om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
@@ -26490,7 +26489,7 @@
               <lb n="2" xml:id="p671-1"/>αὐτὸς ἐν τῷ Περὶ γενέσεως πρὸς ταύτην εἴρηκε τὴν δόξαν.<note type="apparatus" n="2" target="#p671-1">Περὶ γενέσεως A 5 cf. Simplic. p. 662,6, at cf. Philop. p. 559,31. 609,16</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="192">
+          <div type="textpart" subtype="lemma" n="191">
             <milestone unit="bekker" n="216b24"/>
             <quote type="lemma">
               <lb n="3" xml:id="p671-2"/>Εἰ δὲ τοῦτο, ἢ ὅλως κίνησις οὐκ ἔσται, ἢ κυμανεῖ τὸ<note type="apparatus" n="3" target="#p671-2">τοῦτο KMt: τοῦτο μὴ εἴη vel μὴ ᾖ Aristotelis codices, quem verisimile est hoc ipsum scripsisse quod Philoponus legit (cf. Bonitzii Index Aristot. p. 217a47 sqq.)</note><note type="apparatus" n="3-4" target="#p671-2 #p671-3">ἢ κυμανεῖ—Ξοῦθος om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="10"/>
@@ -26501,7 +26500,7 @@
               <lb n="6" xml:id="p671-5"/>εἰς ἑαυτά. Ξοῦθος δὲ σοφιστής τις ἦν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="193">
+          <div type="textpart" subtype="lemma" n="192">
             <milestone unit="bekker" n="216b26"/>
             <quote type="lemma">
               <lb n="7" xml:id="p671-6"/>Ἢ εἰς ἴσον ἀεὶ μεταβάλλειν ἀέρα καὶ ὕδωρ, λέγω δὲ<note type="apparatus" n="7" target="#p671-6">εἰς εἶσον K αἰεὶ M et Arist. codd. EG</note><note type="apparatus" n="7-9" target="#p671-6 #p671-7 #p671-8">μεταβάλλειν — γεγενῆσθαι om. K</note>
@@ -26547,7 +26546,7 @@
               <lb n="17" xml:id="p672-16"/>εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="194">
+          <div type="textpart" subtype="lemma" n="193">
             <milestone unit="bekker" n="216b30"/>
             <quote type="lemma">
               <lb n="18" xml:id="p672-17"/>Εἰ μὲν οὖν τὸ μανὸν λέγουσι τὸ πολλὰ κενὰ κεχωρισμένα<note type="apparatus" n="18" target="#p672-17">τὸ (ante μανὸν) om. M</note>
@@ -26563,7 +26562,7 @@
               <lb n="26" xml:id="p672-25"/>εἶναι, καὶ πρὸς τοὺς τὸ ἀθρόον κενὸν καὶ κεχωρισμένον ὑποτιθεμένους.<note type="apparatus" n="26" target="#p672-25">ἀρθροῦν KM</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="195">
+          <div type="textpart" subtype="lemma" n="194">
             <milestone unit="bekker" n="216b33"/>
             <quote type="lemma">
               <lb n="27" xml:id="p672-26"/>Εἰ δὲ μὴ χωριστόν, ἀλλ’ ὅμως ἐνεῖναί τι κενόν, ἧττον<note type="apparatus" n="27-28" target="#p672-26 #p672-27">ἀλλ’ ὅμως—ἀδύνατον om. K</note><note type="apparatus" n="27" target="#p672-26">ἐνεῖναί t: ἓν εἶναί M</note>
@@ -26583,7 +26582,7 @@
               <lb n="7" xml:id="p673-6"/>ἐλεγχθήσεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="196">
+          <div type="textpart" subtype="lemma" n="195">
             <milestone unit="bekker" n="217a2"/>
             <quote type="lemma">
               <lb n="8" xml:id="p673-7"/>Ἀλλ’ ὥσπερ οἱ ἀσκοὶ τῷ φέρεσθαι αὐτοὶ ἄνω φέρουσι<note type="apparatus" n="8-9" target="#p673-7 #p673-8">τῷ φέρεσθαι — ἀνώφορον om. K</note>
@@ -26599,7 +26598,7 @@
               <lb n="16" xml:id="p673-15"/>εἴη αἴτιον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="197">
+          <div type="textpart" subtype="lemma" n="196">
             <milestone unit="bekker" n="217a3"/>
             <quote type="lemma">
               <lb n="17" xml:id="p673-16"/>Καίτοι πῶς οἷόν τε φορὰν εἶναι κενοῦ ἢ τόπον; κενοῦ<note type="apparatus" n="17" target="#p673-16">καί τι πῶς οἴονται ceteris omissis K τόπον M: τόπον ου κενοῦ t Aristoteles</note>
@@ -26613,7 +26612,7 @@
               <lb n="23" xml:id="p673-22"/>ταὐτὸν ὑπολαμβάνουσιν εἶναι οἱ οὕτω λέγοντες.<note type="apparatus" n="23" target="#p673-22">εἶναι om. M</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="198">
+          <div type="textpart" subtype="lemma" n="197">
             <milestone unit="bekker" n="217a5"/>
             <quote type="lemma">
               <lb n="24" xml:id="p673-23"/>Ἔτι δὲ καὶ πῶς ἐπὶ τοῦ βαρέος ἀποδώσουσι τὸ φέρεσθαι<note type="apparatus" n="24" target="#p673-23">lemma habet G καὶ om. Aristoteles</note><note type="apparatus" n="24-26" target="#p673-23 #p673-24 #p673-25">ἀποδώσουσι — τὸ κενόν om. K</note>
@@ -26630,7 +26629,7 @@
               <lb n="2" xml:id="p674-1"/>ἐδεήθησαν· ἤλεγξε δὲ ἐν ἄλλοις τοῦτον τὸν λόγον ἱκανῶς ὁ Ἀριστοτέλης.<note type="apparatus" n="2" target="#p674-1">ἐν KM: καὶ ἐν Gt ἐν ἄλλοις] de Caelo Δ</note><note type="apparatus" n="2" target="#p674-1">p. 309a5 sqq.</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="199">
+          <div type="textpart" subtype="lemma" n="198">
             <milestone unit="bekker" n="217a6"/>
             <quote type="lemma">
               <lb n="3" xml:id="p674-2"/>Καὶ δῆλον ὅτι εἰ ὅσῳ ἂν μανότερον καὶ κενώτερον ᾖ<note type="apparatus" n="3-4" target="#p674-2 #p674-3">καὶ κενώτερον— οἰσθήσεται om. K</note>
@@ -26642,7 +26641,7 @@
               <lb n="7" xml:id="p674-6"/>τὸ κενόν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="200">
+          <div type="textpart" subtype="lemma" n="199">
             <milestone unit="bekker" n="217a8"/>
             <quote type="lemma">
               <lb n="8" xml:id="p674-7"/>Λόγος δ’ ὁ αὐτός, ὥσπερ ὅτι καὶ ἐν κενῷ ἀκίνητα<note type="apparatus" n="8" target="#p674-7">λόγος γάρ φησιν ὁ M</note><note type="apparatus" n="8-9" target="#p674-7 #p674-8">ὥσπερ—ταῦτα om. K</note><note type="apparatus" n="8" target="#p674-7">ὥσπερ ὅτι M: ὅτι ὥσπερ t καὶ ἐν M et Aristotelis cod. I: ἐν t κενῶ M: τῶ κενῶ t</note>
@@ -26661,7 +26660,7 @@
               <lb n="19" xml:id="p674-18"/>πεφυκέναι κινεῖσθαι ὅλως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="201">
+          <div type="textpart" subtype="lemma" n="200">
             <milestone unit="bekker" n="217a11"/>
             <quote type="lemma">
               <lb n="20" xml:id="p674-19"/>Τὰ ἄλλα δὲ ἠπορῆσθαι καλῶς.<note type="apparatus" n="20" target="#p674-19">δὲ KM: δ’ t ἠπορῆσθαι κενὰ καλῶς (sic) M: om. K: ἠπόρηται ἀληθῶς t Aristoteles</note>
@@ -26672,7 +26671,7 @@
               <lb n="23" xml:id="p674-22"/>διὰ τοῦτο γοῦν καὶ ἀναλαμβάνει αὐτάς, ἵνα εὐθὺς καὶ τὴν λύσιν ἐπάγῃ.<note type="apparatus" n="23" target="#p674-22">ἐπάγοι K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="202">
+          <div type="textpart" subtype="lemma" n="201">
             <milestone unit="bekker" n="217a13"/>
             <quote type="lemma">
               <lb n="24" xml:id="p674-23"/>Ἢ ἀεὶ ἴσον ὕδωρ ἐξ ἀέρος ἔσται καὶ ἀὴρ ἐξ ὕδατος·<note type="apparatus" n="24" target="#p674-23">Ἢ] *ὃ K ἐξ ἀέρος ἔσται καὶ ἀὴρ ἐξ ὕδατος om. K</note>
@@ -26691,7 +26690,7 @@
               <lb n="6" xml:id="p675-5"/>ὕδωρ, ἵνα ὁ πᾶς ὄγκος τοῦ ὅλου ἴσος ᾖ.<note type="apparatus" n="6" target="#p675-5">ὕδωρ KM: εἰς ὕδωρ t ἴσος ᾖ ἢ μηδὲν—περίστηται ex Arist. continuat t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="203">
+          <div type="textpart" subtype="lemma" n="202">
             <milestone unit="bekker" n="217a19"/>
             <quote type="lemma">
               <lb n="7" xml:id="p675-6"/>Οὐκ ἀεὶ δὲ εἰς τὸ κύκλῳ ἡ φορά, ἀλλὰ καὶ εἰς εὐθύ.<note type="apparatus" n="7" target="#p675-6">δὲ KM: δ’ t εὐθὺ Kt: τὸ π’ εὐθὺ M</note>
@@ -26703,7 +26702,7 @@
               <lb n="11" xml:id="p675-10"/>τῶν ἀπηριθμημένων ἄτοπόν τι συμβήσεσθαι.<note type="apparatus" n="11" target="#p675-10">ἄτοπόν GK: ἀτο M: ἀτόπων t συμβήσεσθαι t: συμβήσεται GKM ante v.</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="204">
+          <div type="textpart" subtype="lemma" n="203">
             <p>
               <lb n="12" xml:id="p675-11"/>Μέχρι μὲν οὖν τῶν ἐνταῦθα πέρας ἔχουσι τῷ Ἀριστοτέλει οἱ περὶ<note type="apparatus" n="12" target="#p675-11">tit. παρέκβασις marg. M² et t. hinc usque ad p. 695,8 rursus codicem M describit t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="45"/>
               <lb n="13" xml:id="p675-12"/>τοῦ κενοῦ λόγοι, δεῖ δὲ ἡμᾶς ἄνωθεν ἀναλαβόντας τὸν λόγον ἕκαστον τῶν
@@ -27435,7 +27434,7 @@
               <lb n="8" xml:id="p695-7"/>καὶ ὁμοίαν εἶναι τὴν κίνησιν ἀνάγκη.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="205">
+          <div type="textpart" subtype="lemma" n="204">
             <milestone unit="bekker" n="217a21"/>
             <quote type="lemma">
               <lb n="9" xml:id="p695-8"/>Ἡμεῖς δὲ λέγομεν ἐκ τῶν ὑποκειμένων ὅτι ἐστὶν ὕλη<note type="apparatus" n="9" target="#p695-8">lemma om. K</note>
@@ -27605,7 +27604,7 @@
               <lb n="26" xml:id="p699-25"/>ἐκτὸς εἴδους οὖσα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="206">
+          <div type="textpart" subtype="lemma" n="205">
             <milestone unit="bekker" n="217a26"/>
             <quote type="lemma">
               <lb n="27" xml:id="p699-26"/>Ἔστι δὲ καὶ σώματος ὕλη καὶ μικροῦ καὶ μεγάλου ἡ<note type="apparatus" n="27-28" target="#p699-26 #p699-27">καὶ μικροῦ—αὐτή om. K</note><note type="apparatus" n="27" target="#p699-26">μικροῦ καὶ μεγάλου M: μεγάλου καὶ μικροῦ (cf. v.</note>
@@ -27624,7 +27623,7 @@
               <lb n="4" xml:id="p700-3"/>τι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="207">
+          <div type="textpart" subtype="lemma" n="206">
             <milestone unit="bekker" n="217a31"/>
             <quote type="lemma">
               <lb n="5" xml:id="p700-4"/>Ὁμοίως τοίνυν καὶ ἐὰν ἀὴρ πολὺς ὢν ἐλάττων γίνηται.<note type="apparatus" n="5" target="#p700-4">καὶ — γίνηται om. Κ ἐὰν Μ: ἂν t ἐλάττων Μ: ἐν ἐλάττονι t, qui continuat ex Arist. γίγνηται (sic) ὄγκω κτλ.</note>
@@ -27636,7 +27635,7 @@
               <lb n="9" xml:id="p700-8"/>οὖσα μεταβάλλει εἰς ἑκάτερον.<note type="apparatus" n="9" target="#p700-8">ἑκάτερον t: ἑκά GM: ἑκάτερα Κ</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="25"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="208">
+          <div type="textpart" subtype="lemma" n="207">
             <milestone unit="bekker" n="217b2"/>
             <quote type="lemma">
               <lb n="10" xml:id="p700-9"/>Ὥσπερ γε καὶ ἡ τοῦ μείζονος κύκλου περιφέρεια καὶ<note type="apparatus" n="10" target="#p700-9">γε καὶ KM: γε οὐδ’ t Aristoteles</note><note type="apparatus" n="10-11" target="#p700-9 #p700-10">κύκλου — κυρτότης om. Κ</note>
@@ -27650,7 +27649,7 @@
               <lb n="16" xml:id="p700-15"/>κυρτὸν γέγονεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="209">
+          <div type="textpart" subtype="lemma" n="208">
             <milestone unit="bekker" n="217b4"/>
             <quote type="lemma">
               <lb n="17" xml:id="p700-16"/>Ἡ αὐτὴ οὖσα ἢ ἄλλη.<note type="apparatus" n="17" target="#p700-16">ἡ — ἄλλη Μ: * αὐτ οὖσα nec plura K: lemma Οὐ γὰρ τὸ διαλείπειν — κοῦφον t, qui superius lemma usque ad ἀλλ’ εὐθύ continuaverat</note>
@@ -27666,7 +27665,7 @@
             </p>
             </div>
           <pb n="701" facs="https://archive.org/download/commentariaina17akaduoft/page/n218.jpg"/>
-          <div type="textpart" subtype="lemma" n="210">
+          <div type="textpart" subtype="lemma" n="209">
             <milestone unit="bekker" n="217b12"/>
             <quote type="lemma">
               <lb n="1" xml:id="p701-0"/>Ὥσπερ ἡ τοῦ κύκλου περιφέρεια συναγομένη εἰς<note type="apparatus" n="1" target="#p701-0">ὥσπερ KM: Ἔτι ὥσπερ t</note><note type="apparatus" n="1-2" target="#p701-0 #p701-1">περιφέρεια — ἔλαττον om. K</note><note type="apparatus" n="1" target="#p701-0">παριφέρεια t</note>
@@ -27678,7 +27677,7 @@
               <lb n="5" xml:id="p701-4"/>οἱ ἐξηγηταί. ἴσως δὲ ἐπανάληψίς ἐστιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="211">
+          <div type="textpart" subtype="lemma" n="210">
             <milestone unit="bekker" n="217b16"/>
             <quote type="lemma">
               <lb n="6" xml:id="p701-5"/>Δύο γάρ ἐστιν ἐφ’ ἑκατέρου, τοῦ τε μανοῦ καὶ τοῦ<note type="apparatus" n="6" target="#p701-5">ἐφ’ Kt: ἀφ’ M</note><note type="apparatus" n="6-7" target="#p701-5 #p701-6">μανοῦ καὶ τοῦ πυκνοῦ M: πυκνοῦ ceteris omissis K: πυκνοῦ καὶ τοῦ μανοῦ t</note>
@@ -27692,7 +27691,7 @@
               <lb n="12" xml:id="p701-11"/>βαρὺ καὶ τὸ σκληρόν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="212">
+          <div type="textpart" subtype="lemma" n="211">
             <milestone unit="bekker" n="217b19"/>
             <quote type="lemma">
               <lb n="13" xml:id="p701-12"/>Διαφωνεῖ δὲ τὸ βαρὺ καὶ τὸ σκληρὸν ἐπὶ μολίβδου καὶ<note type="apparatus" n="13-14" target="#p701-12 #p701-13">τὸ βαρὺ — σιδήρου om. K</note>
@@ -27703,7 +27702,7 @@
               <lb n="16" xml:id="p701-15"/>βαρύτερος μὲν μαλακώτερος δέ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="213">
+          <div type="textpart" subtype="lemma" n="212">
             <milestone unit="bekker" n="217b21"/>
             <quote type="lemma">
               <lb n="17" xml:id="p701-16"/>Οὔτε ἁπλῶς οὔτε ἐν τῷ μανῷ οὔτε δυνάμει.<note type="apparatus" n="17" target="#p701-16">Οὔθ’ ἁπλῶς t οὔτε ἐν — δυνάμει om. K</note>
@@ -27720,7 +27719,7 @@
             </p>
             </div>
           <pb n="702" facs="https://archive.org/download/commentariaina17akaduoft/page/n219.jpg"/>
-          <div type="textpart" subtype="lemma" n="214">
+          <div type="textpart" subtype="lemma" n="213">
             <milestone unit="bekker" n="217b21"/>
             <quote type="lemma">
               <lb n="1" xml:id="p702-0"/>Εἰ μή τις βούλοιτο καλεῖν τὸ κενὸν πάντως τὸ αἴτιον<note type="apparatus" n="1" target="#p702-0">βούλεται Aristoteles καλεῖν Kt: φη M</note><note type="apparatus" n="1" target="#p702-0">τὸ κενὸν KM: κενὸν t</note><note type="apparatus" n="1-2" target="#p702-0 #p702-1">πάντως τ’ τὸ αἴτιον τοῦ φέρεσθαι om. K</note><note type="apparatus" n="1" target="#p702-0">πάντως (sed ante καλεῖν ponit) t: τοῦ παν (παντὸς? cf. Arist. cod. E) M</note>
@@ -27733,7 +27732,7 @@
               <lb n="6" xml:id="p702-5"/>οὐ κινήσεως αἰτία ἡ ὕλη, ἀλλὰ τοῦ εὐπαθῆ ἢ δυσπαθῆ εἶναι τὰ πράγματα.<note type="apparatus" n="6" target="#p702-5">τοῦ t: τῶ G: τὸ KM ἢ] ϑ εἰς K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="215">
+          <div type="textpart" subtype="lemma" n="214">
             <milestone unit="bekker" n="217b27"/>
             <quote type="lemma">
               <lb n="7" xml:id="p702-6"/>Καὶ περὶ μὲν κενοῦ, πῶς ἔστι καὶ πῶς οὐκ ἔστι.<note type="apparatus" n="7" target="#p702-6">lemma habet G</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="15"/>
@@ -27743,7 +27742,7 @@
               <lb n="9" xml:id="p702-8"/>σωμάτων οὔτε ἐν τοῖς σώμασι κατεσπαρμένον, εἴρηται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="216">
+          <div type="textpart" subtype="lemma" n="215">
             <milestone unit="bekker" n="217b29"/>
             <quote type="lemma">
               <lb n="10" xml:id="p702-9"/>Ἐχόμενον δὲ τῶν εἰρημένων ἐστὶν ἐπελθεῖν καὶ περὶ<note type="apparatus" n="10" target="#p702-9">tit. Περὶ χρόνου t</note><note type="apparatus" n="10" target="#p702-9">lemma om. K</note><note type="apparatus" n="10-11" target="#p702-9 #p702-10">ἐπελϑεῖν καὶ περὶ χρόνου M: περὶ χρόνου ἐπελϑεῖντ</note>
@@ -27857,7 +27856,7 @@
               <lb n="17" xml:id="p705-16"/>ἄρα μηδὲ εἶναι ὅλως.<note type="apparatus" n="17" target="#p705-16">μηδὲν ὅλως εἶναι M</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="217">
+          <div type="textpart" subtype="lemma" n="216">
             <milestone unit="bekker" n="217b30"/>
             <quote type="lemma">
               <lb n="18" xml:id="p705-17"/>Πρῶτον δὲ καλῶς ἔχει διαπορῆσαι περὶ αὐτοῦ καὶ δι’<note type="apparatus" n="18-19" target="#p705-17 #p705-18">διαπορῆσαι--λόγων om. K δι’ αὐτῶν M: διὰ t Arist.</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
@@ -27871,7 +27870,7 @@
               <lb n="24" xml:id="p705-23"/>πιθανῶν ὡρμημένοι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="218">
+          <div type="textpart" subtype="lemma" n="217">
             <milestone unit="bekker" n="218a2"/>
             <quote type="lemma">
               <lb n="25" xml:id="p705-24"/>Τὸ δὲ ἐκ μὴ ὄντων συγκείμενον εἶναι δόξειε μὴ μετέχειν<note type="apparatus" n="25" target="#p705-24">δ’ ἐκ t</note><note type="apparatus" n="25-26" target="#p705-24 #p705-25">συγκείμενον--οὐσίας om. K</note><note type="apparatus" n="25" target="#p705-24">εἶναι δόξειε μὴ corrupte M: ἀδύνατον ἂν δόξειε t, cf. Arist.</note>
@@ -27883,7 +27882,7 @@
             </p>
             </div>
           <pb n="706" facs="https://archive.org/download/commentariaina17akaduoft/page/n223.jpg"/>
-          <div type="textpart" subtype="lemma" n="219">
+          <div type="textpart" subtype="lemma" n="218">
             <milestone unit="bekker" n="218a3"/>
             <quote type="lemma">
               <lb n="1" xml:id="p706-0"/>Πρὸς δὲ τούτοις παντὸς μεριστοῦ, ἄνπερ ᾖ, ἀνάγκη,<note type="apparatus" n="1-2" target="#p706-0 #p706-1">παντὸς — ἔνια om. K</note><note type="apparatus" n="1" target="#p706-0">ἄνπερ M et primitus Aristotelis cod. E: ἐάνπερ t</note>
@@ -27897,7 +27896,7 @@
               <lb n="7" xml:id="p706-6"/>οὔπω ἐστίν), οὐκ ἄρα ἐστὶν ὁ χρόνος.<note type="apparatus" n="7" target="#p706-6">ὁ om. Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="220">
+          <div type="textpart" subtype="lemma" n="219">
             <milestone unit="bekker" n="218a6"/>
             <quote type="lemma">
               <lb n="8" xml:id="p706-7"/>Τὸ δὲ νῦν οὐ μέρος· μετρεῖ τε γὰρ τὸ μέρος, καὶ συγκεῖσθαι<note type="apparatus" n="8-9" target="#p706-7 #p706-8">μετρεῖ — μερῶν om. K</note><note type="apparatus" n="8" target="#p706-7">μετρεῖ τε t: μετρεῖται (cf. Simplic. p. 697, 17 sqq.) M</note>
@@ -27913,7 +27912,7 @@
               <lb n="16" xml:id="p706-15"/>εἰρημένῃ διαιρέσει.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="221">
+          <div type="textpart" subtype="lemma" n="220">
             <milestone unit="bekker" n="218a11"/>
             <quote type="lemma">
               <lb n="17" xml:id="p706-16"/>Μηδὲν δέ ἐστι τῶν ἐν τῷ χρόνῳ ἄλλο καὶ ἄλλο &lt;μέρος<note type="apparatus" n="17" target="#p706-16">Μηδὲν δέ ἐστι KM: μηθὲν δ’ ἐστὶ t</note><note type="apparatus" n="17-18" target="#p706-16 #p706-17">ἄλλο καὶ — περιέχεται om. K μέρος ἅμα t: om. M</note>
@@ -27924,7 +27923,7 @@
               <lb n="20" xml:id="p706-19"/>μέρη, εἰ μὴ τὸ μὲν περιέχει, τὸ δὲ περιέχεται.<note type="apparatus" n="20" target="#p706-19">δὲ περιέχοιτο M</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="222">
+          <div type="textpart" subtype="lemma" n="221">
             <milestone unit="bekker" n="218a14"/>
             <quote type="lemma">
               <lb n="21" xml:id="p706-20"/>Τό τε μὴ ὂν πρότερον δὲ ὂν ἀνάγκη ἐφθάρθαι ποτέ.<note type="apparatus" n="21" target="#p706-20">τό τε (cf. Aristotelis libri) μὴ ὂν KM: τὸ δὲ νῦν μὴ ὂν t -τερον δὲ ὂν — ποτέ om. K</note><milestone type="alt-edition" unit="folio" ed="Trincavelli 1535" n="s 3r"/>
@@ -27936,7 +27935,7 @@
             </p>
             </div>
           <pb n="707" facs="https://archive.org/download/commentariaina17akaduoft/page/n224.jpg"/>
-          <div type="textpart" subtype="lemma" n="223">
+          <div type="textpart" subtype="lemma" n="222">
             <milestone unit="bekker" n="218a15"/>
             <quote type="lemma">
               <lb n="1" xml:id="p707-0"/>Καὶ τὰ νῦν ἅμα μὲν ἀλλήλοις οὐκ ἔσται, ἐφθάρθαι δὲ<note type="apparatus" n="1" target="#p707-0">lemmatis verba Καὶ τὰ νῦν — ἔσται habet G</note><note type="apparatus" n="1-2" target="#p707-0 #p707-1">ἀλλήλοις — πρότερον om. K</note>
@@ -27955,7 +27954,7 @@
               <lb n="12" xml:id="p707-11"/>ἀδύνατον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="224">
+          <div type="textpart" subtype="lemma" n="223">
             <milestone unit="bekker" n="218a17"/>
             <quote type="lemma">
               <lb n="13" xml:id="p707-12"/>Ἐν ἄλλῳ δὲ νῦν ἐφθάρθαι τὸ πρότερον νῦν οὐκ ἐνδέχεται.<note type="apparatus" n="13-14" target="#p707-12 #p707-13">τὸ — ἐνδέχεται om. K</note>
@@ -27972,7 +27971,7 @@
               <lb n="22" xml:id="p707-21"/>ἀλλ’ ὡς ἀποδείξων ἀξιοῖ τέως λαβεῖν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="225">
+          <div type="textpart" subtype="lemma" n="224">
             <milestone unit="bekker" n="218a19"/>
             <quote type="lemma">
               <lb n="23" xml:id="p707-22"/>Εἴπερ οὖν ἐν τῷ ἐφεξῆς οὐκ ἔφθαρται, ἀλλ’ ἐν ἄλλῳ.<note type="apparatus" n="23" target="#p707-22">οὐκ — ἄλλῳ om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="20"/>
@@ -27988,7 +27987,7 @@
             </p>
             </div>
           <pb n="708" facs="https://archive.org/download/commentariaina17akaduoft/page/n225.jpg"/>
-          <div type="textpart" subtype="lemma" n="226">
+          <div type="textpart" subtype="lemma" n="225">
             <milestone unit="bekker" n="218a21"/>
             <quote type="lemma">
               <lb n="1" xml:id="p708-0"/>Ἀλλὰ μὴν οὐδὲ ἀεὶ τὸ αὐτὸ διαμένειν δυνατόν.<note type="apparatus" n="1" target="#p708-0">τὸ—δυνατόν om. K</note>
@@ -28001,7 +28000,7 @@
               <lb n="6" xml:id="p708-5"/>νῦν, διαιρετὸς δὲ ὁ χρόνος, ἐπειδὴ καὶ συνεχής, οὐκ ἂν εἴη ἓν τὸ νῦν.<note type="apparatus" n="6" target="#p708-5">ἐν τὸ t: ἐν τῷ GKM</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="227">
+          <div type="textpart" subtype="lemma" n="226">
             <milestone unit="bekker" n="218a23"/>
             <quote type="lemma">
               <lb n="7" xml:id="p708-6"/>Οὔτε ἂν ἐφ’ ἓν ᾖ συνεχὲς οὔτε ἂν ἐπὶ πλείω.<note type="apparatus" n="7" target="#p708-6">lemma om. K</note>
@@ -28015,7 +28014,7 @@
               <lb n="13" xml:id="p708-12"/>ταύτῃ καὶ τὸ διαιρετὸν ἔχει.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="228">
+          <div type="textpart" subtype="lemma" n="227">
             <milestone unit="bekker" n="218a25"/>
             <quote type="lemma">
               <lb n="14" xml:id="p708-13"/>Ἔτι εἰ τὸ ἅμα εἶναι κατὰ χρόνον.<note type="apparatus" n="14" target="#p708-13">εἶναι κατὰ χρόνον om. K χρόνον M: τὸν χρόνον t</note>
@@ -28026,7 +28025,7 @@
               <lb n="17" xml:id="p708-16"/>ἀναιρεθήσεται οὖν τὸ πρεσβύτερον καὶ νεώτερον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="229">
+          <div type="textpart" subtype="lemma" n="228">
             <milestone unit="bekker" n="218a30"/>
             <quote type="lemma">
               <lb n="18" xml:id="p708-17"/>Περὶ μὲν οὖν τῶν ὑπαρχόντων αὐτῷ τοσαῦτα ἔστω διηπορημένα,<note type="apparatus" n="18-19" target="#p708-17 #p708-18">Περὶ—διηπορημένα, quae superiori lemmati addiderat, om. hic t</note><note type="apparatus" n="18" target="#p708-17">τῶν om. K</note><note type="apparatus" n="18-21" target="#p708-17 #p708-18 #p708-19 #p708-20">τοσαῦτα— πρότερον om. K</note>
@@ -28173,7 +28172,7 @@
               <lb n="20" xml:id="p712-19"/>δήπου εἰς ἀδηλίαν ἡμᾶς ἐμβαλοῦσι τοῦ τίς ἂν εἴη ἡ τοῦ χρόνου φύσις.<note type="apparatus" n="20" target="#p712-19">δήπου μᾶλλον t, at cf. ad p. 395,29</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="20"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="230">
+          <div type="textpart" subtype="lemma" n="229">
             <milestone unit="bekker" n="218b1"/>
             <quote type="lemma">
               <lb n="21" xml:id="p712-20"/>Καίτοι τῆς περιφορᾶς καὶ τὸ μέρος χρόνος τίς ἐστι,<note type="apparatus" n="21-22" target="#p712-20 #p712-21">καὶ—οὔ om. K</note>
@@ -28185,7 +28184,7 @@
               <lb n="25" xml:id="p712-24"/>οὐκ ἄρα ὁ χρόνος ἡ περιφορά ἐστιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="231">
+          <div type="textpart" subtype="lemma" n="230">
             <milestone unit="bekker" n="218b3"/>
             <quote type="lemma">
               <lb n="26" xml:id="p712-25"/>Ἔτι δὲ εἰ πλείους ἦσαν οἱ οὐρανοί, ὁμοίως ἂν ἦν χρόνος<note type="apparatus" n="26" target="#p712-25">δ’ εἰ t</note><note type="apparatus" n="26-27" target="#p712-25 #p712-26">ὁμοίως—κίνησις om. K χρόνος (cf. Simplic. p. 701,32?) M: ὁ χρόνος t Arist.</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="25"/>
@@ -28201,7 +28200,7 @@
               <lb n="2" xml:id="p713-1"/>πλείοσι τῶν σφαιρῶν περιφοραῖς. οὐκ ἄρα ἡ περιφορὰ χρόνος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="232">
+          <div type="textpart" subtype="lemma" n="231">
             <milestone unit="bekker" n="218b5"/>
             <quote type="lemma">
               <lb n="3" xml:id="p713-2"/>Ἡ δὲ τοῦ ὅλου σφαῖρα ἔδοξε μὲν [ἐν] τοῖς εἰποῦσιν<note type="apparatus" n="3-5" target="#p713-2 #p713-3 #p713-4">ἔδοξε—σφαίρᾳ om. K</note><note type="apparatus" n="3" target="#p713-2">μὲν ἐν M: ἐν delevit t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
@@ -28218,7 +28217,7 @@
               <lb n="12" xml:id="p713-11"/>ἤδη τὰ ἀκολουθοῦντα τῇ ὑποθέσει.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="233">
+          <div type="textpart" subtype="lemma" n="232">
             <milestone unit="bekker" n="218b9"/>
             <quote type="lemma">
               <lb n="13" xml:id="p713-12"/>Ἐπεὶ δὲ δοκεῖ μάλιστα κίνησις εἶναι καὶ μεταβολή τις<note type="apparatus" n="13" target="#p713-12">ἐπειδὴ δοκεῖ M</note><note type="apparatus" n="13-14" target="#p713-12 #p713-13">καὶ—σκεπτέον om. K</note>
@@ -28230,7 +28229,7 @@
               <lb n="17" xml:id="p713-16"/>ζητητέον εἴτε κίνησίς ἐστιν εἴτε μή.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="234">
+          <div type="textpart" subtype="lemma" n="233">
             <milestone unit="bekker" n="218b10"/>
             <quote type="lemma">
               <lb n="18" xml:id="p713-17"/>Ἡ μὲν οὖν ἑκάστου μεταβολὴ καὶ ἡ κίνησις ἐν αὐτῷ<note type="apparatus" n="18-19" target="#p713-17 #p713-18">ἡ κίνησις—ἐστί om. K</note><note type="apparatus" n="18" target="#p713-17">ἡ (ante κίνησις) M: om. t Arist.</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
@@ -28243,7 +28242,7 @@
               <lb n="23" xml:id="p713-22"/>παρακολουθεῖ· ὥστε οὐκ ἔστιν ἡ κίνησις χρόνος.<note type="apparatus" n="23" target="#p713-22">οὐκ ἔστιν (ἔσται K) ἡ κίνησις χρόνος KM: ἡ κίνησις οὐκ ἔστι χρόνος Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="235">
+          <div type="textpart" subtype="lemma" n="234">
             <milestone unit="bekker" n="218b12"/>
             <quote type="lemma">
               <lb n="24" xml:id="p713-23"/>Ἢ οὗ ἂν τύχῃ ὂν αὐτὸ τὸ κινούμενον.<note type="apparatus" n="24" target="#p713-23">τύχοι corr. M αὐτὸ τὸ κινούμενον om. K</note>
@@ -28254,7 +28253,7 @@
             </p>
             </div>
           <pb n="714" facs="https://archive.org/download/commentariaina17akaduoft/page/n231.jpg"/>
-          <div type="textpart" subtype="lemma" n="236">
+          <div type="textpart" subtype="lemma" n="235">
             <milestone unit="bekker" n="218b13"/>
             <quote type="lemma">
               <lb n="1" xml:id="p714-0"/>Ἔτι δὲ μεταβολὴ μέν ἐστι θάττων καὶ βραδυτέρα.<note type="apparatus" n="1" target="#p714-0">μέν et θάττων καὶ βραδυτέρα om. K θάττων M et Arist. cod. E: πᾶσα θάττων t</note>
@@ -28265,7 +28264,7 @@
               <lb n="4" xml:id="p714-3"/>ὁ χρόνος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="237">
+          <div type="textpart" subtype="lemma" n="236">
             <milestone unit="bekker" n="218b15"/>
             <quote type="lemma">
               <lb n="5" xml:id="p714-4"/>Τὸ γὰρ ταχὺ καὶ τὸ βραδὺ χρόνῳ ὥρισται.<note type="apparatus" n="5" target="#p714-4">ταχὺ καὶ τὸ (τὸ om. K, at cf. Arist. cod. I) βραδὺ KM: βραδὺ καὶ ταχὺ t Arist. χρόνῳ ὥρισται om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="50"/>
@@ -28278,7 +28277,7 @@
               <lb n="10" xml:id="p714-9"/>ἐν τῷ χρόνῳ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="238">
+          <div type="textpart" subtype="lemma" n="237">
             <milestone unit="bekker" n="218b17"/>
             <quote type="lemma">
               <lb n="11" xml:id="p714-10"/>Ὁ δὲ χρόνος οὐχ ὥρισται χρόνῳ, οὔτε τῷ ποσός τις<note type="apparatus" n="11-12" target="#p714-10 #p714-11">οὔτε — οὔτε τῷ ποιός om. K</note><milestone type="alt-edition" unit="folio" ed="Trincavelli 1535" n="s 4v"/>
@@ -28295,7 +28294,7 @@
               <lb n="20" xml:id="p714-19"/>βραδύτερος· οὐκ ἔστι γὰρ ἡμέρα ἡμέρας ταχυτέρα ἢ βραδυτέρα.<note type="apparatus" n="20" target="#p714-19">βραδύτερος] βραδὺ K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="239">
+          <div type="textpart" subtype="lemma" n="238">
             <milestone unit="bekker" n="218b19"/>
             <quote type="lemma">
               <lb n="21" xml:id="p714-20"/>Μηδὲν δὲ διαφερέτω λέγειν ἡμῖν ἐν τῷ παρόντι κίνησιν<note type="apparatus" n="21" target="#p714-20">διαφερέστω (sic; omissis λέγειν — μεταβολήν) K</note>
@@ -28314,7 +28313,7 @@
               <lb n="5" xml:id="p715-4"/>μεταβολὴ μέν εἰσι, κίνησις δὲ οὔ.<note type="apparatus" n="5" target="#p715-4">p. 229 b 13</note><note type="apparatus" n="5" target="#p715-4">μεταβολὴ Kt: μεταβο M: μεταβολαὶ G</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="240">
+          <div type="textpart" subtype="lemma" n="239">
             <milestone unit="bekker" n="218b21"/>
             <quote type="lemma">
               <lb n="6" xml:id="p715-5"/>Ἀλλὰ μὴν οὐδ’ ἄνευ γε μεταβολῆς.<note type="apparatus" n="6" target="#p715-5">οὐδὲ M</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="15"/>
@@ -28324,7 +28323,7 @@
               <lb n="8" xml:id="p715-7"/>γε κινήσεως καὶ μεταβολῆς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="241">
+          <div type="textpart" subtype="lemma" n="240">
             <milestone unit="bekker" n="218b21"/>
             <quote type="lemma">
               <lb n="9" xml:id="p715-8"/>Ὅταν γὰρ μηδὲν αὐτοὶ μεταβάλλωμεν τὴν διάνοιαν ἢ<note type="apparatus" n="9" target="#p715-8">μηδὲν αὐτοὶ KM: αὐτοὶ μηθὲν t μεταβάλλωμεν M: μεταβάλλομεν K: μεταβάλωμεν t</note>
@@ -28336,7 +28335,7 @@
               <lb n="13" xml:id="p715-12"/>τῇ κινήσει, εὐθὺς καὶ τοῦ χρόνου ἔννοιαν λαμβάνομεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="242">
+          <div type="textpart" subtype="lemma" n="241">
             <milestone unit="bekker" n="218b23"/>
             <quote type="lemma">
               <lb n="14" xml:id="p715-13"/>Καθάπερ οὐδὲ τοῖς ἐν Σαρδοῖ μυθολογουμένοις καθεύδειν<note type="apparatus" n="14" target="#p715-13">τοῖς ἔν: (sic; omissis Σαρδοῖ—ἐγερθῶσι) K</note>
@@ -28362,7 +28361,7 @@
               <lb n="4" xml:id="p716-3"/>τῆς κινήσεώς τι εἶναι τὸν χρόνον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="243">
+          <div type="textpart" subtype="lemma" n="242">
             <milestone unit="bekker" n="219a2"/>
             <quote type="lemma">
               <lb n="5" xml:id="p716-4"/>Ληπτέον δέ, ἐπεὶ ζητοῦμεν τί ἐστιν ὁ χρόνος, ἐντεῦθεν<note type="apparatus" n="5" target="#p716-4">δέ KM: δὴ t ἐπεὶ K: ἐπι M: ἐπειδὴ t</note><note type="apparatus" n="5-6" target="#p716-4 #p716-5">τί ἐστιν — ἐστιν ὁ χρόνος om. K</note>
@@ -28375,7 +28374,7 @@
               <lb n="10" xml:id="p716-9"/>ὁ χρόνος, πότερον πάθος τι ἢ συμβεβηκὸς ἢ τι ἄλλο.<note type="apparatus" n="10" target="#p716-9">ἢ ἄλλο τι M</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="244">
+          <div type="textpart" subtype="lemma" n="243">
             <milestone unit="bekker" n="219a3"/>
             <quote type="lemma">
               <lb n="11" xml:id="p716-10"/>Ἅμα γὰρ κινήσεως αἰσθανόμεθα καὶ χρόνου.<note type="apparatus" n="11" target="#p716-10">lemma habet G αἰσθανόμεθα καὶ χρόνου om. K</note>
@@ -28385,7 +28384,7 @@
               <lb n="13" xml:id="p716-12"/>κίνησις καὶ ὁ χρόνος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="245">
+          <div type="textpart" subtype="lemma" n="244">
             <milestone unit="bekker" n="219a4"/>
             <quote type="lemma">
               <lb n="14" xml:id="p716-13"/>Καὶ γὰρ ἐὰν ᾖ σκότος καὶ μηδὲν διὰ τοῦ σώματος πάσχωμεν,<note type="apparatus" n="14-16" target="#p716-13 #p716-14 #p716-15">καὶ μηδὲν — χρόνος om. K</note><note type="apparatus" n="14" target="#p716-13">σώματος iterat M, qui mox ἐν ᾖ</note>
@@ -28411,7 +28410,7 @@
               <lb n="2" xml:id="p717-1"/>ἄλλην τινὰ κίνησιν ἐκινήθημεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="246">
+          <div type="textpart" subtype="lemma" n="245">
             <milestone unit="bekker" n="219a10"/>
             <quote type="lemma">
               <lb n="3" xml:id="p717-2"/>Ἐπεὶ δὲ τὸ κινούμενον κινεῖται ἔκ τινος εἴς τι καὶ<note type="apparatus" n="3" target="#p717-2">lemma om. K</note>
@@ -28480,7 +28479,7 @@
               <lb n="29" xml:id="p718-28"/>ἔξω ἡμῶν, οὐκ ἄρα ὁ ἀριθμῶν ἐστιν ὁ χρόνος, ἀλλ’ ὁ ἀριθμούμενος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="247">
+          <div type="textpart" subtype="lemma" n="246">
             <milestone unit="bekker" n="219a13"/>
             <quote type="lemma">
               <lb n="30" xml:id="p718-29"/>Ὅση γὰρ ἡ κίνησις, τοσοῦτος καὶ ὁ χρόνος.<note type="apparatus" n="30" target="#p718-29">lemma habet G τοσοῦτον K</note>
@@ -28499,7 +28498,7 @@
               <lb n="7" xml:id="p719-6"/>ἡ κίνησις, τοσοῦτον ὑπάρχειν καὶ τὸν χρόνον ἀνάγκη.<note type="apparatus" n="7" target="#p719-6">ὑπάρχειν καὶ τὸν (τὸν om. M) χρόνον ἀνάγκη KM: ἀνάγκη ὑπάρχειν καὶ τὸν χρόνον Gt</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="50"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="248">
+          <div type="textpart" subtype="lemma" n="247">
             <milestone unit="bekker" n="219a14"/>
             <quote type="lemma">
               <lb n="8" xml:id="p719-7"/>Τὸ δὴ πρότερον καὶ ὕστερον ἐν τόπῳ πρῶτόν ἐστιν·<note type="apparatus" n="8" target="#p719-7">δὴ KM et Arist. codices EH: δὲ δὴ t ὕστερον — ἔστιν om. K</note>
@@ -28548,7 +28547,7 @@
               <lb n="18" xml:id="p720-17"/>εἶναι τὸ πρότερον καὶ τὸ ὕστερον.<note type="apparatus" n="18" target="#p720-17">εἶναί φησι t: 〈εἶπεν〉 εἶναι?</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="249">
+          <div type="textpart" subtype="lemma" n="248">
             <milestone unit="bekker" n="219a18"/>
             <quote type="lemma">
               <lb n="19" xml:id="p720-18"/>Ἀλλὰ μὴν καὶ ἐν τῷ χρόνῳ ἐστὶ τὸ πρότερον καὶ<note type="apparatus" n="19" target="#p720-18">τῷ om. Aristoteles (praeter cod. I)</note><note type="apparatus" n="19-20" target="#p720-18 #p720-19">τὸ πρότερον καὶ τὸ (τὸ om. t) ὕστερον Mt: om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="25"/>
@@ -28560,7 +28559,7 @@
               <lb n="23" xml:id="p720-22"/>χρόνῳ ἂν εἴη τὸ πρότερον καὶ τὸ ὕστερον.<note type="apparatus" n="23" target="#p720-22">alterum τὸ om. Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="250">
+          <div type="textpart" subtype="lemma" n="249">
             <milestone unit="bekker" n="219a19"/>
             <quote type="lemma">
               <lb n="24" xml:id="p720-23"/>Ἔστι δὲ τὸ πρότερον καὶ τὸ ὕστερον, ὃ μέν ποτε ὂν<note type="apparatus" n="24-25" target="#p720-23 #p720-24">καὶ — ἐστι om. K</note><note type="apparatus" n="24" target="#p720-23">ὕστερον M: ὕστερον ἐν τῇ κινήσει t, cf. Arist.</note>
@@ -28590,7 +28589,7 @@
               <lb n="13" xml:id="p721-12"/>καὶ τὰ σημεῖα τῆς γραμμῆς καὶ ἡ ἐπιφάνεια τοῦ σώματος.<note type="apparatus" n="13" target="#p721-12">ἡ om. K: αἱ ἐπιφάνειαι M</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="251">
+          <div type="textpart" subtype="lemma" n="250">
             <milestone unit="bekker" n="219a25"/>
             <quote type="lemma">
               <lb n="14" xml:id="p721-13"/>Ὁρίζομεν δὲ τῷ ἄλλο καὶ ἄλλο ὑπολαβεῖν αὐτό, καὶ<note type="apparatus" n="14-15" target="#p721-13 #p721-14">ὑπολαβεῖν — ἕτερον om. K</note><note type="apparatus" n="14" target="#p721-13">αὐτό Mt et me teste Aristotelis codices EFG: αὐτά Bekkeri Aristoteles</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="45"/>
@@ -28607,7 +28606,7 @@
               <lb n="23" xml:id="p721-22"/>τὸ τοῖς κινήμασι κίνησις, οὕτω δὴ καὶ τὸ τοῖς νῦν ὁριζόμενον χρόνος ἐστί.<note type="apparatus" n="23" target="#p721-22">δὴ KM: om. Gt τοῖς (ante νῦν) KM: τῷ Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="252">
+          <div type="textpart" subtype="lemma" n="251">
             <milestone unit="bekker" n="219a29"/>
             <quote type="lemma">
               <lb n="24" xml:id="p721-23"/>Τὸ γὰρ ὁριζόμενον 〈τῷ〉 νῦν χρόνος εἶναι δοκεῖ· καὶ<note type="apparatus" n="24-25" target="#p721-23 #p721-24">τῷ — ὑποκείσθω om. K</note><note type="apparatus" n="24" target="#p721-23">τῷ Arist.: τῶν t: om. M</note>
@@ -28627,7 +28626,7 @@
               <lb n="5" xml:id="p722-4"/>σῶμα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="253">
+          <div type="textpart" subtype="lemma" n="252">
             <milestone unit="bekker" n="219a31"/>
             <quote type="lemma">
               <lb n="6" xml:id="p722-5"/>Ἢ ὡς τὸ αὐτὸ μὲν προτέρου 〈δὲ〉 καὶ ὑστέρου τινός.<note type="apparatus" n="6" target="#p722-5">προτέρου — τινός om. K προτέρου M: μὴ προτέρου δὲ t</note>
@@ -28654,7 +28653,7 @@
               <lb n="25" xml:id="p722-24"/>οὐδὲ γὰρ παράτασις οὐδεμία, ἐν παρατάσει δὲ πᾶσα κίνησις.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="254">
+          <div type="textpart" subtype="lemma" n="253">
             <milestone unit="bekker" n="219b1"/>
             <quote type="lemma">
               <lb n="26" xml:id="p722-25"/>Τοῦτο γάρ ἐστιν ὁ χρόνος, ἀριθμὸς κινήσεως κατὰ τὸ<note type="apparatus" n="26-27" target="#p722-25 #p722-26">ἀριθμὸς — ὕστερον om. K</note>
@@ -28667,7 +28666,7 @@
             </p>
             </div>
           <pb n="723" facs="https://archive.org/download/commentariaina17akaduoft/page/n240.jpg"/>
-          <div type="textpart" subtype="lemma" n="255">
+          <div type="textpart" subtype="lemma" n="254">
             <milestone unit="bekker" n="219b2"/>
             <quote type="lemma">
               <lb n="1" xml:id="p723-0"/>Οὐκ ἄρα κίνησις ὁ χρόνος, ἀλλ’ ᾗ ἀριθμὸν ἔχει ἡ<note type="apparatus" n="1-2" target="#p723-0 #p723-1">ἀλλ’ ᾗ—κίνησις om. K</note>
@@ -28679,7 +28678,7 @@
               <lb n="5" xml:id="p723-4"/>οὐχ ᾗ κίνησίς ἐστιν, ἀλλ’ ᾗ ἠρίθμηται κατὰ τὸ πρότερον καὶ ὕστερον.<note type="apparatus" n="5" target="#p723-4">κατὰ πρότερον καὶ τὸ ὕστερον K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="256">
+          <div type="textpart" subtype="lemma" n="255">
             <milestone unit="bekker" n="219b3"/>
             <quote type="lemma">
               <lb n="6" xml:id="p723-5"/>Σημεῖον δέ· τὸ μὲν γὰρ πλεῖον καὶ ἔλαττον κρίνομεν<note type="apparatus" n="6-7" target="#p723-5 #p723-6">πλεῖον—χρόνῳ om. K</note>
@@ -28693,7 +28692,7 @@
               <lb n="12" xml:id="p723-11"/>τὶς ἄρα ἀριθμὸς ὁ χρόνος.<note type="apparatus" n="12" target="#p723-11">ὁ om. Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="257">
+          <div type="textpart" subtype="lemma" n="256">
             <milestone unit="bekker" n="219b5"/>
             <quote type="lemma">
               <lb n="13" xml:id="p723-12"/>Ἐπεὶ δὲ ὁ ἀριθμός ἐστι διχῶς· καὶ γὰρ τὸ ἀριθμούμενον<note type="apparatus" n="13" target="#p723-12">δὲ ὁ KM: δ’ t, cf. Arist.</note><note type="apparatus" n="13-14" target="#p723-12 #p723-13">καὶ γὰρ—ἀριθμοῦμεν om. K</note>
@@ -28742,7 +28741,7 @@
               <lb n="23" xml:id="p724-22"/>ἂν εἴη τὸ ἕτερον, ἀνάγκη καὶ τὸ λοιπὸν εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="258">
+          <div type="textpart" subtype="lemma" n="257">
             <milestone unit="bekker" n="219b9"/>
             <quote type="lemma">
               <lb n="24" xml:id="p724-23"/>Καὶ ὥσπερ ἡ κίνησις ἀεὶ ἄλλη 〈καὶ ἄλλη〉, καὶ ὁ χρόνος.<note type="apparatus" n="24" target="#p724-23">ἀεὶ—χρόνος om. Κ καὶ ἄλλη t: om. M et Arist. codd. GI, at cf. v. 26</note>
@@ -28756,7 +28755,7 @@
               <lb n="30" xml:id="p724-29"/>τινος ὁ χρόνος ἀριθμός, μόνης ἂν εἴη κινήσεως ἀριθμὸς ὁ χρόνος.<note type="apparatus" n="30" target="#p724-29">τινος] τις Μ</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="259">
+          <div type="textpart" subtype="lemma" n="258">
             <milestone unit="bekker" n="219b10"/>
             <quote type="lemma">
               <lb n="31" xml:id="p724-30"/>Ὁ δὲ ἅμα πᾶς χρόνος ὁ αὐτός· τὸ γὰρ νῦν τὸ αὐτὸ<note type="apparatus" n="31" target="#p724-30">δὲ KM: δ’ t</note><note type="apparatus" n="31-32" target="#p724-30 #p724-31">τὸ γὰρ—ἕτερον om. Κ</note>
@@ -28787,7 +28786,7 @@
               <lb n="15" xml:id="p725-14"/>πανταχοῦ εἷς ἂν εἴη καὶ τῇ φύσει καὶ τῷ ἀριθμῷ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="260">
+          <div type="textpart" subtype="lemma" n="259">
             <milestone unit="bekker" n="219b12"/>
             <quote type="lemma">
               <lb n="16" xml:id="p725-15"/>Τὸ δὲ νῦν ἔστι μὲν ὡς τὸ αὐτό, ἔστι δὲ ὡς οὐ τὸ αὐτό.<note type="apparatus" n="16" target="#p725-15">τῷ αὐτῷ priore loco M ἔστι δὲ — αὐτό om. Κ δὲ Μ: δ’ t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="25"/>
@@ -28897,7 +28896,7 @@
               <lb n="14" xml:id="p728-13"/>δὲ τὸ αὐτό.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="261">
+          <div type="textpart" subtype="lemma" n="260">
             <milestone unit="bekker" n="219b22"/>
             <quote type="lemma">
               <lb n="15" xml:id="p728-14"/>Τῷ δὲ φερομένῳ ἀκολουθεῖ τὸ νῦν, ὥσπερ ὁ χρόνος<note type="apparatus" n="15" target="#p728-14">τὸ δὲ K</note><note type="apparatus" n="15-16" target="#p728-14 #p728-15">ἀκολουθεῖ — κινήσει om. K</note>
@@ -28920,7 +28919,7 @@
               <lb n="30" xml:id="p728-29"/>εἴη πάντως καὶ τὸ νῦν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="262">
+          <div type="textpart" subtype="lemma" n="261">
             <milestone unit="bekker" n="219b25"/>
             <quote type="lemma">
               <lb n="31" xml:id="p728-30"/>Ἧι δὲ ἀριθμητὸν τὸ πρότερον καὶ ὕστερον, τὸ νῦν ἐστιν.<note type="apparatus" n="31" target="#p728-30">δὲ KM: δ’ t καὶ τὸ ὕστερον corr. M</note>
@@ -28938,7 +28937,7 @@
               <lb n="6" xml:id="p729-5"/>φερομένῳ ἂν τὸ νῦν ἕποιτο.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="263">
+          <div type="textpart" subtype="lemma" n="262">
             <milestone unit="bekker" n="219b26"/>
             <quote type="lemma">
               <lb n="7" xml:id="p729-6"/>Ὥστε καὶ ἐν τούτοις, ὃ μέν ποτε ὂν νῦν ἐστι, τὸ αὐτό<note type="apparatus" n="7" target="#p729-6">lemma om. t, qui superius plenius dederat</note><note type="apparatus" n="7-9" target="#p729-6 #p729-7 #p729-8">ὃ μέν—τὸ νῦν ἐστιν M: om. K</note><note type="apparatus" n="7" target="#p729-6">comma post ἐστι addidi: om. M: post ὂν distinguit Arist. cod. G, item v. 15 GKM</note>
@@ -28963,7 +28962,7 @@
               <lb n="24" xml:id="p729-23"/>ἄλλο γάρ ἐστιν αὐτῷ τὸ προτέρῳ εἶναι καὶ ἄλλο τὸ ὑστέρῳ.<note type="apparatus" n="24" target="#p729-23">τῷ ὑστέρῳ K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="264">
+          <div type="textpart" subtype="lemma" n="263">
             <milestone unit="bekker" n="219b28"/>
             <quote type="lemma">
               <lb n="25" xml:id="p729-24"/>Καὶ γνώριμον δὲ 〈μάλιστα〉 τοῦτό ἐστι· καὶ γὰρ ἡ κίνησις<note type="apparatus" n="25" target="#p729-24">δὲ om. t</note><note type="apparatus" n="25-27" target="#p729-24 #p729-25 #p729-26">μάλιστα—οὔ om. K</note><note type="apparatus" n="25" target="#p729-24">μάλιστα addidit t: om. M τοῦτό M: τοῦτ’ t</note>
@@ -28996,7 +28995,7 @@
               <lb n="18" xml:id="p730-17"/>ἐπὶ τῆς φορᾶς τῷ φερομένῳ ἡ φορὰ γνωρίζεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="265">
+          <div type="textpart" subtype="lemma" n="264">
             <milestone unit="bekker" n="219b31"/>
             <quote type="lemma">
               <lb n="19" xml:id="p730-18"/>Ἔστι μὲν οὖν ὡς τὸ αὐτὸ τὸ νῦν, ἔστι δὲ ὡς οὐ τὸ αὐτό·<note type="apparatus" n="19" target="#p730-18">ὡς] αὐτὸ ὡς M τὸ νῦν KM: νῦν t</note><note type="apparatus" n="19-20" target="#p730-18 #p730-19">ἔστι δὲ ὡς—καὶ γὰρ καὶ (cf. Arist. cod. I) τὸ φερόμενον M: om. K: λέγομενον ἀεί (at cf. Arist. cod. E. Simplic. p. 724,4), ἔστι δ’ ὡς—καὶ γὰρ τὸ φερόμενον t</note>
@@ -29009,7 +29008,7 @@
               <lb n="24" xml:id="p730-23"/>τὸ νῦν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="266">
+          <div type="textpart" subtype="lemma" n="265">
             <milestone unit="bekker" n="219b33"/>
             <quote type="lemma">
               <lb n="25" xml:id="p730-24"/>Φανερὸν δὲ καὶ ὅτι εἴτε χρόνος μὴ εἴη, τὸ νῦν οὐκ ἂν<note type="apparatus" n="25" target="#p730-24">εἴτε ὁ χρόνος t</note><note type="apparatus" n="25-26" target="#p730-24 #p730-25">μὴ εἴη, τὸ—χρόνος οὐκ ἂν εἴη om. K</note>
@@ -29031,7 +29030,7 @@
               <lb n="4" xml:id="p731-3"/>συναναιρεῖ ἄλληλα.<milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="267">
+          <div type="textpart" subtype="lemma" n="266">
             <milestone unit="bekker" n="220a1"/>
             <quote type="lemma">
               <lb n="5" xml:id="p731-4"/>Ἅμα γὰρ ὥσπερ τὸ φερόμενον καὶ ἡ φορά, οὕτω καὶ ὁ<note type="apparatus" n="5" target="#p731-4">lemma habet G</note><note type="apparatus" n="5-6" target="#p731-4 #p731-5">ὁ ἀριθμὸς ὁ τοῦ Arist.</note>
@@ -29074,7 +29073,7 @@
               <lb n="4" xml:id="p732-3"/>δὲ ὕστερον ἐν Διδύμοις, καὶ οὕτως ἐφεξῆς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="268">
+          <div type="textpart" subtype="lemma" n="267">
             <milestone unit="bekker" n="220a4"/>
             <quote type="lemma">
               <lb n="5" xml:id="p732-4"/>Καὶ συνεχής τε δὴ ὁ χρόνος τῷ νῦν, καὶ διῄρηται κατὰ<note type="apparatus" n="5" target="#p732-4">καὶ διῄρηται iterat M</note>
@@ -29125,7 +29124,7 @@
               <lb n="14" xml:id="p733-13"/>ὥσπερ εἴπομεν, διαιρεῖται τῷ νῦν.<note type="apparatus" n="14" target="#p733-13">τῷ Mt: τὸ GK</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="269">
+          <div type="textpart" subtype="lemma" n="268">
             <milestone unit="bekker" n="220a6"/>
             <quote type="lemma">
               <lb n="15" xml:id="p733-14"/>Ἀκολουθεῖ γὰρ τοῦτο τῇ φορᾷ καὶ τῷ φερομένῳ.<note type="apparatus" n="15" target="#p733-14">τοῦτο K et Arist. cod. G: καὶ τοῦτο Mt τῇ—φερομένῳ om. K</note>
@@ -29138,7 +29137,7 @@
               <lb n="20" xml:id="p733-19"/>τῇ γραμμῇ τὸ αὐτὸ ἕπεται, ὡς φθάσαντες εἴπομεν.<note type="apparatus" n="20" target="#p733-19">τὸ αὐτὸ] τοῦτο M</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="270">
+          <div type="textpart" subtype="lemma" n="269">
             <milestone unit="bekker" n="220a6"/>
             <quote type="lemma">
               <lb n="21" xml:id="p733-20"/>Καὶ γὰρ ἡ κίνησις καὶ ἡ φορὰ μία τῷ φερομένῳ,<note type="apparatus" n="21" target="#p733-20">Καὶ γὰρ (K)t: καὶ γὰρ καὶ M et Arist. cod. E, at cf. v. 24. p. 734,13</note><note type="apparatus" n="21-23" target="#p733-20 #p733-21 #p733-22">μία—λόγῳ om. K</note>
@@ -29170,7 +29169,7 @@
               <lb n="11" xml:id="p734-10"/>τὸ αὐτὸ καὶ ἐπὶ τοῦ χρόνου καὶ τοῦ νῦν.<note type="apparatus" n="11" target="#p734-10">αὐτὸ γὰρ καὶ et καὶ ἐπὶ τοῦ νῦν M</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="271">
+          <div type="textpart" subtype="lemma" n="270">
             <milestone unit="bekker" n="220a8"/>
             <quote type="lemma">
               <lb n="12" xml:id="p734-11"/>Καὶ ὁρίζει δὴ τὴν πρότερον καὶ ὕστερον κίνησιν τοῦτο.<note type="apparatus" n="12" target="#p734-11">ὁρίζει δὴ] γὰρ ὁρίζει Arist. (praeter HI) πρότερον—τοῦτο om. K</note>
@@ -29184,7 +29183,7 @@
               <lb n="18" xml:id="p734-17"/>καὶ διαιρέσεως αἴτιον τὸ φερόμενον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="272">
+          <div type="textpart" subtype="lemma" n="271">
             <milestone unit="bekker" n="220a9"/>
             <quote type="lemma">
               <lb n="19" xml:id="p734-18"/>Ἀκολουθεῖ δὲ καὶ τοῦτό πως τῇ στιγμῇ.<note type="apparatus" n="19" target="#p734-18">lemma habet G καὶ—στιγμῇ om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="10"/>
@@ -29218,7 +29217,7 @@
               <lb n="12" xml:id="p735-11"/>ἐνεργείᾳ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="273">
+          <div type="textpart" subtype="lemma" n="272">
             <milestone unit="bekker" n="220a14"/>
             <quote type="lemma">
               <lb n="13" xml:id="p735-12"/>Ὥστε ὁ χρόνος ἀριθμὸς οὐχ ὡς τῆς αὐτῆς στιγμῆς,<note type="apparatus" n="13" target="#p735-12">ὥστε K: ὥσπερ M: ὥσθ’ t</note><note type="apparatus" n="13-15" target="#p735-12 #p735-13 #p735-14">ἀριθμὸς — μᾶλλον om. K</note>
@@ -29259,7 +29258,7 @@
               <lb n="12" xml:id="p736-11"/>Λυκείῳ, τῷ δὲ ὑποκειμένῳ ὁ αὐτός.<note type="apparatus" n="12" target="#p736-11">λυκίω K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="274">
+          <div type="textpart" subtype="lemma" n="273">
             <milestone unit="bekker" n="220a16"/>
             <quote type="lemma">
               <lb n="13" xml:id="p736-12"/>Καὶ οὐχ ὡς τὰ μέρη, διά τε τὸ εἰρημένον (τῇ γὰρ<note type="apparatus" n="13-14" target="#p736-12 #p736-13">lemmatis verba Καὶ—χρήσεται habet G</note><note type="apparatus" n="13" target="#p736-12">ὡς] ὡ K</note><note type="apparatus" n="13-15" target="#p736-12 #p736-13 #p736-14">τῇ— κινήσεως om. K</note>
@@ -29303,7 +29302,7 @@
               <lb n="14" xml:id="p737-13"/>τὴν τοῦ νῦν κίνησιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="275">
+          <div type="textpart" subtype="lemma" n="274">
             <milestone unit="bekker" n="220a21"/>
             <quote type="lemma">
               <lb n="15" xml:id="p737-14"/>Ἧι μὲν οὖν πέρας τὸ νῦν, οὐ χρόνος ἀλλὰ συμβέβηκεν,<note type="apparatus" n="15" target="#p737-14">lemma om. K</note>
@@ -29374,7 +29373,7 @@
               <lb n="5" xml:id="p739-4"/>ὥστε ἀριθμεῖται μὲν ὡς ἐν κινήσει θεωρούμενα, ἀριθμεῖ δὲ τὸν χρόνον.<milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="50"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="276">
+          <div type="textpart" subtype="lemma" n="275">
             <milestone unit="bekker" n="220a24"/>
             <quote type="lemma">
               <lb n="6" xml:id="p739-5"/>Ὅτι μὲν τοίνυν ὁ χρόνος ἀριθμός ἐστι κινήσεως κατὰ<note type="apparatus" n="6" target="#p739-5">lemma om. t, qui superius plenius dederat τοίνυν K: οὖν M</note><note type="apparatus" n="6-7" target="#p739-5 #p739-6">κατὰ — φανερόν om. K</note><note type="apparatus" n="6" target="#p739-5">κατὰ Arist.: καὶ M</note>
@@ -29400,7 +29399,7 @@
               <lb n="24" xml:id="p739-23"/>συνεχὴς ἄρα καὶ ὁ χρόνος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="277">
+          <div type="textpart" subtype="lemma" n="276">
             <milestone unit="bekker" n="220a27"/>
             <quote type="lemma">
               <lb n="25" xml:id="p739-24"/>Ἐλάχιστος δὲ ἀριθμὸς ἁπλῶς μὲν ἔστιν, ἡ δυάς, τὶς δὲ<note type="apparatus" n="25" target="#p739-24">ἐλάχιστον K ἁπλῶς μὲν KM: ὁ μὲν ἁπλῶς t Arist.</note><note type="apparatus" n="25-26" target="#p739-24 #p739-25">τὶς δὲ — οὐκ ἔστιν M: om. Kt</note>
@@ -29542,7 +29541,7 @@
               <lb n="17" xml:id="p743-16"/>ὁ γʹ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="278">
+          <div type="textpart" subtype="lemma" n="277">
             <milestone unit="bekker" n="220b3"/>
             <quote type="lemma">
               <lb n="18" xml:id="p743-17"/>Ταχὺς δὲ καὶ βραδὺς οὐκ ἔστιν· οὐδὲ γὰρ ἀριθμὸς ᾧ<note type="apparatus" n="18" target="#p743-17">γὰρ KM: γὰρ ὁ t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="36"/>
@@ -29573,7 +29572,7 @@
               <lb n="5" xml:id="p744-4"/>ἄρα ὑπάρχει τῷ χρόνῳ τὸ μακρὸν καὶ τὸ βραχύ, καὶ οὐχ ᾗ ἀριθμός ἐστιν.<milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="50"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="279">
+          <div type="textpart" subtype="lemma" n="278">
             <milestone unit="bekker" n="220b5"/>
             <quote type="lemma">
               <lb n="6" xml:id="p744-5"/>Καὶ ὁ αὐτὸς δὴ πανταχοῦ ἅμα· πρότερος δὲ καὶ ὕστερος<note type="apparatus" n="6" target="#p744-5">αὐτὸ M δὴ KM: δὲ t Aristoteles (praeter E)</note><note type="apparatus" n="6-7" target="#p744-5 #p744-6">πρότερος δὲ καὶ ὕστερος KM: πρότερον δὲ καὶ ὕστερον t Aristoteles (praeter G)</note>
@@ -29585,7 +29584,7 @@
               <lb n="10" xml:id="p744-9"/>ἕτερα γὰρ ἑκάστης τὰ πέρατα.<note type="apparatus" n="10" target="#p744-9">ἕτερα t: ἑτέρα GK ἑτρ’ M ἑκάστη K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="280">
+          <div type="textpart" subtype="lemma" n="279">
             <milestone unit="bekker" n="220b8"/>
             <quote type="lemma">
               <lb n="11" xml:id="p744-10"/>Ὁ δὲ χρόνος ἀριθμός ἐστιν οὐχ ᾧ ἀριθμοῦμεν, ἀλλ’ ὁ<milestone type="alt-edition" unit="folio" ed="Trincavelli 1535" n="t 2v"/>
@@ -29599,7 +29598,7 @@
               <lb n="17" xml:id="p744-16"/>τὰ αὐτά.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="281">
+          <div type="textpart" subtype="lemma" n="280">
             <milestone unit="bekker" n="220b12"/>
             <quote type="lemma">
               <lb n="18" xml:id="p744-17"/>Ἔτι ὡς ἐνδέχεται κίνησιν εἶναι τὴν αὐτὴν καὶ μίαν<note type="apparatus" n="18" target="#p744-17">post μίαν iterat καὶ M</note>
@@ -29610,7 +29609,7 @@
               <lb n="21" xml:id="p744-20"/>ὥσπερ καὶ τὰς πολλὰς κινήσεις μίαν εἶναι τῷ εἴδει.<milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="10"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="282">
+          <div type="textpart" subtype="lemma" n="281">
             <milestone unit="bekker" n="220b14"/>
             <quote type="lemma">
               <lb n="22" xml:id="p744-21"/>Οὐ μόνον δὲ τὴν κίνησιν τῷ χρόνῳ μετροῦμεν.
@@ -29620,7 +29619,7 @@
               <lb n="24" xml:id="p744-23"/>κίνησις. καὶ εἴπομεν πῶς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="283">
+          <div type="textpart" subtype="lemma" n="282">
             <milestone unit="bekker" n="220b19"/>
             <quote type="lemma">
               <lb n="25" xml:id="p744-24"/>Καθάπερ καὶ τῷ ἀριθμητῷ τὸν ἀριθμόν, οἷον τῷ ἑνὶ<note type="apparatus" n="25" target="#p744-24">τῷ ἀριθμητῷ (sed ἀριθμῶ K) τὸν ἀριθμόν Kt: τὸν ἀριθμὸν τῷ ἀριθμῷ M ἑνὶ] ἐν K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="15"/>
@@ -29636,7 +29635,7 @@
               <lb n="2" xml:id="p745-1"/>ταῦτα ἀλλήλων.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="284">
+          <div type="textpart" subtype="lemma" n="283">
             <milestone unit="bekker" n="220b24"/>
             <quote type="lemma">
               <lb n="3" xml:id="p745-2"/>Καὶ τοῦτο εὐλόγως συμβέβηκεν· ἀκολουθεῖ γὰρ τῷ<note type="apparatus" n="3" target="#p745-2">lemmatis verba Καὶ—συμβέβηκεν habet G</note>
@@ -29657,7 +29656,7 @@
               <lb n="16" xml:id="p745-15"/>εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="285">
+          <div type="textpart" subtype="lemma" n="284">
             <milestone unit="bekker" n="220b32"/>
             <quote type="lemma">
               <lb n="17" xml:id="p745-16"/>Ἐπειδὴ δέ ἐστιν ὁ χρόνος μέτρον κινήσεως καὶ τοῦ<note type="apparatus" n="17" target="#p745-16">ἐπειδὴ (at cf. p. 749, 6. 17) δέ ἐστιν KM: Ἐπεὶ δ’ (transposito ἐστὶ post κινήσεως, cf. Arist. cod. I) t μν</note>
@@ -29808,7 +29807,7 @@
               <lb n="13" xml:id="p749-12"/>ἔστιν ὁ χρόνος μέτρον· ἐξηγητικὸν οὖν τῆς κινήσεως τὸ κινεῖσθαι.<note type="apparatus" n="13" target="#p749-12">οὖν ἐστι K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="286">
+          <div type="textpart" subtype="lemma" n="285">
             <milestone unit="bekker" n="221a4"/>
             <quote type="lemma">
               <lb n="14" xml:id="p749-13"/>Καὶ ἔστι τῇ κινήσει τὸ ἐν χρόνῳ εἶναι τὸ μετρεῖσθαι<note type="apparatus" n="14-15" target="#p749-13 #p749-14">τὸ μετρεῖσθαι — αὐτῇ om. K</note>
@@ -29845,7 +29844,7 @@
               <lb n="7" xml:id="p750-6"/>γάρ τι ἡ κίνησις.<note type="apparatus" n="7" target="#p750-6">τι K: τινι M: ἐστὶν Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="287">
+          <div type="textpart" subtype="lemma" n="286">
             <milestone unit="bekker" n="221a9"/>
             <quote type="lemma">
               <lb n="8" xml:id="p750-7"/>Τὸ γὰρ ἐν χρόνῳ εἶναι δυοῖν ἐστι θάτερον.<note type="apparatus" n="8" target="#p750-7">δυεῖν K</note>
@@ -29906,7 +29905,7 @@
               <lb n="29" xml:id="p751-28"/>ἀριθμούμενα ἐν ἀριθμῷ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="288">
+          <div type="textpart" subtype="lemma" n="287">
             <milestone unit="bekker" n="221a19"/>
             <quote type="lemma">
               <lb n="30" xml:id="p751-29"/>Φανερὸν δὲ καὶ ὅτι οὐκ ἔστι τὸ ἐν χρόνῳ εἶναι τὸ<note type="apparatus" n="30-31" target="#p751-29 #p751-30">τὸ ἐν—ἐστί om. K</note>
@@ -29922,7 +29921,7 @@
               <lb n="2" xml:id="p752-1"/>ἅμα τῇ κινήσει εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="289">
+          <div type="textpart" subtype="lemma" n="288">
             <milestone unit="bekker" n="221a21"/>
             <quote type="lemma">
               <lb n="3" xml:id="p752-2"/>Εἰ γὰρ ἔσται τὸ ἔν τινι οὕτως, πάντα τὰ πράγματα ἐν<note type="apparatus" n="3-4" target="#p752-2 #p752-3">οὕτως — κέγχρῳ om. Κ</note><note type="apparatus" n="3" target="#p752-2">οὕτως Μ: οὕτω t</note>
@@ -29959,7 +29958,7 @@
             </p>
             </div>
           <pb n="753" facs="https://archive.org/download/commentariaina17akaduoft/page/n270.jpg"/>
-          <div type="textpart" subtype="lemma" n="290">
+          <div type="textpart" subtype="lemma" n="289">
             <milestone unit="bekker" n="221a23"/>
             <quote type="lemma">
               <lb n="1" xml:id="p753-0"/>Ἀλλὰ τοῦτο μὲν συμβέβηκεν, ἐκεῖνο δ’ ἀνάγκη παρακολουθεῖν<note type="apparatus" n="1" target="#p753-0">Ἀλλὰ — συμβέβηκεν superiori lemmati addita om. hic t</note><note type="apparatus" n="1-3" target="#p753-0 #p753-1 #p753-2">ἐκεῖνο — κἀκεῖνό ἐστι om. K</note>
@@ -29978,7 +29977,7 @@
               <lb n="12" xml:id="p753-11"/>ὂν τότε ὅτε κἀκεῖνό ἐστι, λέγω δὴ τὸ συνυπάρχον αὐτῷ.<note type="apparatus" n="12" target="#p753-11">ὂν GKM: εἶναι t συνυπάρχον GK: συνυπάρχειν Mt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="291">
+          <div type="textpart" subtype="lemma" n="290">
             <milestone unit="bekker" n="221a26"/>
             <quote type="lemma">
               <lb n="13" xml:id="p753-12"/>Ἐπεὶ δέ ἐστιν ὡς ἐν ἀριθμῷ τῷ χρόνῳ, ληφθήσεταί<note type="apparatus" n="13" target="#p753-12">δ’ ἐστὶν t</note><note type="apparatus" n="13-14" target="#p753-12 #p753-13">τῷ — ὄντος om. K</note><note type="apparatus" n="13" target="#p753-12">τῷ M: τὸ ἐν t Aristot.</note>
@@ -29989,7 +29988,7 @@
               <lb n="16" xml:id="p753-15"/>τοῦ ἐν χρόνῳ ὄντος ἔσται τις πλείων χρόνος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="292">
+          <div type="textpart" subtype="lemma" n="291">
             <milestone unit="bekker" n="221a30"/>
             <quote type="lemma">
               <lb n="17" xml:id="p753-16"/>Καὶ πάσχει δή τι ὑπὸ τοῦ χρόνου.<note type="apparatus" n="17" target="#p753-16">πάσχει M et Arist. codices EH: πάσχη K: πάσχειν t</note>
@@ -30000,7 +29999,7 @@
               <lb n="20" xml:id="p753-19"/>γὰρ πάντα καὶ παρέρχεται.<note type="apparatus" n="20" target="#p753-19">πάντως K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="293">
+          <div type="textpart" subtype="lemma" n="292">
             <milestone unit="bekker" n="221b1"/>
             <quote type="lemma">
               <lb n="21" xml:id="p753-20"/>Φθορᾶς γὰρ αἴτιος καθ’ αὑτὸν μᾶλλον ὁ χρόνος· ἀριθμὸς<note type="apparatus" n="21" target="#p753-20">μᾶλλον καθ’ αὑτὸν M, cf. p. 748,20 sq.</note>
@@ -30012,7 +30011,7 @@
             </p>
             </div>
           <pb n="754" facs="https://archive.org/download/commentariaina17akaduoft/page/n271.jpg"/>
-          <div type="textpart" subtype="lemma" n="294">
+          <div type="textpart" subtype="lemma" n="293">
             <milestone unit="bekker" n="221b5"/>
             <quote type="lemma">
               <lb n="1" xml:id="p754-0"/>Σημεῖον δὲ τούτου ὅτι οὐδὲ πάσχει οὐδὲν ὑπὸ τοῦ<note type="apparatus" n="1" target="#p754-0">lemma habet G</note><note type="apparatus" n="1-2" target="#p754-0 #p754-1">ὅτι — χρόνου om. K</note><note type="apparatus" n="1" target="#p754-0">οὐδὲ GM: οὐ t</note>
@@ -30024,7 +30023,7 @@
               <lb n="5" xml:id="p754-4"/>τὰ δὲ ἀίδια οὐ γηράσκει ὑπὸ τοῦ χρόνου, τὰ ἄρα ἀίδια οὐκ ἐν χρόνῳ.<note type="apparatus" n="5" target="#p754-4">τὰ δὲ — χρόνου om. M οὐ om. G</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="295">
+          <div type="textpart" subtype="lemma" n="294">
             <milestone unit="bekker" n="221b7"/>
             <quote type="lemma">
               <lb n="6" xml:id="p754-5"/>Ἐπεὶ δέ ἐστιν ὁ χρόνος μέτρον κινήσεως, ἔστι καὶ ἠρεμίας<note type="apparatus" n="6" target="#p754-5">ἐπεὶ δέ KM et Arist. cod. E: ἐπεί (ἐπεὶ t) δ’ t et Arist. codd. FG</note><note type="apparatus" n="6-7" target="#p754-5 #p754-6">μέτρον κινήσεως — συμβεβηκός om. K</note><note type="apparatus" n="6" target="#p754-5">ἔστι (cf. p. 749,25) t et, si silentio fides, M: ἔσται Aristoteles, cf. p. 745,25. 749,32. 756,7</note>
@@ -30107,7 +30106,7 @@
               <lb n="9" xml:id="p756-8"/>τὸ κατὰ συμβεβηκός, ἀλλ’ οὐδὲ ὁ Ἀλέξανδρος αὐτοῦ μέμνηται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="296">
+          <div type="textpart" subtype="lemma" n="295">
             <milestone unit="bekker" n="221b9"/>
             <quote type="lemma">
               <lb n="10" xml:id="p756-9"/>Οὐ γὰρ ὥσπερ τὸ ἐν κινήσει ὂν ἀνάγκη κινεῖσθαι, οὕτω<milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="10"/>
@@ -30132,7 +30131,7 @@
               <lb n="27" xml:id="p756-26"/>καὶ ἠρεμίαν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="297">
+          <div type="textpart" subtype="lemma" n="296">
             <milestone unit="bekker" n="221b12"/>
             <quote type="lemma">
               <lb n="28" xml:id="p756-27"/>Οὐ γὰρ πᾶν τὸ ἠρεμοῦν, ἀλλὰ τὸ ἐστερημένον κινήσεως<note type="apparatus" n="28" target="#p756-27">πᾶν τὸ KM: πᾶν τὸ ἀκίνητον t Arist. ἠρεμοῦν (cf. Simplic. p. 743,21?) M: ἠρεμεῖ (K)t Arist.</note><note type="apparatus" n="28-29" target="#p756-27 #p756-28">ἀλλὰ — κινεῖσθαι om. K</note>
@@ -30153,7 +30152,7 @@
               <lb n="8" xml:id="p757-7"/>δέ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="298">
+          <div type="textpart" subtype="lemma" n="297">
             <milestone unit="bekker" n="221b14"/>
             <quote type="lemma">
               <lb n="9" xml:id="p757-8"/>Τὸ δὲ εἶναι ἐν ἀριθμῷ ἐστι τὸ εἶναί τινα ἀριθμὸν τοῦ<note type="apparatus" n="9" target="#p757-8">lemma om. K ἐν M: om. t</note>
@@ -30173,7 +30172,7 @@
               <lb n="21" xml:id="p757-20"/>εἶναι, τῷ εἶναί τινα χρόνον ἐν ᾧ τὸ εἶναι ἔχει ἡ ἠρεμία.<note type="apparatus" n="21" target="#p757-20">τῷ Gt: τὸ KM</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="299">
+          <div type="textpart" subtype="lemma" n="298">
             <milestone unit="bekker" n="221b16"/>
             <quote type="lemma">
               <lb n="22" xml:id="p757-21"/>Μετρήσει δ’ ὁ χρόνος τὸ κινούμενον καὶ τὸ ἠρεμοῦν,<note type="apparatus" n="22" target="#p757-21">δὲ K</note><note type="apparatus" n="22-23" target="#p757-21 #p757-22">καὶ — δὲ ἠρεμοῦν om. K</note>
@@ -30189,7 +30188,7 @@
             </p>
             </div>
           <pb n="758" facs="https://archive.org/download/commentariaina17akaduoft/page/n275.jpg"/>
-          <div type="textpart" subtype="lemma" n="300">
+          <div type="textpart" subtype="lemma" n="299">
             <milestone unit="bekker" n="221b20"/>
             <quote type="lemma">
               <lb n="1" xml:id="p758-0"/>Ὥστε ὅσα μὴ κινεῖται μήτε ἠρεμεῖ, οὐκ ἔστιν ἐν<note type="apparatus" n="1-2" target="#p758-0 #p758-1">lemmatis verba Ὥστε — οὐκ ἔστιν ἐν χρόνῳ habet G</note><note type="apparatus" n="1" target="#p758-0">μὴ] μήτε Arist. (praeter FH), cf. etiam Philop. p. 755,9</note><note type="apparatus" n="1-3" target="#p758-0 #p758-1 #p758-2">οὐκ — μέτρον om. K</note>
@@ -30219,7 +30218,7 @@
               <lb n="23" xml:id="p758-22"/>ἐξ οὗ συνήχθη τὰ μήτε κινούμενα μήτε ἠρεμοῦντα μὴ εἶναι ἐν χρόνῳ.<note type="apparatus" n="23" target="#p758-22">οὗ GKM: ἧς t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="10"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="301">
+          <div type="textpart" subtype="lemma" n="300">
             <milestone unit="bekker" n="221b23"/>
             <quote type="lemma">
               <lb n="24" xml:id="p758-23"/>Φανερὸν οὖν ὅτι οὐδὲ τὸ μὴ ὂν πᾶν ἔσται ἐν χρόνῳ.<note type="apparatus" n="24" target="#p758-23">πᾶν— χρόνῳ om. K πᾶν ἔσται M: ἔσται πᾶν t Arist.</note>
@@ -30235,7 +30234,7 @@
               <lb n="2" xml:id="p759-1"/>ἐν χρόνῳ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="302">
+          <div type="textpart" subtype="lemma" n="301">
             <milestone unit="bekker" n="221b25"/>
             <quote type="lemma">
               <lb n="3" xml:id="p759-2"/>Ὅλως γάρ, εἰ μέτρον ἐστὶν ὁ χρόνος κινήσεως καθ’<note type="apparatus" n="3" target="#p759-2">εἰ t: ἢ K: ἦ M, at cf. v.</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="16"/>
@@ -30255,7 +30254,7 @@
               <lb n="15" xml:id="p759-14"/>ἂν εἶεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="303">
+          <div type="textpart" subtype="lemma" n="302">
             <milestone unit="bekker" n="221b31"/>
             <quote type="lemma">
               <lb n="16" xml:id="p759-15"/>Τῶν δὲ μὴ ὄντων ὅσα μὲν περιέχει ὁ χρόνος, τὰ<note type="apparatus" n="16-19" target="#p759-15 #p759-16 #p759-17 #p759-18">τὰ μὲν — καὶ ἔσται om. K</note>
@@ -30284,7 +30283,7 @@
               <lb n="4" xml:id="p760-3"/>ἀμφότερα, τουτέστι καὶ ἦν πρότερον καὶ πάλιν ἔσται.<note type="apparatus" n="4" target="#p760-3">τουτέστι om. t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="304">
+          <div type="textpart" subtype="lemma" n="303">
             <milestone unit="bekker" n="222a2"/>
             <quote type="lemma">
               <lb n="5" xml:id="p760-4"/>Ὧν δὲ μὴ περιέχει μηδέν, οὔτε ἦν οὔτε ἔστιν οὔτε<note type="apparatus" n="5" target="#p760-4">ὧν (Arist. codd. HIE²G) M: *ν K: ὅσα t μὴ om. M περιέχειν K μηδὲν M et Arist. cod. H: οὐδέν K: μηδαμῇ t</note><note type="apparatus" n="5-6" target="#p760-4 #p760-5">οὔτε ἦν οὔτε ἔστιν οὔτε ἔσται M: om. K: οὔτ’ ἦν, οὔτ’ ἔσται t</note>
@@ -30304,7 +30303,7 @@
               <lb n="17" xml:id="p760-16"/>ἐν χρόνῳ, διὰ τὸ συμπαρεκτείνεσθαι τῷ παντὶ χρόνῳ τὴν ἀνυπαρξίαν αὐτοῦ.<note type="apparatus" n="17" target="#p760-16">τὴν ὑπαρξίαν K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="50"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="305">
+          <div type="textpart" subtype="lemma" n="304">
             <milestone unit="bekker" n="222a10"/>
             <quote type="lemma">
               <lb n="18" xml:id="p760-17"/>Τὸ δὲ νῦν ἐστι συνέχεια χρόνου, ὥσπερ ἐλέχθη.<note type="apparatus" n="18" target="#p760-17">lemma om. K</note>
@@ -30398,7 +30397,7 @@
             </p>
             </div>
           <pb n="763" facs="https://archive.org/download/commentariaina17akaduoft/page/n280.jpg"/>
-          <div type="textpart" subtype="lemma" n="306">
+          <div type="textpart" subtype="lemma" n="305">
             <milestone unit="bekker" n="222a13"/>
             <quote type="lemma">
               <lb n="1" xml:id="p763-0"/>Ἀλλ’ οὐχ ὥσπερ ἐπὶ τῆς στιγμῆς μενούσης φανερόν.<note type="apparatus" n="1" target="#p763-0">ἀλλ’ KM: ἀλλὰ ταῦτ’ t: ἀλλὰ τοῦτ’ Arist. μενούσης φανερόν om. K</note>
@@ -30410,7 +30409,7 @@
               <lb n="5" xml:id="p763-4"/>ληφθῆναι, τὸ μέντοι νῦν οὐχ ἕστηκεν, ἀλλ’ ἐν ῥύσει ἐστί.<note type="apparatus" n="5" target="#p763-4">οὐχ ἕστηκεν K</note><milestone type="alt-edition" unit="folio" ed="Trincavelli 1535" n="t 6v"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="307">
+          <div type="textpart" subtype="lemma" n="306">
             <milestone unit="bekker" n="222a14"/>
             <quote type="lemma">
               <lb n="6" xml:id="p763-5"/>Διαιρεῖ δὲ δυνάμει.<note type="apparatus" n="6" target="#p763-5">δὲ καὶ δυνάμει t</note>
@@ -30422,7 +30421,7 @@
               <lb n="10" xml:id="p763-9"/>μόνῃ τὸ διαιρετὸν ἔχων.<note type="apparatus" n="10" target="#p763-9">μόνον t ἔχον K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="5"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="308">
+          <div type="textpart" subtype="lemma" n="307">
             <milestone unit="bekker" n="222a14"/>
             <quote type="lemma">
               <lb n="11" xml:id="p763-10"/>Καὶ ᾗ μὲν τοιοῦτον, ἀεὶ ἕτερον τὸ νῦν.
@@ -30441,7 +30440,7 @@
               <lb n="22" xml:id="p763-21"/>ἀλλ’ ὡς ἕνα τινά, τὸν τοῦ πέρατος, τότε συνέχειά ἐστι τοῦ χρόνου.<note type="apparatus" n="22" target="#p763-21">τὸν t: τῶν GKM</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="309">
+          <div type="textpart" subtype="lemma" n="308">
             <milestone unit="bekker" n="222a15"/>
             <quote type="lemma">
               <lb n="23" xml:id="p763-22"/>Ὥσπερ ἐπὶ τῶν μαθηματικῶν γραμμῶν, ᾗ μὲν ἡ αὐτὴ<note type="apparatus" n="23-25" target="#p763-22 #p763-23 #p763-24">ᾗ μὲν — πάντῃ om. K</note><note type="apparatus" n="23" target="#p763-22">ᾗ μὲν M: οὐ γὰρ t Arist. (in ras. cod. F), at cf. Simplic. p. 748,31 καθὸ μὲν κτλ.</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="15"/>
@@ -30476,7 +30475,7 @@
               <lb n="21" xml:id="p764-20"/>γραμμὴν ἄλλως καὶ ἄλλως λαμβανόμενον.<note type="apparatus" n="21" target="#p764-20">ἀλλὰ καὶ ἄλλως G</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="310">
+          <div type="textpart" subtype="lemma" n="309">
             <milestone unit="bekker" n="222a21"/>
             <quote type="lemma">
               <lb n="22" xml:id="p764-21"/>Ἄλλο δὲ ὅταν ὁ χρόνος ὁ τούτου ἐγγὺς 〈ᾖ〉.<note type="apparatus" n="22" target="#p764-21">ᾖ t: om. KM</note>
@@ -30489,7 +30488,7 @@
               <lb n="27" xml:id="p764-26"/>εἰς αὐτὰ τοῦ χρόνου, διότι μὴ σύνεγγύς εἰσι τοῦ ἀκαριαίου νῦν.<note type="apparatus" n="27" target="#p764-26">ἐστὶ Gt</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="311">
+          <div type="textpart" subtype="lemma" n="310">
             <milestone unit="bekker" n="222a24"/>
             <quote type="lemma">
               <lb n="28" xml:id="p764-27"/>Τὸ δὲ ποτέ χρόνος ὡρισμένος πρὸς τὸ πρότερον νῦν.<note type="apparatus" n="28" target="#p764-27">πρὸς — νῦν om. K</note>
@@ -30512,7 +30511,7 @@
               <lb n="10" xml:id="p765-9"/>δὲ τὸ μέλλον ἐν ᾧ ἔσται τὸ πρᾶγμα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="312">
+          <div type="textpart" subtype="lemma" n="311">
             <milestone unit="bekker" n="222a27"/>
             <quote type="lemma">
               <lb n="11" xml:id="p765-10"/>Ἔσται ἄρα ποσός τις ἀπὸ τοῦδε χρόνος εἰς ἐκεῖνο.<note type="apparatus" n="11" target="#p765-10">ἄρα K χρόνος ἀπὸ τοῦδε M εἰς KM et Arist. cod. H: καὶ εἰς t</note>
@@ -30536,7 +30535,7 @@
               <lb n="27" xml:id="p765-26"/>μόνον εἷς ὁ χρόνος, οὐ μέντοι τῷ ἀριθμῷ, διότι καὶ ἡ κίνησις.<note type="apparatus" n="27" target="#p765-26">μέντοι] μένου, ut videtur, primitus G τῷ om. t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="313">
+          <div type="textpart" subtype="lemma" n="312">
             <milestone unit="bekker" n="222a33"/>
             <quote type="lemma">
               <lb n="28" xml:id="p765-27"/>Ἐπεὶ δὲ τὸ νῦν τελευτὴ καὶ ἀρχὴ χρόνου.<note type="apparatus" n="28" target="#p765-27">χρόνου K: τοῦ χρόνου Mt et Arist. cod. F</note>
@@ -30557,7 +30556,7 @@
               <lb n="9" xml:id="p766-8"/>ἔσται ὁ χρόνος· ὥστε οὐχ ὑπολείψει.<note type="apparatus" n="9" target="#p766-8">ὥστε γὰρ M οὔ ποτε λείψει Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="314">
+          <div type="textpart" subtype="lemma" n="313">
             <milestone unit="bekker" n="222b7"/>
             <quote type="lemma">
               <lb n="10" xml:id="p766-9"/>Τὸ δὲ ἤδη τὸ ἐγγύς ἐστι τοῦ παρόντος νῦν ἀτόμου<note type="apparatus" n="10" target="#p766-9">δ’ t</note><note type="apparatus" n="10-11" target="#p766-9 #p766-10">παρόντος—χρόνου om. K</note>
@@ -30569,7 +30568,7 @@
               <lb n="14" xml:id="p766-13"/>οὐκέτι ‘ἤδη’ λέγεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="315">
+          <div type="textpart" subtype="lemma" n="314">
             <milestone unit="bekker" n="222b12"/>
             <quote type="lemma">
               <lb n="15" xml:id="p766-14"/>Τὸ δὲ ἄρτι μόριόν τι καὶ αὐτὸ τοῦ παρεληλυθότος<note type="apparatus" n="15-16" target="#p766-14 #p766-15">τὸ δὲ ἄρτι — χρόνου M: τὸ δὲ ἄρτι μοριόν τι nec plura K: Καὶ τὸ ἄρτι, τὸ ἐγγὺς τοῦ παρόντος νῦν, καὶ (sic) μόριον τοῦ παρελθόντος κτλ. ex Arist. t</note>
@@ -30582,7 +30581,7 @@
               <lb n="20" xml:id="p766-19"/>τὸ πόρρω.<note type="apparatus" n="20" target="#p766-19">τὸ M: τοῦ Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="316">
+          <div type="textpart" subtype="lemma" n="315">
             <milestone unit="bekker" n="222b14"/>
             <quote type="lemma">
               <lb n="21" xml:id="p766-20"/>Τὸ δ’ ἐξαίφνης τὸ ἐν ἀναισθήτῳ χρόνῳ διὰ σμικρότητα<note type="apparatus" n="21" target="#p766-20">lemma om. K</note><note type="apparatus" n="21-22" target="#p766-20 #p766-21">σμικρότητα (cf. p. 262,28) M: μικρότητα t</note>
@@ -30597,7 +30596,7 @@
             </p>
             </div>
           <pb n="767" facs="https://archive.org/download/commentariaina17akaduoft/page/n284.jpg"/>
-          <div type="textpart" subtype="lemma" n="317">
+          <div type="textpart" subtype="lemma" n="316">
             <milestone unit="bekker" n="222b16"/>
             <quote type="lemma">
               <lb n="1" xml:id="p767-0"/>Μεταβολὴ δὲ πᾶσα φύσει ἐκστατικόν.
@@ -30607,7 +30606,7 @@
               <lb n="3" xml:id="p767-2"/>τοῦτο, ὅτι διὰ τοῦτο εἶπον ἐκστάν, διότι πᾶσα μεταβολὴ ἐκστατικόν.<note type="apparatus" n="3" target="#p767-2">prius τοῦτο om. K, qui mox ἐκστᾶν</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="40"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="318">
+          <div type="textpart" subtype="lemma" n="317">
             <milestone unit="bekker" n="222b16"/>
             <quote type="lemma">
               <lb n="4" xml:id="p767-3"/>Ἐν δὲ τῷ χρόνῳ πάντα γίνεται καὶ φθείρεται.<note type="apparatus" n="4" target="#p767-3">Ἐν] *ὐ K</note><note type="apparatus" n="4" target="#p767-3">πάντα — φθείρεται om. K</note>
@@ -30629,7 +30628,7 @@
               <lb n="18" xml:id="p767-17"/>κατὰ συμβεβηκὸς δὲ γενέσεως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="319">
+          <div type="textpart" subtype="lemma" n="318">
             <milestone unit="bekker" n="222b22"/>
             <quote type="lemma">
               <lb n="19" xml:id="p767-18"/>Σημεῖον δὲ ἱκανὸν ὅτι γίνεται μὲν οὐδὲν ἄνευ τοῦ<note type="apparatus" n="19-20" target="#p767-18 #p767-19">ὅτι — πράττειν om. K</note><milestone type="alt-edition" unit="folio" ed="Trincavelli 1535" n="t 7v"/>
@@ -30671,7 +30670,7 @@
               <lb n="20" xml:id="p768-19"/>τὸ μηδὲν αὐτῶν ἀπειροδύναμον εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="320">
+          <div type="textpart" subtype="lemma" n="319">
             <milestone unit="bekker" n="222b30"/>
             <quote type="lemma">
               <lb n="21" xml:id="p768-20"/>Τούτων δὲ ἡμῖν οὕτως διωρισμένων φανερὸν ὅτι πᾶσα<note type="apparatus" n="21" target="#p768-20">lemma om. K δὲ M: δ’ t οὕτως M: οὕτω t διωρισμένων (cf. Diels z. Textgesch. p. 18) M: διηριθμημένων t</note><note type="apparatus" n="21-22" target="#p768-20 #p768-21">πᾶσα μεταβολὴ καὶ πᾶν (cf. Themist. p. 336,6) M: ἅπασαν μεταβολὴν, καὶ ἅπαν t</note>
@@ -30770,7 +30769,7 @@
               <lb n="3" xml:id="p771-2"/>ἀνάγκη πᾶσα δηλονότι τούτων ἀναιρεθεισῶν πᾶσαν ἀνῃρῆσθαι κίνησιν.<note type="apparatus" n="3" target="#p771-2">ἀναιρεῖσθαι Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="321">
+          <div type="textpart" subtype="lemma" n="320">
             <milestone unit="bekker" n="222b31"/>
             <quote type="lemma">
               <lb n="4" xml:id="p771-3"/>Τὸ γὰρ θᾶττον καὶ τὸ βραδύτερον κατὰ πᾶσάν ἐστι<note type="apparatus" n="4" target="#p771-3">τὸ (post καὶ) KM: om. t Arist., at cf. p. 772,10</note><note type="apparatus" n="4-5" target="#p771-3 #p771-4">βραδύτερον — μεταβολήν om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
@@ -30784,7 +30783,7 @@
               <lb n="10" xml:id="p771-9"/>ἐν ταῖς καθ’ ἕκαστα ἰδεῖν ἔστιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="322">
+          <div type="textpart" subtype="lemma" n="321">
             <milestone unit="bekker" n="222b33"/>
             <quote type="lemma">
               <lb n="11" xml:id="p771-10"/>Λέγω δὲ θᾶττον κινεῖσθαι τὸ πρότερον μεταβάλλον<note type="apparatus" n="11-13" target="#p771-10 #p771-11 #p771-12">λέγω δὲ — κινούμενον (sed κατὰ — κινούμενον om. K) KM: ἐκεῖνό φησι λέγω θᾶττον κινεῖσθαι, τὸ πρότερον μεταβάλλον εἰς τὸ ὑποκείμενον t</note>
@@ -30826,7 +30825,7 @@
               <lb n="14" xml:id="p772-13"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="323">
+          <div type="textpart" subtype="lemma" n="322">
             <milestone unit="bekker" n="223a4"/>
             <quote type="lemma">
               <lb n="15" xml:id="p772-14"/>Ἀλλὰ μὴν τό γε πρότερον ἐν χρόνῳ ἐστίν.<note type="apparatus" n="15-24" target="#p772-14 #p772-15 #p772-16 #p772-17 #p772-18 #p772-19 #p772-20 #p772-21 #p772-22 #p772-23">Ἀλλὰ μὴν — ἄρα τὸ νῦν descripsi ex KM (sed v.</note><note type="apparatus" n="15" target="#p772-14">iterat πρότερον initio versus M, om. ἐν χρόνῳ ἐστίν K; v.</note>
@@ -30837,7 +30836,7 @@
               <lb n="18" xml:id="p772-17"/>ἐφεξῆς κατασκευάζει.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="324">
+          <div type="textpart" subtype="lemma" n="323">
             <milestone unit="bekker" n="223a5"/>
             <quote type="lemma">
               <lb n="19" xml:id="p772-18"/>Πρότερον γὰρ καὶ ὕστερον λέγομεν κατὰ τὴν πρὸς τὸ<note type="apparatus" n="19-20" target="#p772-18 #p772-19">om. κατὰ—ἀπόστασιν K; v.</note>
@@ -30848,7 +30847,7 @@
               <lb n="22" xml:id="p772-21"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="325">
+          <div type="textpart" subtype="lemma" n="324">
             <milestone unit="bekker" n="223a6"/>
             <quote type="lemma">
               <lb n="23" xml:id="p772-22"/>Τὸ δὲ νῦν ὅρος τοῦ παρήκοντος καὶ τοῦ μέλλοντος.
@@ -30858,7 +30857,7 @@
             </p>
             </div>
           <pb n="773" facs="https://archive.org/download/commentariaina17akaduoft/page/n290.jpg"/>
-          <div type="textpart" subtype="lemma" n="326">
+          <div type="textpart" subtype="lemma" n="325">
             <milestone unit="bekker" n="223a8"/>
             <quote type="lemma">
               <lb n="1" xml:id="p773-0"/>Ἐν ᾧ γὰρ τὸ νῦν, καὶ ἡ τοῦ νῦν ἀπόστασις.
@@ -30872,7 +30871,7 @@
               <lb n="7" xml:id="p773-6"/>νῦν, καὶ τὸ πρότερον ἄρα καὶ τὸ ὕστερον ἐν χρόνῳ ἂν εἴη.<note type="apparatus" n="7" target="#p773-6">τὸ (ante ὕστερον) om. G</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="327">
+          <div type="textpart" subtype="lemma" n="326">
             <milestone unit="bekker" n="223a8"/>
             <quote type="lemma">
               <lb n="8" xml:id="p773-7"/>Ἐναντίως δὲ λέγεται τὸ πρότερον κατά τε τὸν παρεληλυθότα<note type="apparatus" n="8-9" target="#p773-7 #p773-8">τὸ πρότερον — χρόνον om. K</note>
@@ -30886,7 +30885,7 @@
               <lb n="14" xml:id="p773-13"/>διορίζεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="328">
+          <div type="textpart" subtype="lemma" n="327">
             <milestone unit="bekker" n="223a13"/>
             <quote type="lemma">
               <lb n="15" xml:id="p773-14"/>Ὥστε ἐπεὶ τὸ μὲν πρότερον ἐν χρόνῳ, πάσῃ δὲ ἀκολουθεῖ<note type="apparatus" n="15-16" target="#p773-14 #p773-15">πάσῃ — πρότερον om. K</note><note type="apparatus" n="15" target="#p773-14">δὲ M: δ’ t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="20"/>
@@ -30898,7 +30897,7 @@
               <lb n="19" xml:id="p773-18"/>τὸ ὕστερον ἐν χρόνῳ ἐστί, πᾶσα ἄρα κίνησις ἐν χρόνῳ ἐστίν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="329">
+          <div type="textpart" subtype="lemma" n="328">
             <milestone unit="bekker" n="223a16"/>
             <quote type="lemma">
               <lb n="20" xml:id="p773-19"/>Ἄξιον δὲ ἐπισκέψεως καὶ πῶς ποτε ἔχει ὁ χρόνος πρὸς<note type="apparatus" n="20-21" target="#p773-19 #p773-20">καὶ — ψυχήν om. K</note>
@@ -30908,7 +30907,7 @@
               <lb n="22" xml:id="p773-21"/>Ἐντεῦθεν τὰς εἰρημένας ἀπορίας ἐκτίθεται.<note type="apparatus" n="22" target="#p773-21">ἐντεῦθεν — ἐκτίθεται diductis litteris in ipso Aristotelis textu ante ἄξιον δὲ ἐπισκέψεως κτλ. exhibet G ἐκτίθεται GKM: ἄρχεται t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="330">
+          <div type="textpart" subtype="lemma" n="329">
             <milestone unit="bekker" n="223a17"/>
             <quote type="lemma">
               <lb n="23" xml:id="p773-22"/>Καὶ διὰ τί ἐν παντὶ δοκεῖ εἶναι χρόνος.<note type="apparatus" n="23" target="#p773-22">lemma om. t, qui superius (v. 15) usque ad οὐδ’ ἀριθμός (p. 223a 24) continuaverat παντὶ M: ἅπαν (cf. Aristotelis cod. H) K εἶναι χρόνος (ὁ χρόνος Aristoteles praeter FG) om. K: εἶναι δοκεῖ ὁ χρόνος in superiore lemmate dederat t</note>
@@ -30918,7 +30917,7 @@
             </p>
             </div>
           <pb n="774" facs="https://archive.org/download/commentariaina17akaduoft/page/n291.jpg"/>
-          <div type="textpart" subtype="lemma" n="331">
+          <div type="textpart" subtype="lemma" n="330">
             <milestone unit="bekker" n="223a18"/>
             <quote type="lemma">
               <lb n="1" xml:id="p774-0"/>Ἢ ὅτι κινήσεώς τι πάθος ἢ ἕξις ἐστίν.<note type="apparatus" n="1" target="#p774-0">lemma habet G ἡ (sic) ἕξις ἐστίν (cf. Themist. p. 337,6) KM: ἐστὶν ἢ ἕξις G: om. hic (cf. ad p. 773,23) t: ἢ ἕξις Arist. codices (etiam G)</note>
@@ -30930,7 +30929,7 @@
               <lb n="5" xml:id="p774-4"/>ἐν πᾶσίν ἐστι τούτοις.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="332">
+          <div type="textpart" subtype="lemma" n="331">
             <milestone unit="bekker" n="223a19"/>
             <quote type="lemma">
               <lb n="6" xml:id="p774-5"/>Ταῦτα δὲ κινητὰ πάντα· ἐν τόπῳ γὰρ πάντα.
@@ -30967,7 +30966,7 @@
               <lb n="5" xml:id="p775-4"/>καὶ τοῦ κινητοῦ. ἐφεξῆς δὲ τὴν δευτέραν τίθησιν ἀπορίαν καὶ ἐπιλύεται.<note type="apparatus" n="5" target="#p775-4">δευτέραν τίθησιν KM: προτέραν Gt καὶ KM: η η τιθεὶς Gt</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="50"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="333">
+          <div type="textpart" subtype="lemma" n="332">
             <milestone unit="bekker" n="223a24"/>
             <quote type="lemma">
               <lb n="6" xml:id="p775-5"/>Ἀριθμὸς γὰρ ἢ τὸ ἠριθμημένον ἢ τὸ ἀριθμητόν.
@@ -30982,7 +30981,7 @@
               <lb n="13" xml:id="p775-12"/>ψυχῆς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="334">
+          <div type="textpart" subtype="lemma" n="333">
             <milestone unit="bekker" n="223a26"/>
             <quote type="lemma">
               <lb n="14" xml:id="p775-13"/>Ἀλλ’ ἢ τοῦτο ὅ ποτε ὄν ἐστι χρόνος, οἷον εἰ ἐνδέχεται<note type="apparatus" n="14" target="#p775-13">lemma om. t, qui superius plenius dederat ἢ M: ἢ K ὁπότε M χρόνος KM: ὁ χρόνος Arist., cf. v. 23</note><note type="apparatus" n="14-15" target="#p775-13 #p775-14">οἷον—ψυχῆς M: om. K</note>
@@ -30995,7 +30994,7 @@
               <lb n="19" xml:id="p775-18"/>ἐνδείκνυται ὅτι καὶ ἡ κίνησις ἀναιρεῖται τῆς ψυχῆς ἀνῃρημένης.<note type="apparatus" n="19" target="#p775-18">ἀνῃρημένης M: ἀνηρημένοις K: ἀναιρουμένης Gt</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="335">
+          <div type="textpart" subtype="lemma" n="334">
             <milestone unit="bekker" n="223a28"/>
             <quote type="lemma">
               <lb n="20" xml:id="p775-19"/>Τὸ δὲ πρότερον καὶ ὕστερον ἐν κινήσει ἐστί, χρόνος<note type="apparatus" n="20-21" target="#p775-19 #p775-20">ἐν— ἀριθμητά ἐστιν om. K</note>
@@ -31016,7 +31015,7 @@
               <lb n="4" xml:id="p776-3"/>ὡς ἐν ὑποκειμένῳ καὶ ὁ χρόνος οὕτως ἂν εἴη ἐν τῇ κινήσει.<note type="apparatus" n="4" target="#p776-3">ἐν ὑποκειμένου K, qui οὕτως om.</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="336">
+          <div type="textpart" subtype="lemma" n="335">
             <milestone unit="bekker" n="223a29"/>
             <quote type="lemma">
               <lb n="5" xml:id="p776-4"/>Ἀπορήσειε δ’ ἄν τις καὶ ποίας κινήσεως ἀριθμός ἐστιν<note type="apparatus" n="5" target="#p776-4">lemma om. K</note><note type="apparatus" n="5-6" target="#p776-4 #p776-5">ἀριθμός ἐστιν ὁ χρόνος M: ὁ χρόνος ἀριθμός t, at cf. Diels ad Simplic. p. 761,10</note>
@@ -31191,7 +31190,7 @@
               <lb n="24" xml:id="p780-23"/>λέγω δὴ τῆς ψυχῆς, ἑνὸς ἀεὶ καὶ τοῦ αὐτοῦ ὄντος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="337">
+          <div type="textpart" subtype="lemma" n="336">
             <milestone unit="bekker" n="223a30"/>
             <quote type="lemma">
               <lb n="25" xml:id="p780-24"/>Ἢ ὁποιασοῦν.<note type="apparatus" n="25" target="#p780-24">lemma habet G</note>
@@ -31201,7 +31200,7 @@
               <lb n="27" xml:id="p780-26"/>ὁ χρόνος, οὐ τῆσδε ἢ τῆσδε, ἀλλ’ ἁπλῶς πάσης κινήσεως ᾗ κίνησίς ἐστι.<milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="15"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="338">
+          <div type="textpart" subtype="lemma" n="337">
             <milestone unit="bekker" n="223a33"/>
             <quote type="lemma">
               <lb n="28" xml:id="p780-27"/>Διὸ κινήσεώς ἐστιν ἁπλῶς ἀριθμὸς συνεχοῦς, ἀλλ’<note type="apparatus" n="28" target="#p780-27">ἐστι post ἀριθμὸς traicit t, cf. Arist. libri</note><note type="apparatus" n="28-29" target="#p780-27 #p780-28">ἁπλῶς — τινός om. K</note>
@@ -31221,7 +31220,7 @@
               <lb n="5" xml:id="p781-4"/>ὁ χρόνος μετρεῖ, τὸ πρότερον αὐτῆς καὶ τὸ ὕστερον μετρῶν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="339">
+          <div type="textpart" subtype="lemma" n="338">
             <milestone unit="bekker" n="223b1"/>
             <quote type="lemma">
               <lb n="6" xml:id="p781-5"/>Ἀλλ’ ἔστι νῦν κεκινῆσθαι καὶ ἄλλο.<note type="apparatus" n="6" target="#p781-5">κεκινῆσθαι t: κεκινεῖσθαι Κ: καὶ κινεῖσθαι (Simplic. p. 763,30) M, cf. Arist. libri ἄλλα Arist. (sed ἄλλο me teste GF¹ corr. E, ἄλλως F²), at cf. Philop. p. 776,18. Simplic. l. c. 7 ἡ δευτέρα KM: οὖν ἡ Gt ὅτι οὐκ ἐν Μ</note>
@@ -31234,7 +31233,7 @@
               <lb n="11" xml:id="p781-10"/>ὅτι εἷς ἐστι χρόνος τῶν ἴσων καὶ ἅμα γινομένων κινήσεων μετρητικός.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="340">
+          <div type="textpart" subtype="lemma" n="339">
             <milestone unit="bekker" n="223b4"/>
             <quote type="lemma">
               <lb n="12" xml:id="p781-11"/>Εἰ γὰρ εἶεν κύνες, οἱ δὲ ἵπποι, ἑκάτεροι δὲ ἑπτά, ὁ<note type="apparatus" n="12" target="#p781-11">δὲ utrobique K: δ’ Mt</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
@@ -31247,7 +31246,7 @@
               <lb n="17" xml:id="p781-16"/>εἷς καὶ ὁ αὐτὸς χρόνος μετρητικός.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="341">
+          <div type="textpart" subtype="lemma" n="340">
             <milestone unit="bekker" n="223b7"/>
             <quote type="lemma">
               <lb n="18" xml:id="p781-17"/>Ἀλλ’ ἡ μὲν ταχεῖα ἴσως ἡ δ’ οὔ, καὶ ἡ μὲν φορὰ ἡ δὲ<note type="apparatus" n="18-19" target="#p781-17 #p781-18">ἡ δ’ οὔ — ἀλλοίωσις om. K</note><note type="apparatus" n="18" target="#p781-17">δὲ Μ: δ’ t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="35"/>
@@ -31264,7 +31263,7 @@
             </p>
             </div>
           <pb n="782" facs="https://archive.org/download/commentariaina17akaduoft/page/n299.jpg"/>
-          <div type="textpart" subtype="lemma" n="342">
+          <div type="textpart" subtype="lemma" n="341">
             <milestone unit="bekker" n="223b10"/>
             <quote type="lemma">
               <lb n="1" xml:id="p782-0"/>Καὶ διὰ τοῦτο αἱ μὲν κινήσεις ἕτεραι καὶ χωρίς, ὁ δὲ
@@ -31280,7 +31279,7 @@
               <lb n="9" xml:id="p782-8"/>αὐτὸς ἀριθμὸς μετρητικός ἐστιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="343">
+          <div type="textpart" subtype="lemma" n="342">
             <milestone unit="bekker" n="223b12"/>
             <quote type="lemma">
               <lb n="10" xml:id="p782-9"/>Ἐπεὶ δέ ἐστι φορὰ καὶ ταύτης ἡ κύκλῳ, ἀριθμεῖται<note type="apparatus" n="10" target="#p782-9">δέ KM: δ’ t</note><note type="apparatus" n="10-11" target="#p782-9 #p782-10">καὶ—συγγενεῖ om. K</note>
@@ -31303,7 +31302,7 @@
               <lb n="25" xml:id="p782-24"/>μετρεῖται, ὃ πρώτως ὑπὸ τοῦ ἀνομογενοῦς μετρεῖται.<note type="apparatus" n="25" target="#p782-24">μετρεῖται (post ἀνομογενοῦς) om. K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="344">
+          <div type="textpart" subtype="lemma" n="343">
             <milestone unit="bekker" n="223b16"/>
             <quote type="lemma">
               <lb n="26" xml:id="p782-25"/>Τοῦτο δ’ ἐστίν, ὅτι τῆς ὡρισμένης κινήσεως χρόνῳ<note type="apparatus" n="26" target="#p782-25">Τοῦτο δ’ ἐστίν om. K τῆς KM: ὑπὸ τῆς t, sed praepositionem neque Alexander in suo Aristotele invenerat, neque Simplicius (p. 769,15 sqq.) in omnibus libris</note>
@@ -31321,7 +31320,7 @@
               <lb n="5" xml:id="p783-4"/>ἀντιμετροῦνται ὑπ’ ἀλλήλων ὅ τε χρόνος καὶ ἡ κίνησις.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="345">
+          <div type="textpart" subtype="lemma" n="344">
             <milestone unit="bekker" n="223b18"/>
             <quote type="lemma">
               <lb n="6" xml:id="p783-5"/>Εἰ οὖν τὸ πρῶτον μέτρον πάντων τῶν συγγενῶν, ἡ<note type="apparatus" n="6-7" target="#p783-5 #p783-6">πάντων — μάλιστα om. K</note>
@@ -31334,7 +31333,7 @@
               <lb n="11" xml:id="p783-10"/>ὃς μέτρον ἐστὶ παντὸς τοῦ χρόνου.<note type="apparatus" n="11" target="#p783-10">τοῦ παντὸς χρόνου t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="346">
+          <div type="textpart" subtype="lemma" n="345">
             <milestone unit="bekker" n="223b19"/>
             <quote type="lemma">
               <lb n="12" xml:id="p783-11"/>Ὅτι ἀριθμὸς ὁ ταύτης γνωριμώτατος.<note type="apparatus" n="12" target="#p783-11">lemma habet G ἀριθμὸς ὁ GKM: ὁ ἀριθμὸς t: ὁ ἀριθμὸς ὁ Arist., at cf. Arist. cod. E. Simplic. p. 768,26 γνωριμώτατος t</note>
@@ -31349,7 +31348,7 @@
               <lb n="19" xml:id="p783-18"/>καὶ τὸ γνώριμον ταύτης μάλιστα.<note type="apparatus" n="19" target="#p783-18">γνώριμον KM: γνωριμώτατον Gt, at cf. p. 777,18. 32</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="347">
+          <div type="textpart" subtype="lemma" n="346">
             <milestone unit="bekker" n="223b21"/>
             <quote type="lemma">
               <lb n="20" xml:id="p783-19"/>Διὸ καὶ δοκεῖ ὁ χρόνος εἶναι ἡ τῆς σφαίρας κίνησις.<note type="apparatus" n="20" target="#p783-19">ἡ τῆς σφαίρας κίνησις om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="25"/>
@@ -31361,7 +31360,7 @@
               <lb n="24" xml:id="p783-23"/>ταύτῃ μετρεῖται ὁ χρόνος, αὐτὸ τοῦτο εἶναι τὸν χρόνον ὑπενόησαν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="348">
+          <div type="textpart" subtype="lemma" n="347">
             <milestone unit="bekker" n="223b23"/>
             <quote type="lemma">
               <lb n="25" xml:id="p783-24"/>Διὰ δὲ τοῦτο καὶ τὸ εἰωθὸς λέγεσθαι συμβαίνει· φασὶ<note type="apparatus" n="25-26" target="#p783-24 #p783-25">καὶ — πράγματα om. K</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="30"/>
@@ -31377,7 +31376,7 @@
               <lb n="2" xml:id="p784-1"/>κύκλον εἶναι, διότι μέτρον ἐστὶ τῆς κύκλῳ κινήσεως.<note type="apparatus" n="2" target="#p784-1">ὅτι μέτρον K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="349">
+          <div type="textpart" subtype="lemma" n="348">
             <milestone unit="bekker" n="223b25"/>
             <quote type="lemma">
               <lb n="3" xml:id="p784-2"/>Καὶ τῶν ἄλλων τῶν κίνησιν ἐχόντων φυσικήν.<note type="apparatus" n="3" target="#p784-2">κίνησιν — φυσικήν om. K</note>
@@ -31387,7 +31386,7 @@
               <lb n="5" xml:id="p784-4"/>εἶναί φασι, φυτῶν ζῴων μετάλλων καὶ τῶν λοιπῶν.<note type="apparatus" n="5" target="#p784-4">μετ’ ἄλλων K</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="350">
+          <div type="textpart" subtype="lemma" n="349">
             <milestone unit="bekker" n="223b26"/>
             <quote type="lemma">
               <lb n="6" xml:id="p784-5"/>Τοῦτο δὲ ὅτι πάντα ταῦτα χρόνῳ κρίνεται.<note type="apparatus" n="6" target="#p784-5">πάντα ταῦτα KM: ταῦτα πάντα τῷ t Arist.</note>
@@ -31403,7 +31402,7 @@
               <lb n="14" xml:id="p784-13"/>κύκλος τις εἶναι νομίζεται.<note type="apparatus" n="14" target="#p784-13">κύκλος τις GM: τίς κύκλος t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="351">
+          <div type="textpart" subtype="lemma" n="350">
             <milestone unit="bekker" n="223b33"/>
             <quote type="lemma">
               <lb n="15" xml:id="p784-14"/>Παρὰ γὰρ τὸ μετροῦν οὐδὲν ἄλλο παρεμφαίνεται τὸ<note type="apparatus" n="15" target="#p784-14">lemma om. K μετροῦν M et Arist. cod. F: μέτρον t</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="45"/>
@@ -31420,7 +31419,7 @@
               <lb n="24" xml:id="p784-23"/>χρόνον φασί.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="352">
+          <div type="textpart" subtype="lemma" n="351">
             <milestone unit="bekker" n="224a2"/>
             <quote type="lemma">
               <lb n="25" xml:id="p784-24"/>Λέγεται δὲ ὀρθῶς καὶ ὅτι ὁ ἀριθμὸς μὲν ὁ αὐτὸς ὁ ἐκ<note type="apparatus" n="25" target="#p784-24">δ’ M</note><note type="apparatus" n="25-27" target="#p784-24 #p784-25 #p784-26">ὁ ἀριθμὸς — αὐτά om. K</note><note type="apparatus" n="25" target="#p784-24">ἐκ M: om. t Arist.: num καὶ?</note>
@@ -31445,7 +31444,7 @@
               <lb n="11" xml:id="p785-10"/>οὐδὲ δέκα τὰ αὐτά, οἷον ζῷα ἢ ἁπλῶς σώματα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="353">
+          <div type="textpart" subtype="lemma" n="352">
             <milestone unit="bekker" n="224a4"/>
             <quote type="lemma">
               <lb n="12" xml:id="p785-11"/>Ὥσπερ οὐδὲ τρίγωνα τὰ αὐτὰ τὸ ἰσόπλευρον καὶ τὸ
@@ -31456,7 +31455,7 @@
               <lb n="15" xml:id="p785-14"/>οἱ δέκα ἵπποι τοῖς δέκα προβάτοις οἱ αὐτοί.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="354">
+          <div type="textpart" subtype="lemma" n="353">
             <milestone unit="bekker" n="224a5"/>
             <quote type="lemma">
               <lb n="16" xml:id="p785-15"/>Καίτοι σχῆμά γε τὸ αὐτό, ὅτι τρίγωνα ἄμφω.<note type="apparatus" n="16" target="#p785-15">σχήματά γε τὰ αὐτὰ M</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1535" n="10"/>
@@ -31467,7 +31466,7 @@
               <lb n="19" xml:id="p785-18"/>ὁρισμὸν ἐπιδέχονται.<note type="apparatus" n="19" target="#p785-18">ἐπιδεχόμενα t</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="355">
+          <div type="textpart" subtype="lemma" n="354">
             <milestone unit="bekker" n="224a6"/>
             <quote type="lemma">
               <lb n="20" xml:id="p785-19"/>Ταὐτὸν γὰρ λέγεται οὗ μὴ διαφέρει διαφορᾷ, ἀλλ’ οὐχὶ<note type="apparatus" n="20" target="#p785-19">λέγει K διαφορὰ K</note>
@@ -31485,7 +31484,7 @@
             </p>
             </div>
           <pb n="786" facs="https://archive.org/download/commentariaina17akaduoft/page/n303.jpg"/>
-          <div type="textpart" subtype="lemma" n="356">
+          <div type="textpart" subtype="lemma" n="355">
             <milestone unit="bekker" n="224a9"/>
             <quote type="lemma">
               <lb n="1" xml:id="p786-0"/>Ἀλλ’ ἐν τῇ αὐτῇ διαιρέσει καὶ μιᾷ.<note type="apparatus" n="1" target="#p786-0">καὶ μιᾷ om. K</note>
@@ -31502,7 +31501,7 @@
               <lb n="10" xml:id="p786-9"/>ἀλλὰ τὸ μὲν ὑπ’ ἄλλο τὸ δὲ ὑπ’ ἄλλο.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="357">
+          <div type="textpart" subtype="lemma" n="356">
             <milestone unit="bekker" n="224a12"/>
             <quote type="lemma">
               <lb n="11" xml:id="p786-10"/>Καὶ ἀριθμὸς δὲ ὁ αὐτός· οὐ γὰρ διαφέρει ἀριθμοῦ διαφορᾷ<note type="apparatus" n="11" target="#p786-10">lemmatis verba Καὶ — αὐτός habet G ἀριθμὸς KM: ὁ ἀριθμὸς Gt δὲ GKM: δὴ t, sed δὲ Arist. cod. H οὐ] καὶ M</note><note type="apparatus" n="11-13" target="#p786-10 #p786-11 #p786-12">διαφέρει — διαφέρει om. K</note>

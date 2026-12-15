@@ -60,6 +60,7 @@
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) corrected: the automatic division had closed every lemma after its first printed line, leaving the remaining lines of lemmata printed over two or more lines at the head of the following paragraph. Candidates were found from the letter-spacing of the lines on the page images (lemmata are printed spaced) and from the line geometry (centred last line, indented paragraph start), and every candidate was decided on the page image (Claude work teams; about 7,700 places in the corpus); the lines so decided are now inside the quotation, with pb inside the quotation where a lemma runs on to the next page. Where the lemma runs on in the same line as the commentary (Stephanus in De interpretatione), the quotation ends after the last spaced word and the paragraph continues in the same line without a new lb; where no lemma is printed and the paraphrase follows the Bekker reference directly (Michael in De partibus animalium from p. 37), the quotation is dropped and the division kept; centred last lines the edition does not count are inside the quotation as unnumbered lines.</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 52 errors of the transcription corrected; 7 evident misprints of the edition given as choice/sic/corr; 5 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 2 lemmata misprinted in the edition, kept as printed and given with the right reference (sic/corr), checked on the page images: p. 65 (324b26 for 344b26), p. 140 (353a32 for 355a32).</change>
+      <change when="2026-12-15" who="#NI">The lemma of p. 92, l. 2 (348a14) and its commentary, which had been split into two divisions, joined into one (checked on the page image); the following lemmata of the chapter renumbered in sequence.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -4905,8 +4906,6 @@
               <quote type="lemma">
                 <lb n="2" xml:id="p92-1"/>Τοῖς μὲν οὖν δοκοῦσι τοῦ πάθους αἴτιον εἶναι.<note type="apparatus" n="2" target="#p92-1">δοκοῦσι] δοκεῖ Ar. (cf. Ol. p. 94, 20)</note>
               </quote>
-            </div>
-            <div type="textpart" subtype="lemma" n="2">
               <p>
                 <lb n="3" xml:id="p92-2"/>Τοῦτο εἰπὼν ὁ Ἀριστοτέλης δύο τινὰ παράδοξα ἕπεσθαι τῷ λόγῳ τῆς
                 <lb n="4" xml:id="p92-3"/>χαλάζης, ἓν μὲν τὸ ἐν ταῖς ἀλεειναῖς ὥραις καὶ χώραις αὐτὴν μᾶλλον
@@ -5009,7 +5008,7 @@
                 <lb n="19" xml:id="p94-18"/>καὶ πάχνης καὶ δρόσου λόγος.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="3">
+            <div type="textpart" subtype="lemma" n="2">
               <milestone unit="bekker" n="348a14"/>
               <quote type="lemma">
                 <lb n="20" xml:id="p94-19"/>Τοῖς μὲν οὖν δοκεῖ τοῦ πάθους αἴτιον εἶναι.
@@ -5018,7 +5017,7 @@
                 <lb n="21" xml:id="p94-20"/>Τουτέστι τοῖς περὶ Ἀναξαγόραν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="4">
+            <div type="textpart" subtype="lemma" n="3">
               <milestone unit="bekker" n="348a20"/>
               <quote type="lemma">
                 <lb n="22" xml:id="p94-21"/>Συμβαίνει δὲ ἐν τοῖς σφόδρα ὑψηλοῖς ἥκιστα ταῦτα.<note type="apparatus" n="22" target="#p94-21">ταῦτα] γίνεσθαι χάλαζαν Ar.</note><milestone type="alt-edition" unit="line" ed="Aldina 1551" n="35"/>
@@ -5027,7 +5026,7 @@
                 <lb n="23" xml:id="p94-22"/>Ἐντεῦθεν ἡ τῆς Ἀναξαγόρου ἐπιλύσεως ἀνατροπή.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="5">
+            <div type="textpart" subtype="lemma" n="4">
               <milestone unit="bekker" n="348a22"/>
               <quote type="lemma">
                 <lb n="24" xml:id="p94-23"/>Καίτοι ἔδει ὥσπερ τὴν χιόνα.<note type="apparatus" n="24" target="#p94-23">post ὥσπερ add. καὶ Ar.</note>
@@ -5040,7 +5039,7 @@
                 <lb n="29" xml:id="p94-28"/>τῷ ἄνω γίνεσθαι τόπῳ, ὅπερ οὐκ ἔχει τὸ ἀληθές.<milestone type="alt-edition" unit="line" ed="Aldina 1551" n="40"/>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="6">
+            <div type="textpart" subtype="lemma" n="5">
               <milestone unit="bekker" n="348a23"/>
               <quote type="lemma">
                 <lb n="30" xml:id="p94-29"/>Ἔτι δὲ πολλάκις ὦπται νέφη φερόμενα.
@@ -5050,7 +5049,7 @@
               </p>
               </div>
             <pb n="95" facs="https://archive.org/download/commentariaina12pt12akaduoft/page/n292.jpg"/>
-            <div type="textpart" subtype="lemma" n="7">
+            <div type="textpart" subtype="lemma" n="6">
               <milestone unit="bekker" n="348a26"/>
               <quote type="lemma">
                 <lb n="1" xml:id="p95-0"/>Ὁτὲ δὲ καὶ ἄνευ ψόφου τοιούτων ὀφθέντων νεφῶν.<note type="apparatus" n="1" target="#p95-0">φόβου τοιούτου ἄνευ τῶν νεφῶν Ga</note>
@@ -5060,7 +5059,7 @@
                 <lb n="3" xml:id="p95-2"/>ὅπερ δηλοῖ ἐν τῷ κάτω γίνεσθαι τόπῳ τὴν πῆξιν.<note type="apparatus" n="3" target="#p95-2">κάτω om. Ga</note><milestone type="alt-edition" unit="line" ed="Aldina 1551" n="45"/>
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="8">
+            <div type="textpart" subtype="lemma" n="7">
               <milestone unit="bekker" n="348a36"/>
               <quote type="lemma">
                 <lb n="4" xml:id="p95-3"/>Ὅτι μὲν οὖν οὐ τῷ ἀπωθεῖσθαι.<note type="apparatus" n="4" target="#p95-3">οὐ τῷ V¹a Ar.: οὐ τὸ V²: οὕτως G</note>
@@ -5069,7 +5068,7 @@
                 <lb n="5" xml:id="p95-4"/>Τὸ συμπέρασμα τῶν ἑπομένων ἀτόπων τῇ Ἀναξαγόρου δόξῃ.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="9">
+            <div type="textpart" subtype="lemma" n="8">
               <milestone unit="bekker" n="348b2"/>
               <quote type="lemma">
                 <lb n="6" xml:id="p95-5"/>Ἀλλ’ ἐπειδὴ ὁρῶμεν, ὅτι γίνεται ἀντιπερίστασις.
@@ -5078,7 +5077,7 @@
                 <lb n="7" xml:id="p95-6"/>Ἐντεῦθεν ἡ λύσις τοῦ Ἀριστοτέλους.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="10">
+            <div type="textpart" subtype="lemma" n="9">
               <milestone unit="bekker" n="348b15"/>
               <quote type="lemma">
                 <lb n="8" xml:id="p95-7"/>Καὶ μάλιστα ὅταν μάλιστα· ὅταν δ’ ἔτι μᾶλλον ἀντιπεριστῇ<note type="apparatus" n="8" target="#p95-7">ὅταν μαλιστα et δ’ om. Ga</note><note type="apparatus" n="8-9" target="#p95-7 #p95-8">ἐπὶ ἀντιπεριστῇ G: ἐπιαντιπεριστῇ a</note><milestone type="alt-edition" unit="line" ed="Aldina 1551" n="50"/>
@@ -5089,7 +5088,7 @@
                 <lb n="11" xml:id="p95-10"/>πήξεως ἐπικρατεστέρα.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="11">
+            <div type="textpart" subtype="lemma" n="10">
               <milestone unit="bekker" n="348b17"/>
               <quote type="lemma">
                 <lb n="12" xml:id="p95-11"/>Συμβαίνει δὲ τοῦτο, ὅταν θᾶττον ᾖ ἡ πῆξις ἢ ἡ τοῦ
@@ -5099,7 +5098,7 @@
                 <lb n="14" xml:id="p95-13"/>Ἐντεῦθεν τὴν λύσιν ἐπάγει τῆς δευτέρας ἀπορίας.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="12">
+            <div type="textpart" subtype="lemma" n="11">
               <milestone unit="bekker" n="348b26"/>
               <quote type="lemma">
                 <lb n="15" xml:id="p95-14"/>Ἧττον δὲ τοῦ θέρους γίνονται ἢ ἔαρος καὶ μετοπώρου,<note type="apparatus" n="15" target="#p95-14">γίνεται Ar.</note>
@@ -5111,7 +5110,7 @@
                 <lb n="19" xml:id="p95-18"/>ξηρότης γάρ ἐστιν.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="13">
+            <div type="textpart" subtype="lemma" n="12">
               <milestone unit="bekker" n="348b29"/>
               <quote type="lemma">
                 <lb n="20" xml:id="p95-19"/>Γίνονται δέ ποτε, καθάπερ εἴρηται, καὶ τῆς ὀπώρας
@@ -5122,7 +5121,7 @@
               </p>
               </div>
             <pb n="96" facs="https://archive.org/download/commentariaina12pt12akaduoft/page/n293.jpg"/>
-            <div type="textpart" subtype="lemma" n="14">
+            <div type="textpart" subtype="lemma" n="13">
               <milestone unit="bekker" n="348b30"/>
               <quote type="lemma">
                 <lb n="1" xml:id="p96-0"/>Συμβάλλεται δ’ ἔτι καὶ πρὸς τὴν τραχύτητα τῆς πήξεως<note type="apparatus" n="1" target="#p96-0">καὶ (post ἔτι) om. Ar. ταχυτῆτα (ταχύτητα N) Ar.</note>
@@ -5134,7 +5133,7 @@
                 <lb n="5" xml:id="p96-4"/>τὸ ὕδωρ;
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="15">
+            <div type="textpart" subtype="lemma" n="14">
               <milestone unit="bekker" n="349a1"/>
               <quote type="lemma">
                 <lb n="6" xml:id="p96-5"/>Χρῶνται γὰρ τῷ καλάμῳ ὥσπερ τῷ μολίβδῳ.<note type="apparatus" n="6" target="#p96-5">καλάμῳ] κρυστάλλῳ Ar.</note>
@@ -5148,7 +5147,7 @@
                 <lb n="12" xml:id="p96-11"/>ποιεῖ ὁ κρύσταλλος.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="16">
+            <div type="textpart" subtype="lemma" n="15">
               <milestone unit="bekker" n="349a3"/>
               <quote type="lemma">
                 <lb n="13" xml:id="p96-12"/>Θερμὸν δὲ γίνεται ταχὺ τὸ συνιστάμενον ὕδωρ ἐν ταῖς<note type="apparatus" n="13" target="#p96-12">post ἐν add. τε Ar.</note>
@@ -5160,7 +5159,7 @@
                 <lb n="17" xml:id="p96-16"/>ὕδωρ συντομώτερον θερμαίνεται, ἐπειδὴ καὶ ἁλμυρότερον εὑρίσκεται.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="17">
+            <div type="textpart" subtype="lemma" n="16">
               <milestone unit="bekker" n="349a4"/>
               <quote type="lemma">
                 <lb n="18" xml:id="p96-17"/>Γίνεται δὲ καὶ περὶ τὴν Ἀραβίαν.
@@ -5172,7 +5171,7 @@
                 <lb n="22" xml:id="p96-21"/>ὄντων.
               </p>
             </div>
-            <div type="textpart" subtype="lemma" n="18">
+            <div type="textpart" subtype="lemma" n="17">
               <milestone unit="bekker" n="349a9"/>
               <quote type="lemma">
                 <lb n="23" xml:id="p96-22"/>Καὶ νιφετοῦ.

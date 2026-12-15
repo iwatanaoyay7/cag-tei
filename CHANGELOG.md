@@ -5,6 +5,53 @@ Each file's `revisionDesc` records the changes to that file. Version numbers: th
 readings and numbers, the second for additions to the encoding or larger revisions of the divisions, the first for
 changes that affect how passages are cited.
 
+## 1.1.0 (2026-12-16)
+
+- The divisions and Bekker references of 15 places in nine files corrected on the page images. They were found by
+  comparing the files with CleanedCAG (Zarakovitis 2026) and with the marginal Bekker numbers of First1KGreek, and
+  each was then checked on the page image. We are grateful for both resources. Division numbers below are those of
+  this version.
+  - Bekker reference corrected: Alexander, *In Metaphysica* (`tlg0732.tlg004`) p. 286 l. 25, lemma 4.41: the print
+    reads `1007a27`. Version 1.0.4 changed this reference to `1007a23`, which was wrong; we apologise for the error.
+    The words "p. 1007ᵃ 27" that the transcription had left at the start of the lemma are taken out of the text.
+  - Lemmata that the divisions had missed or left unmarked, now encoded with their Bekker reference and the lemma as a
+    quotation (in a division of their own where there was none):
+    Alexander, *In Metaphysica* p. 581 l. 12 `1048b35` (new lemma 9.11), p. 604 l. 30 `1052b1` (new 10.2), p. 618
+    l. 35 `1055a6` (new 10.16, until now a heading inside the preceding lemma);
+    Alexander, *In Topica* (`tlg0732.tlg006`) p. 538 l. 20 `158a7` (division 8.41, whose lemma had been left
+    unmarked; the words "p. 158 a 7" taken out of the text);
+    Elias, *In Categorias* (`tlg4020.tlg002`) p. 141 l. 17 `1a6` (new lemma 1.12; the garbled words "p. 1 1a6 6"
+    taken out of the text);
+    Olympiodorus, *In Categorias* (`tlg4019.tlg002`) p. 26 l. 5 `1a1` (new lemma 2.1; chapter 2 had only lemma 0).
+  - Lecture headings: David, *In Isagogen* (`tlg4021.tlg002`) p. 121 l. 19, p. 142 l. 22, p. 172 l. 21, p. 204 l. 24.
+    The headings of lectures θʹ, ιςʹ, κγʹ and λβʹ had been encoded as lemmata. They are now the headings of their
+    sections, as in the other 29 lectures, and the division that split lecture ιςʹ after its heading is removed.
+  - Divisions split in two where the print has one lemma with its commentary, now joined:
+    Philoponus, *In Categorias* (`tlg4015.tlg001`) p. 80 (2.30);
+    Philoponus, *In Physica* (`tlg4015.tlg009`) p. 635 (4.152);
+    Olympiodorus, *In Meteorologica* (`tlg4019.tlg003`) p. 92 (1.14.1);
+    Eustratius et al., *In Ethica Nicomachea* (`tlg4031.tlg002`) p. 294 (6.22).
+- Divisions renumbered. In nine files, divisions are numbered in sequence within their parent division, so the lemmata
+  after a corrected place have new numbers (446 lemma divisions in seven files; v1.0.4 → 1.1.0):
+  - Alexander, *In Metaphysica* (`tlg0732.tlg004`): book 9, 9.11–9.25 → 9.12–9.26; book 10, 10.2–10.14 → 10.3–10.15
+    and 10.15–10.27 → 10.17–10.29.
+  - Elias, *In Categorias* (`tlg4020.tlg002`): 1.12–1.44 → 1.13–1.45.
+  - Philoponus, *In Categorias* (`tlg4015.tlg001`): 2.32–2.34 → 2.31–2.33.
+  - Philoponus, *In Physica* (`tlg4015.tlg009`): book 4, 4.154–4.357 → 4.153–4.356.
+  - Olympiodorus, *In Meteorologica* (`tlg4019.tlg003`): 1.14.3–1.14.18 → 1.14.2–1.14.17.
+  - Eustratius et al., *In Ethica Nicomachea* (`tlg4031.tlg002`): 6.24–6.125 → 6.23–6.124.
+  - David, *In Isagogen* (`tlg4021.tlg002`): lecture ιςʹ, 2.16.3–2.16.9 → 2.16.1–2.16.7; lecture κγʹ, 2.23.2–2.23.12 →
+    2.23.1–2.23.11; lecture λβʹ, 2.32.2–2.32.30 → 2.32.1–2.32.29. Lecture θʹ (2.9) had no lemma besides its heading and now has no
+    lemma division, like the other 16 sections without lemmata.
+
+  Citations by page and line (e.g. 286.25) and the `xml:id` of the lines are unchanged. A citation made by division
+  number with version 1.0.4 points to a different passage within these ranges. Alexander *In Topica* and Olympiodorus
+  *In Categorias* have no renumbered divisions.
+- The text is unchanged apart from the three printed references taken out (Alexander *In Metaphysica* p. 286,
+  *In Topica* p. 538, Elias p. 141); lines, page breaks, apparatus entries and older-edition references are unchanged.
+- Recorded in each file's `revisionDesc`. `metadata/works.tsv` and the README follow: lemmata with Bekker reference
+  12,249 → 12,253.
+
 ## 1.0.4 (2026-11-24)
 
 - Bekker references of 13 lemmata in four of the 15 hand-divided files corrected on the page images
