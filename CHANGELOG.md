@@ -5,7 +5,7 @@ Each file's `revisionDesc` records the changes to that file. Version numbers: th
 readings and numbers, the second for additions to the encoding or larger revisions of the divisions, the first for
 changes that affect how passages are cited.
 
-## 1.1.0 (2026-12-16)
+## 1.1.0 (2026-12-15)
 
 - The divisions and Bekker references of 15 places in nine files corrected on the page images. They were found by
   comparing the files with CleanedCAG (Zarakovitis 2026) and with the marginal Bekker numbers of First1KGreek, and
