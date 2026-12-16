@@ -70,7 +70,7 @@ records the details of its production; what is said here holds for all 59 files.
 - The divisions of 15 works (the "pilot" set) were made by hand; those of the other 44 automatically and reviewed
   (see each header).
 - Division numbers are a count within each parent division and may change between versions when a division is
-  added or removed (as in version 1.1.0). The stable reference is the printed page and line.
+  added or removed (as in versions 1.1.0 and 1.2.0). The stable reference is the printed page and line.
 
 ## 4. Text
 

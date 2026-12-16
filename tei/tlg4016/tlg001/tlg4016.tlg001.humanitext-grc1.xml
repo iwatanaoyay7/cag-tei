@@ -50,6 +50,7 @@
       <change when="2026-11-05" who="#NI">Apparatus entries printed out of numerical order (e.g. 33 … 32) separated from the preceding entry; words hyphenated across lines joined in Latin text as in Greek; words mixing Greek and Latin letters (OCR errors, about 130, including manuscript sigla) corrected on the page images; marginal folio marks left in the text removed; validated against TEI P5 version 4.12.0 (recorded in TEI/@version).</change>
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) checked on the page images: lemmata closed before their last printed line (the quotation was closed when the collation text was covered, so a short centred last line could be left out) extended; abbreviated lemmata (Ἀλλὰ … γένη.) whose quotation had taken in the first line of the commentary shortened (11 places in the pilot works); candidates found from the letter-spacing of the lines on the page images and the line geometry and decided on the page images (Claude work teams).</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 33 errors of the transcription corrected; 4 evident misprints of the edition given as choice/sic/corr; 2 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
+      <change when="2026-12-16" who="#NI">Lemmata checked on the page images: p. 91, l. 20 (p. 8,5 Καὶ ποσαχῶς τὸ γένος καὶ τὸ εἶδος.), encoded as a heading before, given a section of its own with the lemma as a quotation, and the following sections of book 2 renumbered in sequence; the lemma of p. 117, ll. 9–10 (p. 13,23, printed again) made the start of its section, which had begun at l. 3 and left the section before it empty.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -2916,13 +2917,17 @@
             <p>
               <lb n="19" xml:id="p91-18"/>Ὅτι τὰ ὑπάλληλα· ταῦτα γὰρ καὶ γένη καὶ εἴδη.<note type="apparatus" n="19" target="#p91-18">τὰ om. p</note>
             </p>
-            <ab type="head"><lb n="20" xml:id="p91-19"/>p. 8,5 Καὶ ποσαχῶς τὸ γένος καὶ τὸ εἶδος.</ab>
+          </div>
+          <div type="textpart" subtype="section" n="60">
+            <quote type="lemma">
+              <lb n="20" xml:id="p91-19"/>p. 8,5 Καὶ ποσαχῶς τὸ γένος καὶ τὸ εἶδος.
+            </quote>
             <p>
               <lb n="21" xml:id="p91-20"/>Ὅτι τὸ μὲν γένος τριχῶς λέγεται, τὸ δὲ εἶδος διχῶς.<note type="apparatus" n="21" target="#p91-20">post διχῶς add. ἰστέον ὅτι εἰς τὸ ὅλον γάρ τι καλῶς προσέθηκε τὸ τί. δηλοῖ γὰρ διὰ τούτου ἡμῖν ὅτι ἄνευ λόγου τις σώζεται. οὐ μὴν ταὐτὸν γένος καὶ ὅλον καὶ τὰ λοιπά D (cf. p. 90, 25 not.)</note>
             </p>
             <ab type="head"><lb n="22" xml:id="p91-21"/>Περὶ διαφορᾶς.<milestone type="alt-edition" unit="folio" ed="ed. princeps Venetiis 1500" n="26r"/></ab>
           </div>
-          <div type="textpart" subtype="section" n="60">
+          <div type="textpart" subtype="section" n="61">
             <quote type="lemma">
               <lb n="23" xml:id="p91-22"/>p. 8,8 Διαφορὰ δὲ κοινῶς τε καὶ ἰδίως καὶ ἰδιαίτατα λεγέσθω.<note type="apparatus" n="23" target="#p91-22">ἡ διαφορὰ δὲ D</note>
             </quote>
@@ -2978,7 +2983,7 @@
               <lb n="15" xml:id="p93-14"/>χρησιμεύουσι.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="61">
+          <div type="textpart" subtype="section" n="62">
             <quote type="lemma">
               <lb n="16" xml:id="p93-15"/>p. 8,8 Καὶ ἰδιαίτατα λεγέσθω.
             </quote>
@@ -2989,7 +2994,7 @@
               <lb n="20" xml:id="p93-19"/>τὸ ‘λεγέσθω’.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="62">
+          <div type="textpart" subtype="section" n="63">
             <quote type="lemma">
               <lb n="21" xml:id="p93-20"/>p. 8,10 Διαφέρει γὰρ Σωκράτης Πλάτωνος τῇ ἑτερότητι.<note type="apparatus" n="21" target="#p93-20">post ἑτερότητι add. ἤτοι τῶ ἑτεροίω DEM: om. FVp</note>
             </quote>
@@ -2998,7 +3003,7 @@
               <lb n="23" xml:id="p93-22"/>κάθηται ὁ δὲ περιπατεῖ, διαφέρουσι.<note type="apparatus" n="23" target="#p93-22">διαφέρουσι MVp: διαφέρει DEF</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="63">
+          <div type="textpart" subtype="section" n="64">
             <quote type="lemma">
               <lb n="24" xml:id="p93-23"/>p. 8,12 Καὶ ἀεί γε ἐν ταῖς τοῦ πῶς ἔχειν ἑτερότησι.<note type="apparatus" n="24" target="#p93-23">ἀεί γε M: ἀεὶ δὲ DE: ἀεὶ FVp ἑτερότησι in lit. D</note>
             </quote>
@@ -3014,7 +3019,7 @@
               <lb n="2" xml:id="p94-1"/>ἐπειδήπερ τὸ συμβεβηκὸς ἐν τῷ πῶς ἔχειν κατηγορεῖται.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="64">
+          <div type="textpart" subtype="section" n="65">
             <quote type="lemma">
               <lb n="3" xml:id="p94-2"/>p. 8,16 Ὥσπερ ὁ ἄνθρωπος τοῦ ἵππου εἰδοποιῷ διαφορᾷ διενήνοχε<note type="apparatus" n="3" target="#p94-2">ὥσπερ ἄνθρ. ἵππου Porph.</note>
               <lb n="4" xml:id="p94-3"/>τῇ τοῦ λογικοῦ ποιότητι.
@@ -3026,7 +3031,7 @@
               <lb n="8" xml:id="p94-7"/>γένεσι ποιοῦσι τὰ εἴδη, καὶ διὰ τοῦτο εἰδοποιοὶ λέγονται.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="65">
+          <div type="textpart" subtype="section" n="66">
             <quote type="lemma">
               <lb n="9" xml:id="p94-8"/>p. 8,19 Τῶν γὰρ διαφορῶν αἱ μὲν ἄλλο ποιοῦσιν, αἱ δὲ ἀλλοῖον.<note type="apparatus" n="9" target="#p94-8">αἱ μὲν ἀλλοῖον π. αἱ δὲ ἄλλο Porph. (cf. v. 10. 11)</note>
             </quote>
@@ -3056,7 +3061,7 @@
               <lb n="5" xml:id="p95-4"/>οὐσίᾳ διαφέροντα, ὡς εἰρήκαμεν νῦν, οἷον ἄνθρωπον ἵππον.<note type="apparatus" n="5" target="#p95-4">ἄνθρ. καὶ ἵππον FVp</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="66">
+          <div type="textpart" subtype="section" n="67">
             <quote type="lemma">
               <lb n="6" xml:id="p95-5"/>p. 9,2 Κατὰ μὲν οὖν τὰς ἄλλο ποιούσας διαφορὰς αἵ τε διαιρέσεις<note type="apparatus" n="6" target="#p95-5">οὖν om. F</note>
               <lb n="7" xml:id="p95-6"/>γίνονται τῶν γενῶν εἰς τὰ εἴδη.
@@ -3068,7 +3073,7 @@
               <lb n="11" xml:id="p95-10"/>δεκτικόν.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="67">
+          <div type="textpart" subtype="section" n="68">
             <quote type="lemma">
               <lb n="12" xml:id="p95-11"/>p. 9,7 Τῶν διαφορῶν τὰς μὲν εἶναι χωριστὰς τὰς δὲ ἀχωρίστους.<note type="apparatus" n="12" target="#p95-11">τῶν γὰρ διαφορῶν DE χωριστὰς εἶναι Porph.</note>
             </quote>
@@ -3099,7 +3104,7 @@
               <lb n="9" xml:id="p96-8"/>ποιεῖ ἄλλο τι πρᾶγμα· ἀσύστατος ἄρα.<note type="apparatus" n="9" target="#p96-8">ἀσύστατος ἄρα M: ἀσύστατον τὸ δὲ χωριστὸν καὶ ἀλλοῖον ἀχώριστον D: ἀσύστατον καὶ ἄλλο EF: ἀλλὰ ἀλλοῖον. τὸ δὲ λογικὸν καθ’ αὑτὸ προσὸν τῷ ἀνθρώπῳ ἄλλο ποιεῖ ὅπερ ἐστὶν ἀσύστατον τοῦ ἀλλοῖον p: om. V (fort. recte)</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="68">
+          <div type="textpart" subtype="section" n="69">
             <quote type="lemma">
               <lb n="10" xml:id="p96-9"/>p. 9, 14 Ἐν τῷ τῆς οὐσίας λαμβάνονται λόγῳ.<note type="apparatus" n="10" target="#p96-9">λόγῳ λαμβ. colloc. FMp</note>
             </quote>
@@ -3148,7 +3153,7 @@
             </p>
             </div>
           <pb n="98" facs="https://archive.org/download/commentariainari04akaduoft/page/n267.jpg"/>
-          <div type="textpart" subtype="section" n="69">
+          <div type="textpart" subtype="section" n="70">
             <quote type="lemma">
               <lb n="1" xml:id="p98-0"/>p. 9, 17 Αἱ δὲ κατὰ συμβεβηκός, κἂν ἀχώριστοι ὦσιν, ἐπίτασιν<note type="apparatus" n="1" target="#p98-0">δὲ om. D</note>
               <lb n="2" xml:id="p98-1"/>καὶ ἄνεσιν λαμβάνουσιν.
@@ -3161,7 +3166,7 @@
               <lb n="7" xml:id="p98-6"/>ἐλάττονα.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="70">
+          <div type="textpart" subtype="section" n="71">
             <quote type="lemma">
               <lb n="8" xml:id="p98-7"/>p. 9, 20 Αὗται μὲν γάρ εἰσιν αἱ τὸν ἑκάστου λόγον συμπληροῦσαι.<note type="apparatus" n="8" target="#p98-7">πληροῦσαι M</note>
             </quote>
@@ -3172,7 +3177,7 @@
               <lb n="12" xml:id="p98-11"/>ἐπίτασιν οὔτε ἄνεσιν ἐπιδεχόμενος.<note type="apparatus" n="12" target="#p98-11">ἄνεσιν οὔτε ἐπίτασιν colloc. V post ἐπιδεχόμενος add. οὐ γὰρ ποτὲ μὲν μᾶλλον ζῶον λογικὸν (θνητὸν add. p) ἐστὶν ὁ ἄνθρωπος, ποτὲ δὲ ἧττον (ἧττον δὲ ποτέ V) Vp</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="71">
+          <div type="textpart" subtype="section" n="72">
             <quote type="lemma">
               <lb n="13" xml:id="p98-12"/>p. 9, 22 Ἢ κεχρῶσθαί πως.<note type="apparatus" n="13" target="#p98-12">ἤ] τὸ V</note>
             </quote>
@@ -3181,7 +3186,7 @@
               <lb n="15" xml:id="p98-14"/>γὰρ ἄλλο ἄλλου λευκότερον καὶ μελανώτερον.<note type="apparatus" n="15" target="#p98-14">ἄλλου ἄλλο colloc. D καὶ] ἢ V μελανόταρον Vp post μελανώτ. add. καὶ γρυπώτερον DE: καὶ γρυπότερον F: καὶ σιμότερον καί γρυπότερον Vp</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="72">
+          <div type="textpart" subtype="section" n="73">
             <quote type="lemma">
               <lb n="16" xml:id="p98-15"/>p. 9,24 Τριῶν οὖν εἰδῶν τῆς διαφορᾶς θεωρουμένων καὶ τῶν
               <lb n="17" xml:id="p98-16"/>μὲν οὐσῶν χωριστῶν τῶν δὲ ἀχωρίστων, καὶ πάλιν τῶν ἀχωρίστων
@@ -3249,7 +3254,7 @@
               <lb n="20" xml:id="p100-19"/>θνητὰ εἶναι νενόμισται.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="73">
+          <div type="textpart" subtype="section" n="74">
             <quote type="lemma">
               <lb n="21" xml:id="p100-20"/>p. 10,19 Καὶ τούτων γε μάλιστα χρεία εἰς τὰς διαιρέσεις τῶν<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="30"/><note type="apparatus" n="21" target="#p100-20">γε om. M</note><note type="apparatus" n="21-22" target="#p100-20 #p100-21">τοῦ γένους V 12 post lemma add. σκόπει πῶς ὧδε ἐν τῷ λέγειν εἰς τοὺς ὁρισμοὺς λαμβάνονται αἱ διαφοραὶ αὗται δηλοῖ ὅτι καὶ αἱ φωναὶ ἐπὶ τῶν ὁρισμῶν τῶν συμβεβηκότων οὐσιώδεις εἰσίν· οἱ γὰρ ὅροι ἐξ οὐσιωδῶν φωνῶν σύγκεινται, οἷον λευκόν ἐστι χρῶμα διακριτικὸν ὄψεως DEMp: om. FV</note>
               <lb n="22" xml:id="p100-21"/>γενῶν.
@@ -3266,7 +3271,7 @@
               <lb n="4" xml:id="p101-3"/>διὰ τὸ μὴ δύνασθαι οὐσιώδη διαφορὰν ἵππου <milestone type="alt-edition" unit="folio" ed="ed. princeps Venetiis 1500" n="28v"/> φέρε καὶ ὄνου εὑρεῖν.<note type="apparatus" n="4" target="#p101-3">οὐσιώδεις διαφορὰς V ἵππου — εὑρεῖν] ἵππου φέρε καὶ ὄνου εἰπεῖν Μ: ὄνου φέρε εἰπεῖν καὶ ἵππου εὑρεῖν V: ἵππου φέρε εἰπεῖν καὶ ὄνου εὑρεῖν p</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="74">
+          <div type="textpart" subtype="section" n="75">
             <quote type="lemma">
               <lb n="5" xml:id="p101-4"/>p. 10,22 Ἃς δὴ καὶ ὁριζόμενοί φαμεν· διαφορά ἐστιν ᾗ περισσεύει<note type="apparatus" n="5" target="#p101-4">φαμεν] φασι Porph.</note>
               <lb n="6" xml:id="p101-5"/>τὸ εἶδος τοῦ γένους.
@@ -3408,7 +3413,7 @@
               <lb n="14" xml:id="p105-13"/>προσπίπτει, σαφηνίσωμεν.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="75">
+          <div type="textpart" subtype="section" n="76">
             <quote type="lemma">
               <lb n="15" xml:id="p105-14"/>p. 11, 2 Οὔτε οὐδὲν τούτων ἐστί.
             </quote>
@@ -3418,7 +3423,7 @@
             </p>
             </div>
           <pb n="106" facs="https://archive.org/download/commentariainari04akaduoft/page/n275.jpg"/>
-          <div type="textpart" subtype="section" n="76">
+          <div type="textpart" subtype="section" n="77">
             <quote type="lemma">
               <lb n="1" xml:id="p106-0"/>p. 11,3 Οὔτε δὲ πάσας τὰς ἀντικειμένας.<note type="apparatus" n="1" target="#p106-0">οὔτε δὲ FMVp Porph.: οὔτε DE ἀντικ. ἔχει p</note>
             </quote>
@@ -3426,7 +3431,7 @@
               <lb n="2" xml:id="p106-1"/>Ἐπεὶ ἔσονται τὰ ἐναντία ἅμα.<note type="apparatus" n="2" target="#p106-1">ἐπεὶ—ἀξιοῦσιν (v. 3) om. V</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="77">
+          <div type="textpart" subtype="section" n="78">
             <quote type="lemma">
               <lb n="3" xml:id="p106-2"/>p. 11,4 Ἀλλ’ ὡς ἀξιοῦσιν.
             </quote>
@@ -3437,7 +3442,7 @@
               <lb n="7" xml:id="p106-6"/>εἰς τὴν ἐνέργειαν προκόπτει.<note type="apparatus" n="7" target="#p106-6">εἰς τὸ ἐνεργείᾳ F</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="78">
+          <div type="textpart" subtype="section" n="79">
             <quote type="lemma">
               <lb n="8" xml:id="p106-7"/>p. 11,7 Ὁρίζονται δὲ αὐτὴν καὶ οὕτως.<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="10"/><note type="apparatus" n="8" target="#p106-7">δὲ αὐτὴν καὶ οὕτως p Porph.: δὲ οὕτως DEV: δὲ οὕτως αὐτήν F: καὶ οὕτως M</note>
             </quote>
@@ -3446,7 +3451,7 @@
               <lb n="10" xml:id="p106-9"/>διαιρέσεως τῆς λεγούσης, τῶν φωνῶν αἱ μὲν ἄσημοι αἱ δὲ σημαντικαί.<note type="apparatus" n="10" target="#p106-9">λεγούσης ὅτι FVp (fort recte) μέν εἰσιν EMp</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="79">
+          <div type="textpart" subtype="section" n="80">
             <quote type="lemma">
               <lb n="11" xml:id="p106-10"/>p. 11, 12 Τῶν γὰρ πραγμάτων ἐξ ὕλης καὶ εἴδους συνεστώτων.<note type="apparatus" n="11" target="#p106-10">εἴδους καὶ ὕλης colloc. M</note>
             </quote>
@@ -3490,7 +3495,7 @@
               <lb n="21" xml:id="p107-20"/>τί ἐστιν ὡς ἀναλογοῦσα τῷ εἴδει.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="80">
+          <div type="textpart" subtype="section" n="81">
             <quote type="lemma">
               <lb n="22" xml:id="p107-21"/>p. 11,15 Ὁ κοινός τε καὶ εἰδικός.
             </quote>
@@ -3498,7 +3503,7 @@
               <lb n="23" xml:id="p107-22"/>Κοινὸς ὁ καθόλου, εἰδικὸς δὲ ὁ καθ’ ἕκαστα.<note type="apparatus" n="23" target="#p107-22">ὁ καθέκαστα εἰδικὸς ὁ καθόλου colloc. FV</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="81">
+          <div type="textpart" subtype="section" n="82">
             <quote type="lemma">
               <lb n="24" xml:id="p107-23"/>p. 11,18 Ὑπογράφουσι δὲ καὶ οὕτως· διαφορά ἐστι τὸ χωρίζειν<note type="apparatus" n="24" target="#p107-23">δὲ om. D δὲ τὰς τοιαύτας διαφορὰς καὶ οὕτως Porph.</note>
               <lb n="25" xml:id="p107-24"/>πεφυκὸς τὰ ὑπὸ τὸ αὐτὸ γένος.
@@ -3509,7 +3514,7 @@
             </p>
             </div>
           <pb n="108" facs="https://archive.org/download/commentariainari04akaduoft/page/n277.jpg"/>
-          <div type="textpart" subtype="section" n="82">
+          <div type="textpart" subtype="section" n="83">
             <quote type="lemma">
               <lb n="1" xml:id="p108-0"/>p. 12, 2 Μὴ τὸ τυχόν φασι τῶν χωριζόντων.
             </quote>
@@ -3522,7 +3527,7 @@
               <lb n="7" xml:id="p108-6"/>(ἐπεὶ εἰ γραμματικῆς μόνης, γραμματικὸν παραλαμβάνεις), ἀλλὰ πάσης.<note type="apparatus" n="7" target="#p108-6">ἐπεὶ εἰ EM: ἐπεὶ DF: ἐπειδὴ εἰ V: οὐδὲ p τῆς γραμματικῆς p γραμματικὸν παραλαμβάνεις om. p γραμματικὸν DFV: γραμματικὴν E: γραμματικούς M ἀλλὰ πάσης in lac. XII litter om. F</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="83">
+          <div type="textpart" subtype="section" n="84">
             <quote type="lemma">
               <lb n="8" xml:id="p108-7"/>p. 12, 3 Καὶ τοῦ τί ἦν εἶναι καὶ ὃ τοῦ πράγματός ἐστι μέρος.<note type="apparatus" n="8" target="#p108-7">καὶ ὃ τοῦ τί ἦν εἶναι τοῦ πρ. Porph., quod etiam hic restitui iubet comm.</note>
             </quote>
@@ -3535,7 +3540,7 @@
               <lb n="14" xml:id="p108-13"/>ἄλλων διακρίνει τὸν ἄνθρωπον.<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="15"/>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="84">
+          <div type="textpart" subtype="section" n="85">
             <quote type="lemma">
               <lb n="15" xml:id="p108-14"/>p. 12, 4 Οὐ γὰρ τὸ πεφυκέναι πλεῖν.
             </quote>
@@ -3547,7 +3552,7 @@
             </p>
             <ab type="head"><lb n="20" xml:id="p108-19"/>Περὶ ἰδίου.<note type="apparatus" n="20" target="#p108-19">τοῦ ἰδίου Ep</note></ab>
           </div>
-          <div type="textpart" subtype="section" n="85">
+          <div type="textpart" subtype="section" n="86">
             <quote type="lemma">
               <lb n="21" xml:id="p108-20"/>p. 12, 13 Τὸ δὲ ἴδιον διαιροῦσι τετραχῶς.<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="20"/><note type="apparatus" n="21" target="#p108-20">διαιροῦσι om. M</note>
             </quote>
@@ -3588,7 +3593,7 @@
             </p>
             </div>
           <pb n="110" facs="https://archive.org/download/commentariainari04akaduoft/page/n279.jpg"/>
-          <div type="textpart" subtype="section" n="86">
+          <div type="textpart" subtype="section" n="87">
             <quote type="lemma">
               <lb n="1" xml:id="p110-0"/>p. 12,19 Τοῦτο δ’ αὐτῷ ἀεὶ σύμφυτον.<note type="apparatus" n="1" target="#p110-0">τοῦτο—σύμφυτον MV: τούτω δ’ αὐτῷ ἀεὶ σύμφυτα τέσσαρα DEFp</note>
             </quote>
@@ -3601,7 +3606,7 @@
             </p>
             <ab type="head"><lb n="7" xml:id="p110-6"/>Περὶ συμβεβηκότος.</ab>
           </div>
-          <div type="textpart" subtype="section" n="87">
+          <div type="textpart" subtype="section" n="88">
             <quote type="lemma">
               <lb n="8" xml:id="p110-7"/>p. 12,24 Συμβεβηκὸς δέ ἐστιν ὃ γίνεται καὶ ἀπογίνεται χωρὶς<note type="apparatus" n="8" target="#p110-7">δέ om. D</note><milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="15"/>
               <lb n="9" xml:id="p110-8"/>τῆς τοῦ ὑποκειμένου φθορᾶς.
@@ -3721,7 +3726,7 @@
             </p>
             </div>
           <pb n="114" facs="https://archive.org/download/commentariainari04akaduoft/page/n283.jpg"/>
-          <div type="textpart" subtype="section" n="88">
+          <div type="textpart" subtype="section" n="89">
             <quote type="lemma">
               <lb n="1" xml:id="p114-0"/>p. 12,26 Τὸ δὲ μέλαν εἶναι ἀχωρίστως τῷ κόρακι καὶ τῷ Αἰθίοπι.
               <lb n="2" xml:id="p114-1"/>
@@ -3734,7 +3739,7 @@
               <lb n="7" xml:id="p114-6"/>οὔτε τοὺς ἀγγέλους τοῦ ἀθανάτου, ἐπεὶ οὐκέτι ἄγγελοί εἰσι.<note type="apparatus" n="7" target="#p114-6">οὔτε τοὺς ἀγγέλους—ἄγγελοί εἰσι eicias ἐπειδὴ V ἄγγελοι iter. V</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="89">
+          <div type="textpart" subtype="section" n="90">
             <quote type="lemma">
               <lb n="8" xml:id="p114-7"/>p. 13,3 Συμβεβηκός ἐστιν ὃ ἐνδέχεται τῷ αὐτῷ ὑπάρχειν ἢ μὴ
               <lb n="9" xml:id="p114-8"/>ὑπάρχειν.
@@ -3745,7 +3750,7 @@
               <lb n="12" xml:id="p114-11"/>τῷ αὐτῷ ὑπάρχειν ἢ μὴ ὑπάρχειν.<note type="apparatus" n="12" target="#p114-11">post ὑπάρχειν add. ἢ τὸ γίνεται καὶ ἀπογίνεται p</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="90">
+          <div type="textpart" subtype="section" n="91">
             <quote type="lemma">
               <lb n="13" xml:id="p114-12"/>p. 13,4 Ἢ ὃ οὔτε γένος ἐστὶν οὔτε διαφορὰ οὔτε εἶδος οὔτε<note type="apparatus" n="13" target="#p114-12">ἢ om. D</note>
               <lb n="14" xml:id="p114-13"/>ἴδιον, ἀεὶ δέ ἐστιν ἐν ὑποκειμένῳ ὑφιστάμενον.
@@ -3761,7 +3766,7 @@
               <lb n="22" xml:id="p114-21"/>προσέθηκεν ὅτι ἀεὶ δὲ ἐν ὑποκειμένῳ τὸ εἶναι ἔχει.<note type="apparatus" n="22" target="#p114-21">ὅτι om. D ἀεὶ δέ ἐστιν ἐν ὑποκειμένῳ ὑφιστάμενον p</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="91">
+          <div type="textpart" subtype="section" n="92">
             <quote type="lemma">
               <lb n="23" xml:id="p114-22"/>p. 13,5 Ἀεὶ δέ ἐστιν ἐν ὑποκειμένῳ ὑφιστάμενον.<note type="apparatus" n="23" target="#p114-22">δὲ om. M</note>
             </quote>
@@ -3774,7 +3779,7 @@
               <lb n="2" xml:id="p115-1"/>ἐν ὑποκειμένῳ ὑφίσταται.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="92">
+          <div type="textpart" subtype="section" n="93">
             <quote type="lemma">
               <lb n="3" xml:id="p115-2"/>p. 13,10 Κοινὸν μὲν δὴ πάντων τὸ κατὰ πλειόνων κατηγορεῖσθαι.<note type="apparatus" n="3" target="#p115-2">ante κοινὸν add. tit. περὶ κοινοῦ D: περὶ τῶν κοινῶν E: περὶ κοινωνίας τῶν φωνῶν F: περὶ κοινωνίας τῶν πέντε φωνῶν p: om. MV (cf. p. 117,2 118,9 sq.) post πλειόνων add. ὡς εἴρηται DE: post κατηγ. Mp: om. F Porph.</note>
             </quote>
@@ -3818,7 +3823,7 @@
               <lb n="11" xml:id="p116-10"/>ἥμισυ λαμβάνομεν.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="93">
+          <div type="textpart" subtype="section" n="94">
             <quote type="lemma">
               <lb n="12" xml:id="p116-11"/>p. 13, 20 Ἀλλὰ προηγουμένως μὲν τῶν ἀτόμων, κατὰ δὲ δεύτερον<note type="apparatus" n="12-13" target="#p116-11 #p116-12">δὲ δεύτερον DEp: δεύτερον δὲ M Porph.: δεύτερον F</note>
               <lb n="13" xml:id="p116-12"/>λόγον καὶ τῶν περιεχόντων τὰ ἄτομα.<note type="apparatus" n="13" target="#p116-12">καὶ superscr. D</note>
@@ -3843,8 +3848,6 @@
               <lb n="2" xml:id="p117-1"/>λέγει.<note type="apparatus" n="2" target="#p117-1">tit. Τί κοινὸν γένους καὶ διαφορᾶς in mrg. add. D: περὶ κοινωνίας γένους καὶ διαφορᾶς Fp: om. EMV</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="94">
-          </div>
           <div type="textpart" subtype="section" n="95">
             <quote type="lemma">
               <lb n="3" xml:id="p117-2"/>p. 13,23 Κοινὸν δὲ γένους καὶ διαφορᾶς τὸ περιεκτικὸν τῶν<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="15"/>
@@ -3856,15 +3859,19 @@
               <lb n="7" xml:id="p117-6"/>παραβαλεῖν πρὸς τὰ λοιπὰ τέσσαρα καὶ δεῖξαι, κατὰ τί μὲν κοινωνεῖ τὸ ἓν<note type="apparatus" n="7" target="#p117-6">παραβαλλεῖν D: παραβάλλειν p</note>
               <lb n="8" xml:id="p117-7"/>τῶν πολλῶν καὶ τοῖς τέσσαρσι κατά τι δὲ διαφέρει.<note type="apparatus" n="8" target="#p117-7">πολλῶν] λοιπῶν F καὶ DEM: ἤγουν p: om. FV</note>
             </p>
-            <ab type="head"><lb n="9" xml:id="p117-8"/>p. 13,23 Κοινὸν δὲ γένους καὶ διαφορᾶς τὸ περιεκτικὸν τῶν<note type="apparatus" n="9" target="#p117-8">κοινὸν δὲ — διαφέρουσιν (v. 13) om. M (recte) post περιεκτικὸν add. εἶναι DE: om. Fp Porph.</note>
-<lb n="10" xml:id="p117-9"/>εἰδῶν.<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="20"/></ab>
+          </div>
+          <div type="textpart" subtype="section" n="96">
+            <quote type="lemma">
+              <lb n="9" xml:id="p117-8"/>p. 13,23 Κοινὸν δὲ γένους καὶ διαφορᾶς τὸ περιεκτικὸν τῶν<note type="apparatus" n="9" target="#p117-8">κοινὸν δὲ — διαφέρουσιν (v. 13) om. M (recte) post περιεκτικὸν add. εἶναι DE: om. Fp Porph.</note>
+              <lb n="10" xml:id="p117-9"/>εἰδῶν.<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="20"/>
+            </quote>
             <p>
               <lb n="11" xml:id="p117-10"/>Νῦν ἓν ἕκαστον λαμβάνει καὶ παραβάλλει πρὸς ἕκαστον τῶν λοιπῶν<note type="apparatus" n="11" target="#p117-10">παραλαμβάνει p</note>
               <lb n="12" xml:id="p117-11"/>ἰδίᾳ καθ’ ἕν. καὶ πρῶτον τὸ γένος παραβάλλει πρὸς τὴν διαφορὰν καὶ
               <lb n="13" xml:id="p117-12"/>λέγει, κατὰ τί τε κοινωνοῦσι καὶ κατά τι διαφέρουσιν.<note type="apparatus" n="13" target="#p117-12">κατὰ τί μὲν κ. κατὰ τί δὲ δ. V τε om. p</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="96">
+          <div type="textpart" subtype="section" n="97">
             <quote type="lemma">
               <lb n="14" xml:id="p117-13"/>Ὅσα τε κατηγορεῖται τοῦ γένους ὡς γένους.<note type="apparatus" n="14" target="#p117-13">τε] δὲ M: γὰρ V κατηγορεῖται FMVp: κατηγοροῦσι DE ὡς γένος E¹ (corr. eadem m.)</note>
             </quote>
@@ -3892,7 +3899,7 @@
               <lb n="5" xml:id="p118-4"/>σχέσιν δηλοῦντα κατηγορεῖται, τοσαῦτα καὶ τῶν ὑπ’ αὐτὴν εἰδῶν πάντων.<note type="apparatus" n="5" target="#p118-4">δηλοῦσι F: δηλούσης V τοιαῦτα M αὐτὴν] αὐτὸ M πάντα M post πάντων add. καὶ ἀτόμων p</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="97">
+          <div type="textpart" subtype="section" n="98">
             <quote type="lemma">
               <lb n="6" xml:id="p118-5"/>p. 14,10 Κοινὸν δὲ καὶ τὸ ἀναιρεθέντος.<note type="apparatus" n="6" target="#p118-5">τὸ ex τοῦ corr. E</note>
             </quote>
@@ -3901,7 +3908,7 @@
               <lb n="8" xml:id="p118-7"/>συναιρεῖσθαι δέ, καὶ τὸ συνεισφέρεσθαι μὲν μὴ συνεισφέρειν δέ.<note type="apparatus" n="8" target="#p118-7">συνεισφέρειν μὲν (μὲν om. D) μὴ συνεισφέρεσθαι δὲ DEp post δέ add. ταῦτα δὲ καὶ ἀμφοτέρων ἐστὶ κοινά, τοῦ γένους τε καὶ τῆς διαφορᾶς p</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="98">
+          <div type="textpart" subtype="section" n="99">
             <quote type="lemma">
               <lb n="9" xml:id="p118-8"/>p. 14,14 Ἴδιον δὲ τοῦ γένους καὶ τὸ ἐπὶ πλειόνων κατηγορεῖσθαι<note type="apparatus" n="9" target="#p118-8">ante ἴδιον add. titulum ἴδιον γένους καὶ διαφορᾶς F: περὶ ἰδίων γένους καὶ διαφορᾶς p καὶ om. M Porph.</note><milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="5"/>
               <lb n="10" xml:id="p118-9"/>ἤπερ ἡ διαφορά.
@@ -3917,7 +3924,7 @@
               <lb n="18" xml:id="p118-17"/>ἐστὶ τὸ ζῷον, ἐπεὶ τῶν συμπληρωτικῶν καὶ ἐπ’ ἔλαττόν ἐστι.<note type="apparatus" n="18" target="#p118-17">τὸ ζῷον] an τὸ γένος? ἐπεὶ] ἐπὶ E συμπληρωματικῶν E</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="99">
+          <div type="textpart" subtype="section" n="100">
             <quote type="lemma">
               <lb n="19" xml:id="p118-18"/>p. 14,18 Καὶ τὸ συμβεβηκὸς ὁμοίως ἐπ’ ἐλαττόνων.
             </quote>
@@ -3930,7 +3937,7 @@
             </p>
             </div>
           <pb n="119" facs="https://archive.org/download/commentariainari04akaduoft/page/n288.jpg"/>
-          <div type="textpart" subtype="section" n="100">
+          <div type="textpart" subtype="section" n="101">
             <quote type="lemma">
               <lb n="1" xml:id="p119-0"/>p. 14, 20 Ἔτι τὸ γένος περιέχει τὴν διαφορὰν δυνάμει.
             </quote>
@@ -3939,7 +3946,7 @@
               <lb n="3" xml:id="p119-2"/>εἰσὶν ἐν τοῖς γένεσι πρότεραι τῶν ὑπ’ αὐτὰ εἰδῶν.<note type="apparatus" n="3" target="#p119-2">πρότερα F ὑπ’ αὐτὰ D: ὑπ’ αὐτὰς Vp</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="101">
+          <div type="textpart" subtype="section" n="102">
             <quote type="lemma">
               <lb n="4" xml:id="p119-3"/>p. 15, 4 Ἔτι γένος μὲν ἓν καθ’ ἕκαστον εἶδος.<note type="apparatus" n="4" target="#p119-3">post εἶδος add. οἷον ἀνθρώπου τὸ ζῷον p Porph.</note>
             </quote>
@@ -3948,7 +3955,7 @@
               <lb n="6" xml:id="p119-5"/>πλείους καθ’ ἕκαστον εἶδος.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="102">
+          <div type="textpart" subtype="section" n="103">
             <quote type="lemma">
               <lb n="7" xml:id="p119-6"/>p. 15, 6 Καὶ τὸ μὲν γένος ἔοικεν ὕλῃ.<note type="apparatus" n="7" target="#p119-6">μὲν om. M</note>
             </quote>
@@ -3957,7 +3964,7 @@
               <lb n="9" xml:id="p119-8"/>ὕλῃ ἔοικεν, ἡ δὲ διαφορὰ εἴδει.<note type="apparatus" n="9" target="#p119-8">ἡ δὲ διαφ. εἴδει· αὕτη γάρ ἐστιν ἡ μορφοῦσα D: ἡ δὲ διαφ. ἐστιν ἡ μορφοῦσα V</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="103">
+          <div type="textpart" subtype="section" n="104">
             <quote type="lemma">
               <lb n="10" xml:id="p119-9"/>p. 15, 7 Προσόντων δὲ καὶ ἄλλων κοινῶν.
             </quote>
@@ -3973,7 +3980,7 @@
               <lb n="19" xml:id="p119-18"/>καὶ συμπληροῖ τὸν ἄνθρωπον.<note type="apparatus" n="19" target="#p119-18">συμπληροῖ] ποιεῖ V</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="104">
+          <div type="textpart" subtype="section" n="105">
             <quote type="lemma">
               <lb n="20" xml:id="p119-19"/>p. 15, 10 Γένος δὲ καὶ εἶδος κοινὸν μὲν ἔχουσι τὸ κατὰ πλειόνων,<note type="apparatus" n="20" target="#p119-19">ante γένος add. tit. τί κοινὸν γένους καὶ εἴδους D: περὶ κοινωνίας γένους καὶ εἴδους p; eundemque sed ante παραβαλὼν demum add. F</note>
               <lb n="21" xml:id="p119-20"/>ὡς εἴρηται, κατηγορεῖσθαι.
@@ -3987,7 +3994,7 @@
               <lb n="2" xml:id="p120-1"/>λέγει, τί κοινὸν ἔχουσιν.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="105">
+          <div type="textpart" subtype="section" n="106">
             <quote type="lemma">
               <lb n="3" xml:id="p120-2"/>p. 15, 11 Εἰλήφθω δὲ τὸ εἶδος ὡς εἶδος.
             </quote>
@@ -3999,7 +4006,7 @@
               <lb n="8" xml:id="p120-7"/>ἵνα σύγκρισιν ποιήσῃς εἴδους καὶ γένους καὶ μὴ γενῶν ἀμφοτέρων.<note type="apparatus" n="8" target="#p120-7">ante σύγκρισιν IV litt. erasae V γένους καὶ εἴδους colloc. V</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="106">
+          <div type="textpart" subtype="section" n="107">
             <quote type="lemma">
               <lb n="9" xml:id="p120-8"/>p. 15, 12 Κοινὸν δὲ αὐτοῖς καὶ τὸ προτέροις εἶναι.<note type="apparatus" n="9" target="#p120-8">πρότερα Vp</note>
             </quote>
@@ -4008,7 +4015,7 @@
               <lb n="11" xml:id="p120-10"/>ἵνα εἴπῃ καὶ πρότερόν ἐστιν ἐκείνων ὧν κατηγορεῖται.<note type="apparatus" n="11" target="#p120-10">εἴπῃ ὅτι Mp</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="107">
+          <div type="textpart" subtype="section" n="108">
             <quote type="lemma">
               <lb n="12" xml:id="p120-11"/>p. 15, 16 Ἔτι τὰ γένη προϋποκεῖσθαι δεῖ.<note type="apparatus" n="12" target="#p120-11">tit. περὶ διαφορᾶς γενοῦς καὶ εἴδους praemittit p ἔτι] ὅτι E ἔτι — δεῖ] Διαφέρει δὲ ὅτι τὸ μὲν γένος περιέχει τὰ εἴδη. κατὰ τί διαφέρουσι βούλεται δεῖξαι. καὶ ἡ μὲν πρώτη διαφορὰ δήλη, ἡ δὲ κατὰ (sic) τὰ γένη προϋποκεῖσθαι δεῖ p</note>
             </quote>
@@ -4029,7 +4036,7 @@
             </p>
             </div>
           <pb n="121" facs="https://archive.org/download/commentariainari04akaduoft/page/n290.jpg"/>
-          <div type="textpart" subtype="section" n="108">
+          <div type="textpart" subtype="section" n="109">
             <quote type="lemma">
               <lb n="1" xml:id="p121-0"/>p. 15, 22 Τὰ δὲ εἴδη τῶν γενῶν πλεονάζει.
             </quote>
@@ -4037,7 +4044,7 @@
               <lb n="2" xml:id="p121-1"/>Τὰ γὰρ εἴδη ἔχει τὰς συμπληρωτικὰς αὐτῶν διαφορὰς ἐνεργείᾳ.<note type="apparatus" n="2" target="#p121-1">τὸ γὰρ εἶδος FV συμπληρωματικὰς E αὐτῶν] ἑαυτοῦ F: αὐτοῦ V post ἐνεργείᾳ add. τοῦ γένους μὴ ἔχοντος τὰς διαφορὰς ἐνεργείᾳ κατὰ τοὺς περιπατητικούς V</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="109">
+          <div type="textpart" subtype="section" n="110">
             <quote type="lemma">
               <lb n="3" xml:id="p121-2"/>p. 16, 2 Γένους δὲ καὶ ἰδίου κοινὸν μὲν τὸ ἕπεσθαι τοῖς εἴδεσιν.<note type="apparatus" n="3" target="#p121-2">tit. τί κοινὸν γένους καὶ ἰδίου add. D: περὶ κοινωνίας γ. κ. ἰδ. Fp δὲ] τε D: μὲν V</note>
             </quote>
@@ -4048,7 +4055,7 @@
               <lb n="7" xml:id="p121-6"/>τῷ ἀνθρώπῳ πάλιν τὸ γελαστικόν· εἰ γὰρ ἄνθρωπος, καὶ γελαστικόν.<note type="apparatus" n="7" target="#p121-6">πάλιν om. M</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="110">
+          <div type="textpart" subtype="section" n="111">
             <quote type="lemma">
               <lb n="8" xml:id="p121-7"/>p. 16, 6 Κοινὸν δὲ καὶ τὸ συνωνύμως.
             </quote>
@@ -4057,7 +4064,7 @@
               <lb n="10" xml:id="p121-9"/>τῶν οὐσιωδῶν καὶ ἐπουσιωδῶν καὶ πλησιάζειν αὐτὸ μᾶλλον τοῖς οὐσιώδεσι.<note type="apparatus" n="10" target="#p121-9">τῶν ἐπουσιωδῶν FMVp; cf. p. 33, 20 not. αὐτὰ FM</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="111">
+          <div type="textpart" subtype="section" n="112">
             <quote type="lemma">
               <lb n="11" xml:id="p121-10"/>p. 16, 9 Διαφέρουσι δὲ ὅτι τὸ μὲν γένος πρότερον, ὕστερον δὲ<note type="apparatus" n="11" target="#p121-10">tit. περὶ διαφορᾶς γένους καὶ ἰδίου add. p διαφέρουσι δὲ DEF: διαφέρει δὲ MV Porph.: διαφέρει δὲ τὸ γένος τοῦ ἰδίου p</note><milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="30"/>
               <lb n="12" xml:id="p121-11"/>τὸ ἴδιον.
@@ -4067,7 +4074,7 @@
               <lb n="14" xml:id="p121-13"/>πρότερον δὲ λέγεται οὐ τῷ χρόνῳ, ἀλλὰ τῇ φύσει.<note type="apparatus" n="14" target="#p121-13">πρότερα M</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="112">
+          <div type="textpart" subtype="section" n="113">
             <quote type="lemma">
               <lb n="15" xml:id="p121-14"/>p. 16, 17 Τὰ δὲ γένη ἀναιρούμενα συναναιρεῖ ὧν ἐστιν ἴδια.<note type="apparatus" n="15" target="#p121-14">ante ὧν add. τὰ FV: τὰ εἴδη p Porph.(?): om. DEM ὧν ἐστι ἴδια Fp: ὧν ἐστὶ γένη DEV: om. M</note>
             </quote>
@@ -4080,7 +4087,7 @@
             </p>
             </div>
           <pb n="122" facs="https://archive.org/download/commentariainari04akaduoft/page/n291.jpg"/>
-          <div type="textpart" subtype="section" n="113">
+          <div type="textpart" subtype="section" n="114">
             <quote type="lemma">
               <lb n="1" xml:id="p122-0"/>p. 17,4 Διαφέρει δὲ γένος συμβεβηκότος.<note type="apparatus" n="1" target="#p122-0">tit. τί κοινὸν γένους καὶ συμβεβηκότος in mrg. add. D: περὶ κοινωνίας γ. κ. σ. p lemma διαφέρει δὲ γένους συμβ. DEFp: διαφέρει δὲ τὸ γένος M: διαφέρει τὸ γένος V: διαφέρει δὲ τὸ γένος τοῦ συμβ. Porph.</note>
             </quote>
@@ -4101,7 +4108,7 @@
               <lb n="15" xml:id="p122-14"/>αὐτῶν κοινωνίαν ἐξέθετο ὁ Πορφύριος, ἑτερότητας δὲ πλείονας.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="114">
+          <div type="textpart" subtype="section" n="115">
             <quote type="lemma">
               <lb n="16" xml:id="p122-15"/>p. 17,7 Ἐπίτασιν γὰρ καὶ ἄνεσιν ἐπιδέχεται ἡ τῶν συμβεβηκότων<note type="apparatus" n="16" target="#p122-15">γὰρ om. V</note>
               <lb n="17" xml:id="p122-16"/>μέθεξις.
@@ -4112,7 +4119,7 @@
               <lb n="20" xml:id="p122-19"/>τοῦ μέλανος· λέγεται γὰρ μᾶλλον καὶ ἧττον εἶναι λευκὸν καὶ μέλαν.<note type="apparatus" n="20" target="#p122-19">εἶναι καὶ ἧττον colloc. FV</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="115">
+          <div type="textpart" subtype="section" n="116">
             <quote type="lemma">
               <lb n="21" xml:id="p122-20"/>p. 17,14 Τὸ μὲν οὖν γένος ᾗ τῶν ἄλλων τεττάρων διαφέρει.<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="25"/><note type="apparatus" n="21" target="#p122-20">ἄλλων τεττάρων] διαφορῶν E τετάρων D: om. Fp</note>
             </quote>
@@ -4168,7 +4175,7 @@
               <lb n="8" xml:id="p124-7"/>ἤδη γὰρ παραβέβληται, ὅτε τὸ γένος πρὸς αὐτό.]<note type="apparatus" n="8" target="#p124-7">ὅτε πρὸς αὐτὸ τὸ γένος παρεβάλλετο V</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="116">
+          <div type="textpart" subtype="section" n="117">
             <quote type="lemma">
               <lb n="9" xml:id="p124-8"/>p. 17,23 Λοιπὸν δὲ πῇ διαφέρει τοῦ εἴδους.
             </quote>
@@ -4178,7 +4185,7 @@
               <lb n="12" xml:id="p124-11"/>πρὸς τὸ γένος παραβάλλεται, ἀλλὰ πρὸς τὰ μετ’ αὐτήν.<note type="apparatus" n="12" target="#p124-11">πρὸς τὸ γένος V: τὸ γένος DEFMp πρὸς τὰ μετ’ αὐτὴν FV: τὰ πρὸς μετ’ αὐτά (sic) DEp: τὰ μετ’ αὐτό M</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="117">
+          <div type="textpart" subtype="section" n="118">
             <quote type="lemma">
               <lb n="13" xml:id="p124-12"/>p. 18,11 Κοινὸν τοίνυν διαφορᾶς καὶ εἴδους.<note type="apparatus" n="13" target="#p124-12">ante κοινὸν add. tit. περὶ κοινωνίας εἴδους καὶ διαφορᾶς p κοινὰ M</note>
             </quote>
@@ -4187,7 +4194,7 @@
               <lb n="15" xml:id="p124-14"/>καὶ ἐπὶ αὐτοῖς καταπαύει τὸν λόγον.<note type="apparatus" n="15" target="#p124-14">ἐπὶ] ἐπεὶ F ἐπὶ τοῖς αὐτοῖς M καταπαύσει FMVp τῶν λόγων M post λόγον add. κοινότητας οὖν διαφορᾶς καὶ εἴδους φάσκει δύο, ἑτερότητας δὲ πλείους. καὶ πρῶτόν φησιν ἴδιον διαφορᾶς τὸ ἐν τῷ ὁποῖόν τί ἐστι κατηγορεῖσθαι, εἴδους δὲ τὸ ἐν τῷ τί ἐστι p</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="118">
+          <div type="textpart" subtype="section" n="119">
             <quote type="lemma">
               <lb n="16" xml:id="p124-15"/>p. 18,16 Ἴδιον δὲ διαφορᾶς μὲν τὸ ἐν τῷ ὁποῖόν τί ἐστι κατηγορεῖσθαι.<note type="apparatus" n="16" target="#p124-15">lemma om. p (recte) δὲ om. D μὲν om. DV</note>
               <lb n="17" xml:id="p124-16"/>
@@ -4208,7 +4215,7 @@
               <lb n="7" xml:id="p125-6"/>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="119">
+          <div type="textpart" subtype="section" n="120">
             <quote type="lemma">
               <lb n="8" xml:id="p125-7"/>p. 19,2 Τίς μὲν γὰρ ἵππος τινὶ ὄνῳ σύνεισιν.<note type="apparatus" n="8-9" target="#p125-7 #p125-8">Τίς—ἄνθρωπον] Ἔτι διαφορὰ συντίθεται μεθ’ ἑτέρας διαφορᾶς. Ἄλλην ἑτερότητα δείκνυσι διαφορᾶς καὶ εἴδους, ὅτι ἡ μὲν διαφορὰ δύναται συντεθῆναι μεθ’ ἑτέρας εἰς ὑπόστασίν τινος, οἷον συνετέθη τὸ λογικὸν καὶ τὸ θνητὸν εἰς ἀνθρώπου ὑπόστασιν p</note>
             </quote>
@@ -4227,7 +4234,7 @@
               <lb n="20" xml:id="p125-19"/>εἶδος εἴδει οὐ συνέρχεται.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="120">
+          <div type="textpart" subtype="section" n="121">
             <quote type="lemma">
               <lb n="21" xml:id="p125-20"/>p. 19,12 Τὸ δὲ ἴδιον ἐφ’ ἑνὸς εἴδους ἐστίν.<note type="apparatus" n="21" target="#p125-20">ante lemma titulum Περὶ κοινωνίας καὶ διαφορᾶς διαφορᾶς καὶ ἰδίου add. p εἴδους οὗ ἐστιν ἴδιον Porph.</note>
             </quote>
@@ -4236,7 +4243,7 @@
             </p>
             </div>
           <pb n="126" facs="https://archive.org/download/commentariainari04akaduoft/page/n295.jpg"/>
-          <div type="textpart" subtype="section" n="121">
+          <div type="textpart" subtype="section" n="122">
             <quote type="lemma">
               <lb n="1" xml:id="p126-0"/>p. 20, 3 Καὶ ἡ μὲν διαφορὰ ἀνεπίτατός ἐστιν.<note type="apparatus" n="1" target="#p126-0">καὶ—ἀνεπίτατός ἐστιν om. Vp καὶ om. D ἀνεπίταστος E</note>
             </quote>
@@ -4248,7 +4255,7 @@
               <lb n="6" xml:id="p126-5"/>ἥτις ἐπιτηδειότης ἐστὶ ψυχῆς.
             </p>
           </div>
-          <div type="textpart" subtype="section" n="122">
+          <div type="textpart" subtype="section" n="123">
             <quote type="lemma">
               <lb n="7" xml:id="p126-6"/>p. 20, 5 Ἀμιγεῖς μὲν αἱ ἐναντίαι διαφοραί.<note type="apparatus" n="7" target="#p126-6">Ἀμιγεῖς—φαιόν (v. 9) om. V καὶ ἀμιγ. p</note>
             </quote>
@@ -4262,7 +4269,7 @@
             </note>
             </div>
           <pb n="127" facs="https://archive.org/download/commentariainari04akaduoft/page/n296.jpg"/>
-          <div type="textpart" subtype="section" n="123">
+          <div type="textpart" subtype="section" n="124">
             <quote type="lemma">
               <lb n="1" xml:id="p127-0"/>Καὶ τὸ μὲν εἶδος δύναται ἄλλων γένος εἶναι.<milestone type="alt-edition" unit="folio" ed="ed. princeps Venetiis 1500" n="36r"/><note type="apparatus" n="1-4" target="#p127-0 #p127-1 #p127-2 #p127-3">καὶ τὸ μὲν εἶδος — γελαστικόν] horum loco sub titulo Περὶ κοινωνίας εἴδους καὶ ἰδίου exhibet Εἴδους δὲ καὶ ἰδίου κοινὸν τὸ ἀλλήλων ἀντικατηγορεῖσθαι. Πληρώσας καὶ τὸν περὶ τῶν διαφορῶν λόγον, μεταβαίνει καὶ ἐπὶ τὸ εἶδος, καί φησιν ὅτι τὸ εἶδος πῇ διαφέρει καὶ κοινωνεῖ τῷ γένει καὶ τῇ διαφορᾷ ἐρρέθη, ἡνίκα κἀκεῖνα πρὸς αὐτὸ παρεβάλλετο. ῥηθήσεται οὖν πῇ διαφέρει καὶ κοινωνεῖ τῷ ἰδίῳ καὶ τῷ συμβεβηκότι. εἴδους τοίνυν καὶ ἰδίου κοινότητες δύο, τό τε ἀντιστρέφειν καὶ ἀντικατηγορεῖσθαι. εἴ τι γὰρ ἄνθρωπος, γελαστικόν, καὶ εἴ τι γελαστικόν, ἄνθρωπος. γελαστικὸν δὲ λέγει οὐ τὸ γελᾶν, ἀλλὰ τὸ πεφυκέναι γελᾶν. καὶ τὸ ἐπίσης μετέχεσθαι τὰ εἴδη, ὧν ἐστιν εἴδη, καὶ τὰ ἴδια, ὧν ἐστιν ἴδια· ἐπίσης γὰρ πάντες κατὰ τὸν οὐσιώδη λόγον λογικοί, καὶ ἐπίσης πάντες γελαστικοί. ἑτερότητες δὲ πλείους, ὅτι εἶδος δύναται ἄλλων γένος εἶναι, οἷον τὸ ζῷον εἶδος μὲν τοῦ ἐμψύχου, γένος δὲ τοῦ ἀνθρώπου καὶ ἵππου. tum sub titulo Περὶ διαφορᾶς αὐτῶν exhibet Διαφέρει δὲ τὸ εἶδος τοῦ ἰδίου. Εἶδος δὲ λέγει τὸ ὑπάλληλον, οὐ τὸ εἰδικώτατον. τὸ δὲ ἴδιον ἑτέρου εἶναι ἴδιον οὐ δύναται. καὶ τὸ μὲν εἶδος πρότερον τοῦ ἰδίου. ἀνάγκη γὰρ εἶναι ἄνθρωπον καὶ τὸ γελαστικόν. τὸ δὲ ἴδιον τοῦ εἴδους ὕστερον. ἔτι τὸ μὲν εἶδος ἀεὶ πάρεστιν ἐνεργείᾳ τῷ ὑποκειμένῳ, ἀεὶ γὰρ ὁ σωκράτης ἄνθρωπος, τὸ δὲ ἴδιον οὐκ ἀεὶ ἐνεργείᾳ, οὐ γὰρ ἀεὶ γελᾷ ὁ ἄνθρωπος, δυνάμει δὲ ἀεὶ γελαστικός. ἔτι ὧν οἱ ὅροι διάφοροι, διάφορα καὶ αὐτά. τοῦτο δὲ ἁρμόζει καὶ τοῖς λοιποῖς τέτρασι, καὶ γὰρ καὶ ἐπὶ τοῦ γένους καὶ τῶν λοιπῶν δυνάμεθα λέγειν, ὅτι ὧν οἱ ὅροι διάφοροι, καὶ αὐτὰ διάφορα p</note><note type="apparatus" n="1" target="#p127-0">καὶ] ὅτι Porph. καὶ ἄλλων V εἶναι γένος colloc.</note>
             </quote>
@@ -4270,7 +4277,7 @@
               <lb n="2" xml:id="p127-1"/>Οἷον τὸ ζῷον εἶδος τοῦ ἐμψύχου, γένος δέ ἐστιν ἀνθρώπου καὶ ἵππου.<note type="apparatus" n="2" target="#p127-1">post εἶδος add. μὲν M ἔστιν om. MV</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="124">
+          <div type="textpart" subtype="section" n="125">
             <quote type="lemma">
               <lb n="3" xml:id="p127-2"/>Καὶ τὸ μὲν εἶδος προϋφέστηκε τοῦ ἰδίου.
             </quote>
@@ -4278,7 +4285,7 @@
               <lb n="4" xml:id="p127-3"/>Πρότερον γὰρ δεῖ εἶναι τὸν ἄνθρωπον, εἶθ’ οὕτως γελαστικόν.<note type="apparatus" n="4" target="#p127-3">τὸν om. FV</note>
             </p>
           </div>
-          <div type="textpart" subtype="section" n="125">
+          <div type="textpart" subtype="section" n="126">
             <quote type="lemma">
               <lb n="5" xml:id="p127-4"/>Καὶ τὸ ἑκάστην οὐσίαν ἑνὸς μὲν εἴδους μετέχειν, συμβεβηκότων<note type="apparatus" n="5-8" target="#p127-4 #p127-5 #p127-6 #p127-7">καὶ τὸ ἑκάστην — λευκότητος] horum loco sub titulo Περὶ κοινωνίας εἴδους καὶ συμβεβηκότος habet Εἴδους δὲ καὶ συμβεβηκότος. εἴδους καὶ συμβεβηκότος κοινότητα μὲν μίαν λέγει, ἑτερότητας δὲ πλείους. λέγει οὖν καὶ τὴν αἰτίαν, δι’ ἣν μίαν μὲν κοινότητα εἶπε, τὰς δ’ ἑτερότητας πλείους, ἣν καὶ ἡμεῖς πρότερον εἴπομεν, ὅτι τὰ πλεῖστον διεστηκότα σπανίους μὲν ἔχουσι τὰς κοινότητας, πλείους δὲ τὰς ἑτερότητας. τοὐναντίον δὲ τὰ συνημμένα ἐπὶ πολὺ ὀλιγοστὰς μὲν ἔχουσι τὰς ἑτερότητας, τὰς δὲ κοινότητας πλείους. κοινὸν τοίνυν ἐστὶν ἀμφοτέρων τὸ ἐπὶ πλειόνων λέγεσθαι· καὶ γὰρ ὁ ἄνθρωπος κατὰ σωκράτους καὶ ἀλκιβιάδου καὶ τῶν λοιπῶν κατηγορεῖται, καὶ τὸ μέλαν κατά τε αἰθίοπος καὶ κόρακος καὶ ἑτέρων πολλῶν. tum sub titulo Περὶ διαφορᾶς αὐτῶν habet Ἴδια δὲ ἑκατέρου. Ἴδιον δὲ τοῦ μὲν εἴδους ἐν τῷ τί ἐστι κατηγορεῖσθαι, τοῦ δὲ συμβεβηκότος ἐν τῷ ὁποῖον τί ἐστιν ἢ πῶς ἔχον. ὁποῖον γὰρ αἰθίοψ ἐρωτηθέντες, ὑγιαίνει ἢ νοσεῖ λέγομεν. τὸ δὲ εἶδος εἰ καὶ ἐν τῷ ὁποῖον τί ἐστι λέγεται, ἀλλ’ ἀπὸ τῶν διαφορῶν τοῦτο μετέχει, καθὼς καὶ πρότερον εἴπομεν. ἔτι ἑκάστη μὲν οὐσία ἑνὸς εἴδους μετέχει, συμβεβηκότων δὲ πλειόνων, οἷον γρυπότητος, σιμότητος, μελανίας. ἔτι τὸ μὲν εἶδος πρότερον, τὸ δὲ συμβεβηκὸς ὕστερον. πρότερον γὰρ δεῖ εἶναι ἄνθρωπον, εἶτα μέλανα p</note>
               <lb n="6" xml:id="p127-5"/>δὲ πλειόνων.
@@ -4289,7 +4296,7 @@
             </p>
             </div>
           <pb n="128" facs="https://archive.org/download/commentariainari04akaduoft/page/n297.jpg"/>
-          <div type="textpart" subtype="section" n="126">
+          <div type="textpart" subtype="section" n="127">
             <quote type="lemma">
               <lb n="1" xml:id="p128-0"/>p. 21,15 Καὶ τοῦ μὲν εἴδους ἡ μετοχὴ ἐπίσης.<milestone type="alt-edition" unit="line" ed="ed. princeps Venetiis 1500" n="20"/>
             </quote>

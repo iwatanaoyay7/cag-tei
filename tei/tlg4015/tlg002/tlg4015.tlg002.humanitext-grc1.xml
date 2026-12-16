@@ -60,6 +60,7 @@
       <change when="2026-11-18" who="#NI">Bekker reference of 1 lemma misread by the OCR corrected on the page image: p. 379 (52a → 52a24).</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 28 errors of the transcription corrected; 14 evident misprints of the edition given as choice/sic/corr; 4 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 3 lemmata misprinted in the edition, kept as printed and given with the right reference (sic/corr), checked on the page images: p. 176 (33b14 for 34b14), p. 476 (29a22 for 69a22), p. 477 (26a37 for 69a37).</change>
+      <change when="2026-12-16" who="#NI">The lemma of p. 119, ll. 2–3 (29b29), which had been split into two divisions after its first line, encoded as one quotation in one division with its Bekker reference, checked on the page image; the division is now lemma 1 of the chapter (there is no introduction before it).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -5106,15 +5107,13 @@
         <pb n="119" facs="https://archive.org/download/commentariaina13pt12akaduoft/page/n414.jpg"/>
           <div type="textpart" subtype="chapter" n="2">
           <head><lb n="1" xml:id="p119-0"/>ΑΡΧΗ ΤΩΝ ΜΙΞΕΩΝ.<note type="apparatus" n="1" target="#p119-0">ἀρχὴ τῶν μίξεων, post quae add. Ἰωάννου γραμματικοῦ Ἀλεξανδρέως εἰς τὸ πρῶτον τῶν προτέρων ἀναλυτικῶν ἐκ τῶν συνουσιῶν Ἀμμωνίου. τοῦ αὐτοῦ εἰς τὸ αʹ τῶν προτέρων ἀναλυτικῶν ἐκ τῶν συνουσιῶν Ἀμμωνίου τοῦ Ἑρμείου τῶν εἰς τρία τὸ πρῶτον (corr. e βʹ) V: ἰωου φιλοπόνου εἰς τὰς μίξεις τοῦ ἀριστοτλ B: τοῦ αὐτοῦ εἰς τὸ αʹ τῶν προτέρων ἀναλυτικῶν. | βιβλίον βʹ t</note></head>
-          <div type="textpart" subtype="lemma" n="0">
-            <milestone unit="bekker" n="29b29"/>
-            <p>
-              <lb n="2" xml:id="p119-1"/>Ἐπεὶ δ’ ἕτερόν ἐστιν ὑπάρχειν τε καὶ ἐξ ἀνάγκης
-            </p>
-          </div>
           <div type="textpart" subtype="lemma" n="1">
-            <p>
+            <milestone unit="bekker" n="29b29"/>
+            <quote type="lemma">
+              <lb n="2" xml:id="p119-1"/>Ἐπεὶ δ’ ἕτερόν ἐστιν ὑπάρχειν τε καὶ ἐξ ἀνάγκης
               <lb n="3" xml:id="p119-2"/>ὑπάρχειν καὶ ἐνδέχεσθαι ὑπάρχειν.
+            </quote>
+            <p>
               <lb n="4" xml:id="p119-3"/>Πληρώσας τὸν περὶ τῶν τριῶν σχημάτων τῶν ὑπαρχουσῶν προτάσεων<note type="apparatus" n="4" target="#p119-3">τὸν ante</note><milestone type="alt-edition" unit="line" ed="Trincavelli 1536" n="7"/>
               <lb n="5" xml:id="p119-4"/>λόγον μέτεισιν ἐπὶ τὰς τοῦ ἀναγκαίου προτάσεις, καὶ εἰκότως δευτέραν<note type="apparatus" n="5" target="#p119-4">λόγον collocat t post τῶν alt. add. ἐξ S</note>
               <lb n="6" xml:id="p119-5"/>αὐταῖς ἐπιτίθησι τάξιν. ἐπειδὴ γὰρ τὰ μὲν τῶν ὄντων ἀεὶ ὡσαύτως<note type="apparatus" n="6" target="#p119-5">αὐταῖς S: αὐτοῖς BVt ἐπεὶ B</note>

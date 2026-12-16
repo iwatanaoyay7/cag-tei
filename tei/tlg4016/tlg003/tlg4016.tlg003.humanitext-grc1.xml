@@ -54,6 +54,7 @@
       <change when="2026-11-18" who="#NI">Bekker references of 2 lemmata misread by the OCR corrected on the page images: p. 29 (16ai9 → 16a19), p. 266 (32b32 → 23b32).</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 43 errors of the transcription corrected; 28 evident misprints of the edition given as choice/sic/corr; 11 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 3 lemmata corrected on the page images: p. 54 (16b → 16b19), p. 81 (17a2 → 17a26), p. 188 (20a3 → 20a31).</change>
+      <change when="2026-12-16" who="#NI">Lemma quotations checked on the page images: the division of the lemma 16b19 made to begin with the lemma at p. 54, l. 1 (it had begun at l. 23, inside the commentary) and the reference given twice removed once; the lemmata of p. 54, ll. 1–7, p. 123, ll. 1–14, p. 203, l. 21 – p. 204, l. 14, p. 219, l. 24 – p. 221, l. 10 and p. 238, l. 20 – p. 239, l. 16 encoded as quotations to their full extent.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -2003,9 +2004,11 @@
               <lb n="29" xml:id="p53-28"/>ἐπισκεψώμεθα τὰ ἐφεξῆς ὑπὸ τοῦ Ἀριστοτέλους λεγόμενα περὶ τοῦ<note type="apparatus" n="29" target="#p53-28">ἐπισκεψώμεθα F</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="20"/>
               <lb n="30" xml:id="p53-29"/>ῥήματος.
             </p>
-            <pb n="54" facs="https://archive.org/download/commentariainari04akaduoft/page/n583.jpg"/>
+            </div>
+          <pb n="54" facs="https://archive.org/download/commentariainari04akaduoft/page/n583.jpg"/>
+          <div type="textpart" subtype="lemma" n="10">
             <milestone unit="bekker" n="16b19"/>
-            <p>
+            <quote type="lemma">
               <lb n="1" xml:id="p54-0"/>Αὐτὰ μὲν οὖν καθ’ ἑαυτὰ λεγόμενα τὰ ῥήματα ὀνόματά<note type="apparatus" n="1-2" target="#p54-0 #p54-1">ὀνόματα — νοῆσαι (7) om. M</note>
               <lb n="2" xml:id="p54-1"/>ἐστι καὶ σημαίνει τι (ἵστησι γὰρ ὁ λέγων τὴν διάνοιαν<note type="apparatus" n="2" target="#p54-1">ἐστὶ suppl. F2 post ἐστὶ add. ἤγουν σημαντικὰ F</note>
               <lb n="3" xml:id="p54-2"/>καὶ ὁ ἀκούσας ἠρέμησεν), ἀλλ’ εἰ ἔστιν ἢ μή, οὔπω σημαίνει·<note type="apparatus" n="3" target="#p54-2">καὶ ὁ — νοῆσαι (7) om. a σημ.] cf. p. 55,11</note>
@@ -2013,6 +2016,8 @@
               <lb n="5" xml:id="p54-4"/>οὐδ’ ἂν τὸ ὂν εἴπῃς αὐτὸ ψιλόν· αὐτὸ μὲν γὰρ οὐδέν ἐστι,<note type="apparatus" n="5" target="#p54-4">αὐτὸ καθ’ ἑαυτὸ Ab (cf. p. 57,2)</note>
               <lb n="6" xml:id="p54-5"/>προσσημαίνει δὲ σύνθεσίν τινα, ἣν ἄνευ τῶν συγκειμένων οὐκ
               <lb n="7" xml:id="p54-6"/>ἔστι νοῆσαι.
+            </quote>
+            <p>
               <lb n="8" xml:id="p54-7"/>Παραδοὺς ἡμῖν διὰ τῶν προειρημένων τὸν τοῦ <milestone type="alt-edition" unit="folio" ed="Venetiis 1545" n="44v"/> ῥήματος ὁρισμὸν<note type="apparatus" n="8" target="#p54-7">παραδοὺς γὰρ Fa</note>
               <lb n="9" xml:id="p54-8"/>κοινότερόν τε καὶ ἰδικώτερον, βούλεται διὰ τούτων εἰπεῖν ὅπως ἔχουσι τὰ
               <lb n="10" xml:id="p54-9"/>ῥήματα πρὸς τὸ σημαίνειν τι ἀληθὲς ἢ ψεῦδος, ἤδη μὲν κατ’ ἀρχάς, ἐν<note type="apparatus" n="10" target="#p54-9">post μὲν add. γὰρ F: οὖν G κατ’ ἀρχάς] p. 16a9 sq.</note>
@@ -2028,11 +2033,6 @@
               <lb n="20" xml:id="p54-19"/>αὐτῷ προστεθῇ ῥῆμα· διὰ δὲ τούτων περὶ τοῦ ῥήματος τὰ αὐτὰ ἡμῖν<note type="apparatus" n="20" target="#p54-19">τὰ om. G</note>
               <lb n="21" xml:id="p54-20"/>παραδιδοὺς θεωρήματα, ὅτι σημαντικὸν μέν ἐστιν ἐνεργειῶν τινων ἢ<note type="apparatus" n="21" target="#p54-20">παραδοὺς G</note>
               <lb n="22" xml:id="p54-21"/>παθῶν, οὐ μέντοι ἀληθείας ἢ ψεύδους, ἐὰν μή τι αὐτῷ συμπλακῇ ὄνομα,<milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="20"/>
-            </p>
-          </div>
-          <div type="textpart" subtype="lemma" n="10">
-            <milestone unit="bekker" n="16b19"/>
-            <p>
               <lb n="23" xml:id="p54-22"/>φησὶν αὐτὰ μὲν οὖν καθ’ ἑαυτὰ λεγόμενα τὰ ῥήματα ὀνόματά
               <lb n="24" xml:id="p54-23"/>ἐστι καὶ σημαίνει τι, ὀνόματα λέγων ἀντὶ τοῦ σημαντικά, διὸ καὶ<note type="apparatus" n="24" target="#p54-23">ἐστὶ om. F τοῦ τὰ σημαντ. G1</note>
               <lb n="25" xml:id="p54-24"/>ἐπήγαγε σαφέστερον τοῦτο ποιῶν τὸ καὶ σημαίνει τι· ἔπειτα τοῦτο κατασκευάζων<note type="apparatus" n="25" target="#p54-24">τὸ om. FGa</note>
@@ -4583,8 +4583,7 @@
           <pb n="123" facs="https://archive.org/download/commentariainari04akaduoft/page/n652.jpg"/>
           <div type="textpart" subtype="lemma" n="23">
             <milestone unit="bekker" n="17b38"/>
-            
-            <p>
+            <quote type="lemma">
               <lb n="1" xml:id="p123-0"/>Φανερὸν δὲ ὅτι καὶ μία ἀπόφασις μιᾶς καταφάσεως·<note type="apparatus" n="1" target="#p123-0">δὲ suppl. G² καὶ om. F post καταφάσεως add. ἐστι FG²Mab</note>
               <lb n="2" xml:id="p123-1"/>τὸ γὰρ αὐτὸ δεῖ ἀποφῆσαι τὴν ἀπόφασιν, ὅπερ κατέφησεν ἡ<note type="apparatus" n="2" target="#p123-1">τὸ—ψευδής (14) om. M ἀπόφασιν—ψευδής (14) om. a</note>
               <lb n="3" xml:id="p123-2"/>κατάφασις, καὶ ἀπὸ τοῦ αὐτοῦ, ἢ τῶν καθ’ ἕκαστά τινος ἢ
@@ -4599,6 +4598,8 @@
               <lb n="12" xml:id="p123-11"/>ὅτι αἱ ἐναντίαι ἄλλαι καὶ τίνες εἰσὶν αὗται, καὶ ὅτι οὐ<note type="apparatus" n="12" target="#p123-11">post αὗται add. εἴρηται b (cf. p. 125,4)</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="5"/>
               <lb n="13" xml:id="p123-12"/>πᾶσα ἀληθὴς ἢ ψευδὴς ἀντίφασις καὶ διὰ τί καὶ πότε ἀληθὴς
               <lb n="14" xml:id="p123-13"/>ἢ ψευδής.
+            </quote>
+            <p>
               <lb n="15" xml:id="p123-14"/>Πάσαις ἐπεξελθὼν ταῖς ἀντιθέσεσι τῶν προτάσεων ὁ Ἀριστοτέλης<note type="apparatus" n="15" target="#p123-14">ἐξελθὼν AMa: ἐπελθὼν Brand.</note>
               <lb n="16" xml:id="p123-15"/>ὥσπερ πόρισμά τι συνάγει καὶ παραδίδωσιν ἡμῖν διὰ τούτων ὅτι τῇ μιᾷ<note type="apparatus" n="16" target="#p123-15">ἡμῖν om. G</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="10"/>
               <lb n="17" xml:id="p123-16"/>καταφάσει μίαν μόνην ἀπόφασιν μάχεσθαι δυνατόν, πλείους δὲ μιᾷ ἀδύνατον.<note type="apparatus" n="17" target="#p123-16">μιᾷ] μιᾶς AFMa</note>
@@ -7647,8 +7648,7 @@
           </div>
           <div type="textpart" subtype="lemma" n="46">
             <milestone unit="bekker" n="20b31"/>
-            
-            <p>
+            <quote type="lemma">
               <lb n="21" xml:id="p203-20"/>Ἐπεὶ δὲ τὰ μὲν κατηγορεῖται συντιθέμενα ὡς ἓν τὸ<note type="apparatus" n="21" target="#p203-20">ὡς — δίπουν (p. 204, 14) om. M</note>
               <lb n="22" xml:id="p203-21"/>πᾶν κατηγόρημα τῶν χωρὶς κατηγορουμένων, τὰ δὲ οὔ, τίς ἡ<note type="apparatus" n="22" target="#p203-21">post κατηγόρημα add. γίγνεσθαι a</note>
               <lb n="23" xml:id="p203-22"/>διαφορά; κατὰ γὰρ τοῦ ἀνθρώπου ἀληθὲς εἰπεῖν καὶ χωρὶς<note type="apparatus" n="23" target="#p203-22">κατὰ — δίπουν (p. 204,14) om. a κατὰ] ἐπὶ G ἀληθῶς G</note>
@@ -7662,9 +7662,7 @@
               <lb n="31" xml:id="p203-30"/>καὶ πάλιν μουσικὸς λευκὸς βαδίζων, καὶ ταῦτα πολλάκις
               <lb n="32" xml:id="p203-31"/>πεπλεγμένα. ἔτι εἰ ὁ Σωκράτης Σωκράτης καὶ ἄνθρωπος,<note type="apparatus" n="32" target="#p203-31">συμπεπλεγ. FG post πεπλεγ. add. εἰς ἄπειρον b</note>
               <lb n="33" xml:id="p203-32"/>καὶ Σωκράτης Σωκράτης ἄνθρωπος. καὶ εἰ ἄνθρωπος<note type="apparatus" n="33" target="#p203-32">σωκράτης (ante ἄνθρ.) in ras. F: om. A</note>
-            </p>
-            <pb n="204" facs="https://archive.org/download/commentariainari04akaduoft/page/n733.jpg"/>
-            <p>
+              <pb n="204" facs="https://archive.org/download/commentariainari04akaduoft/page/n733.jpg"/>
               <lb n="1" xml:id="p204-0"/>καὶ δίπους, καὶ ἄνθρωπος δίπους. ὅτι μὲν οὖν εἴ τις ἁπλῶς<note type="apparatus" n="1" target="#p204-0">καὶ ἄνθρ. δίπ.] καὶ εἰ ἄνθρ. δίπους καὶ ἄνθρ. δίπ. G: καὶ ἄνθρ. ἄνθρ. δίπ. b ὅτι—δίπουν (14) om. G</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="25"/>
               <lb n="2" xml:id="p204-1"/>φήσει τὰς συμπλοκὰς γίνεσθαι, πολλὰ συμβαίνει λέγειν ἄτοπα,
               <lb n="3" xml:id="p204-2"/>δῆλον· ὅπως δὲ θετέον, λέγομεν νῦν. τῶν δὴ κατηγορουμένων <milestone type="alt-edition" unit="folio" ed="Venetiis 1545" n="163v"/>
@@ -7679,6 +7677,8 @@
               <lb n="12" xml:id="p204-11"/>γὰρ κατὰ συμβεβηκός. ἔτι οὐδ’ ὅσα ἐνυπάρχει ἐν τῷ ἑτέρῳ·<milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="10"/>
               <lb n="13" xml:id="p204-12"/>διὸ οὔτε τὸ λευκὸν πολλάκις οὔτε ὁ ἄνθρωπός ἐστι ζῷον ἢ<note type="apparatus" n="13" target="#p204-12">ἄνθρωπος ἄνθρωπος b ἔστι om. F: post ζῷον colloc. b</note>
               <lb n="14" xml:id="p204-13"/>δίπουν· ἐνυπάρχει γὰρ ἐν τῷ ἀνθρώπῳ τὸ ζῷον καὶ τὸ δίπουν.<note type="apparatus" n="14" target="#p204-13">τὸ δίπουν καὶ τὸ ζῷον colloc. F</note>
+            </quote>
+            <p>
               <lb n="15" xml:id="p204-14"/>Εἰπὼν ἐν τοῖς προλαβοῦσιν ὅτι τῶν διαφόρων κατὰ τοῦ αὐτοῦ κατηγορημάτων<note type="apparatus" n="15" target="#p204-14">ἐν τοῖς προλαβοῦσι] p. 20b13 sq.</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="15"/>
               <lb n="16" xml:id="p204-15"/>τὰ μὲν δύναται συμπλέκεσθαι καὶ μίαν τινὰ ἐξ ἁπάντων κατηγορίαν
               <lb n="17" xml:id="p204-16"/>ποιεῖν τὰ δὲ οὐ δύναται, καὶ μηδένα ἡμῖν κανόνα ἐν ἐκείνοις παραδοὺς
@@ -8246,8 +8246,7 @@
           </div>
           <div type="textpart" subtype="lemma" n="49">
             <milestone unit="bekker" n="21a38"/>
-            
-            <p>
+            <quote type="lemma">
               <lb n="24" xml:id="p219-23"/>Εἰ γὰρ τῶν συμπλεκομένων αὗται ἀλλήλαις ἀντίκεινται<milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="15"/>
               <lb n="25" xml:id="p219-24"/>αἱ ἀντιφάσεις, ὅσαι κατὰ τὸ εἶναι καὶ μὴ εἶναι τάττονται,<note type="apparatus" n="25" target="#p219-24">αἱ om. AMab (cf. p. 221, 25) ὅσαι — οὐκ ἀληθές (221, 10) om. M τὸ μὴ εἶναι καὶ εἶναι colloc. FG τάττονται — οὐκ ἀληθές (221, 10) om. a</note>
               <lb n="26" xml:id="p219-25"/>οἷον τοῦ εἶναι ἄνθρωπον ἀπόφασις τὸ μὴ εἶναι ἄνθρωπον,<note type="apparatus" n="26" target="#p219-25">τὸ] τοῦ G</note>
@@ -8258,9 +8257,7 @@
               <lb n="31" xml:id="p219-30"/>οὕτως, καὶ ὅσαις τὸ εἶναι μὴ προστίθεται, τὸ αὐτὸ ποιήσει τὸ<note type="apparatus" n="31" target="#p219-30">ὅσοις Gb προστίθεσθαι A</note><note type="apparatus" n="31-32" target="#p219-30 #p219-31">τὸ ἀντὶ — οὐκ ἀληθές (221, 10) om. G</note>
               <lb n="32" xml:id="p219-31"/>ἀντὶ τοῦ εἶναι λεγόμενον, οἷον τοῦ ἄνθρωπος βαδίζει οὐ τὸ
               <lb n="33" xml:id="p219-32"/>οὐκ ἄνθρωπος βαδίζει ἀπόφασίς ἐστιν, ἀλλὰ τὸ οὐ βαδίζει<note type="apparatus" n="33" target="#p219-32">ἔστιν A: ἔσται b: om. F</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="25"/>
-            </p>
-            <pb n="220" facs="https://archive.org/download/commentariainari04akaduoft/page/n749.jpg"/>
-            <p>
+              <pb n="220" facs="https://archive.org/download/commentariainari04akaduoft/page/n749.jpg"/>
               <lb n="1" xml:id="p220-0"/>ἄνθρωπος (οὐδὲν γὰρ διαφέρει εἰπεῖν ἄνθρωπον βαδίζειν ἢ
               <lb n="2" xml:id="p220-1"/>ἄνθρωπον βαδίζοντα εἶναι)· ὥστε εἰ οὕτω πανταχοῦ, καὶ τοῦ
               <lb n="3" xml:id="p220-2"/>δυνατὸν εἶναι ἀπόφασις ἔσται οὐ τὸ μὴ δυνατὸν εἶναι, ἀλλὰ τὸ<note type="apparatus" n="3-4" target="#p220-2 #p220-3">τὸ δυνατὸν μὴ εἶναι ἀλλ’ οὐ τὸ μὴ δυν. εἶναι Ab (cf. p. 222,26)</note>
@@ -8294,9 +8291,7 @@
               <lb n="31" xml:id="p220-30"/>(ἀντίκεινται γάρ), οὐδέ γε τὸ δυνατὸν μὴ εἶναι καὶ τὸ οὐ δυνατὸν<note type="apparatus" n="31" target="#p220-30">ἀντίκεινται—ἀληθεύονται (32) suppl. F2 ἀντίκειται A alt. τὸ om. b οὐ] μὴ F</note>
               <lb n="32" xml:id="p220-31"/>μὴ εἶναι οὐδέποτε ἅμα ἐπὶ τοῦ αὐτοῦ ἀληθεύονται. ὁμοίως
               <lb n="33" xml:id="p220-32"/>δὲ καὶ τοῦ ἀναγκαῖον εἶναι ἀπόφασις οὐ τὸ ἀναγκαῖον μὴ εἶναι,<note type="apparatus" n="33" target="#p220-32">μὴ om. A</note>
-            </p>
-            <pb n="221" facs="https://archive.org/download/commentariainari04akaduoft/page/n750.jpg"/>
-            <p>
+              <pb n="221" facs="https://archive.org/download/commentariainari04akaduoft/page/n750.jpg"/>
               <lb n="1" xml:id="p221-0"/>ἀλλὰ τὸ μὴ ἀναγκαῖον εἶναι, τοῦ δὲ ἀναγκαῖον μὴ εἶναι τὸ μὴ<milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="10"/>
               <lb n="2" xml:id="p221-1"/>ἀναγκαῖον μὴ εἶναι, καὶ τοῦ ἀδύνατον εἶναι οὐ τὸ ἀδύνατον μὴ
               <lb n="3" xml:id="p221-2"/>εἶναι, ἀλλὰ τὸ μὴ ἀδύνατον εἶναι, τοῦ δὲ ἀδύνατον μὴ εἶναι<note type="apparatus" n="3" target="#p221-2">prius μὴ] οὐκ F</note>
@@ -8307,6 +8302,8 @@
               <lb n="8" xml:id="p221-7"/>φάσεις· δυνατόν — οὐ δυνατόν, ἐνδεχόμενον — οὐκ<note type="apparatus" n="8" target="#p221-7">post φάσεις add. καὶ ἀποφάσεις F</note>
               <lb n="9" xml:id="p221-8"/>ἐνδεχόμενον, ἀδύνατον — οὐκ ἀδύνατον, ἀναγκαῖον — οὐκ
               <lb n="10" xml:id="p221-9"/>ἀναγκαῖον, ἀληθές — οὐκ ἀληθές.<milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="20"/>
+            </quote>
+            <p>
               <lb n="11" xml:id="p221-10"/>Βούλεται μέν, ὥσπερ ἐλέγομεν, ἐπισκέψασθαι διὰ τούτων τίνα τρόπον<note type="apparatus" n="11" target="#p221-10">μὲν om. F ἐλέγομεν] p. 214,10</note>
               <lb n="12" xml:id="p221-11"/>ἐκ τῶν μετὰ τρόπου καταφάσεων γίνεσθαι χρὴ τὰς ἀποφάσεις· ὅπερ δὲ<note type="apparatus" n="12" target="#p221-11">ὥσπερ A</note>
               <lb n="13" xml:id="p221-12"/>ἄν τις περὶ αὐτῶν πιθανὸν εἶναι ὑπέλαβεν, οὐκ ὂν ἀληθές, λέγω δὲ τὸ<note type="apparatus" n="13" target="#p221-12">πιθ. περὶ αὐτῶν colloc. G ὃν] ἦν a</note>
@@ -8959,8 +8956,7 @@
           </div>
           <div type="textpart" subtype="lemma" n="54">
             <milestone unit="bekker" n="22b29"/>
-            
-            <p>
+            <quote type="lemma">
               <lb n="20" xml:id="p238-19"/>Ἀπορήσειε δ’ ἄν τις εἰ τῷ ἀναγκαῖον εἶναι τὸ δυνατὸν<note type="apparatus" n="20" target="#p238-19">τῷ] τῶν F1 τὸ δυν.—πᾶν (239,16) om. M</note>
               <lb n="21" xml:id="p238-20"/>εἶναι ἕπεται· εἴ τε γὰρ μὴ ἕπεται, ἡ ἀντίφασις ἀκολουθήσει,<note type="apparatus" n="21" target="#p238-20">τε om. G γὰρ ἂν μὴ ἕπηται A</note>
               <lb n="22" xml:id="p238-21"/>τὸ μὴ δυνατὸν εἶναι, καὶ εἴ τις ταύτην μὴ φήσειεν εἶναι<note type="apparatus" n="22" target="#p238-21">καὶ—πᾶν (239,16) om. a μὴ ταύτην colloc. FG</note>
@@ -8974,9 +8970,7 @@
               <lb n="30" xml:id="p238-29"/>πῦρ θερμαντικὸν καὶ ἔχει δύναμιν ἄλογον. <milestone type="alt-edition" unit="folio" ed="Venetiis 1545" n="191v"/> αἱ μὲν οὖν μετὰ
               <lb n="31" xml:id="p238-30"/>λόγου δυνάμεις αἱ αὐταὶ πλειόνων καὶ τῶν ἐναντίων, αἱ δὲ
               <lb n="32" xml:id="p238-31"/>ἄλογοι οὐ πᾶσαι, ἀλλ’, ὥσπερ εἴρηται, τὸ πῦρ οὐ δυνατὸν θερμαίνειν
-            </p>
-            <pb n="239" facs="https://archive.org/download/commentariainari04akaduoft/page/n768.jpg"/>
-            <p>
+              <pb n="239" facs="https://archive.org/download/commentariainari04akaduoft/page/n768.jpg"/>
               <lb n="1" xml:id="p239-0"/>καὶ μή, οὐδ’ ὅσα ἄλλα ἐνεργεῖ ἀεί. ἔνια μέντοι δύναται<note type="apparatus" n="1-2" target="#p239-0 #p239-1">δύνανται A</note>
               <lb n="2" xml:id="p239-1"/>καὶ τῶν κατὰ τὰς ἀλόγους δυνάμεις ἅμα τὰ ἀντικείμενα<milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="5"/>
               <lb n="3" xml:id="p239-2"/>δέξασθαι. ἀλλὰ τοῦτο μὲν τούτου χάριν εἴρηται, ὅτι οὐ πᾶσα
@@ -8993,6 +8987,8 @@
               <lb n="14" xml:id="p239-13"/>ἀναγκαίου ἁπλῶς εἰπεῖν, θάτερον δὲ ἀληθές. ὥστε ἐπεὶ τῷ
               <lb n="15" xml:id="p239-14"/>ἐν μέρει τὸ καθόλου ἕπεται, τῷ ἐξ ἀνάγκης ὄντι ἕψεται τὸ<note type="apparatus" n="15" target="#p239-14">ἔψ.] ἕπεται b (recte, cf. p. 244,14)</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="20"/>
               <lb n="16" xml:id="p239-15"/>δύνασθαι εἶναι, οὐ μέντοι πᾶν.
+            </quote>
+            <p>
               <lb n="17" xml:id="p239-16"/>Κατασκευάζων γὰρ ὅτι τῶν τεττάρων τοῦ ἀναγκαίου προτάσεων<note type="apparatus" n="17" target="#p239-16">γὰρ om. F</note>
               <lb n="18" xml:id="p239-17"/>μόνην τὴν οὐκ ἀναγκαῖον μὴ εἶναι δυνατὸν ἀκολουθεῖν τῇ δυνατὸν εἶναι,<note type="apparatus" n="18" target="#p239-17">μὴ suppl. G² δυνατὸν ἀκολ.—ἀναγκ. εἶναι (19) om. M</note>
               <lb n="19" xml:id="p239-18"/>τῶν δὲ ἄλλων οὐδεμίαν, πρῶτον μὲν ἐδείκνυ τὴν οὐκ ἀναγκαῖον εἶναι μὴ<note type="apparatus" n="19" target="#p239-18">ἄλλων δὲ colloc. G ἐδείκνυε G</note><milestone type="alt-edition" unit="line" ed="Venetiis 1545" n="25"/>

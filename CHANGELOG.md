@@ -5,6 +5,58 @@ Each file's `revisionDesc` records the changes to that file. Version numbers: th
 readings and numbers, the second for additions to the encoding or larger revisions of the divisions, the first for
 changes that affect how passages are cited.
 
+## 1.2.0 (2026-12-16)
+
+- The divisions of 25 places in 15 files corrected on the page images. After version 1.1.0 we searched all 59 files
+  for three patterns: headings that are in fact lemmata or lines of text; Bekker references that do not stand at the
+  head of a lemma division; and lemma divisions without a quotation in commentaries where the lemma is set apart.
+  Every candidate was checked on the page image. Division numbers below are those of this version.
+  - Lemmata that had been encoded as headings, now lemma divisions with the lemma as a quotation:
+    Ammonius, *In Isagogen* (`tlg4016.tlg001`) p. 91 l. 20 (new section 2.60) and p. 117 ll. 9–10 (2.96; the same
+    lemma is printed twice, ll. 3–4 and 9–10, and 2.95 is now the first of them with its commentary);
+    Ammonius, *In Categorias* (`tlg4016.tlg002`) p. 15 l. 3 `1a1` (new lemma 1.1);
+    Alexander, *In Topica* (`tlg0732.tlg006`) p. 372 l. 9 (new lemma 5.4, printed without a Bekker reference);
+    Alexander, *In Metaphysica* (`tlg0732.tlg004`) p. 568 l. 38: the second line of lemma `1046a36`, now inside the
+    quotation.
+  - Lemmata that were not divisions of their own, or began at the wrong line; their Bekker reference had been put at
+    the head of the page or inside the preceding division:
+    Ammonius, *In Analytica Priora* (`tlg4016.tlg004`) p. 41 l. 8 `30a19` (new lemma 4.2), p. 47 l. 1 `32b9` (new
+    7.10), p. 47 l. 37 `32b25` (new 7.19), p. 70 l. 1 `41b6` (new 20.1), p. 72 l. 31 `41b39` (20.8, which began one
+    line early); p. 48: the reference `32b38`, given twice, stands once, and the heading before it is the heading of
+    chapter 8;
+    Ammonius, *In De Interpretatione* (`tlg4016.tlg003`) p. 54 l. 1 `16b19` (lemma 1.10, which began at l. 23 in the
+    middle of the commentary);
+    Eustratius et al., *In Ethica Nicomachea* (`tlg4031.tlg002`) p. 564 ll. 16–17 `1175a29` (new lemma 9.27).
+  - Lemma quotations marked where the lemma and its commentary had been one paragraph:
+    Ammonius, *In De Interpretatione* p. 123 ll. 1–14 (`17b38`), p. 203 l. 21 – p. 204 l. 14 (`20b31`), p. 219 l. 24 –
+    p. 221 l. 10 (`21a38`), p. 238 l. 20 – p. 239 l. 16 (`22b29`);
+    Simplicius, *In De Caelo* (`tlg4013.tlg001`) p. 116 ll. 3–4 `270b4` (the words "P. 270b4" taken out of the text).
+  - Divisions removed where the print has no lemma (the continuation of the commentary after a page break or a
+    figure): Simplicius, *In De Caelo* p. 529 l. 1; Simplicius, *In Physica* (`tlg4013.tlg004`) p. 457 l. 20;
+    Alexander, *In Meteorologica* (`tlg0732.tlg008`) p. 161 l. 1.
+  - A lemma split in two divisions, now one: Philoponus, *In Analytica Priora* (`tlg4015.tlg002`) p. 119 ll. 2–3
+    `29b29` (lemma 2.1; there is no lemma 2.0 any more).
+  - Lines of text that had been encoded as headings: Simplicius, *In De Anima* (`tlg4013.tlg005`) p. 327 l. 3; Elias,
+    *In Categorias* (`tlg4020.tlg002`) p. 123 l. 12.
+  - Misprints of the edition in two references, recorded with `<sic>` and `<corr>`: Philoponus, *In Physica*
+    (`tlg4015.tlg009`) p. 77 l. 28, printed `185b31` for `186b31`; David, *In Isagogen* (`tlg4021.tlg002`) p. 175
+    l. 18, printed `2,8` for `8,8` (the printed words "p. 2,8" stay in the text).
+- A reading corrected: Ammonius, *In Analytica Priora* p. 72 l. 30, `διαφέρει.` (the full stop was missing).
+- Divisions renumbered (328 divisions in nine files; v1.1.0 → 1.2.0). Divisions are numbered in sequence within
+  their parent division, so the divisions after a corrected place have new numbers:
+  - Alexander, *In Topica* (`tlg0732.tlg006`): 5.4–5.93 → 5.5–5.94.
+  - Alexander, *In Meteorologica* (`tlg0732.tlg008`): 3.20–3.28 → 3.19–3.27.
+  - Simplicius, *In De Caelo* (`tlg4013.tlg001`): 2.60–2.69 → 2.59–2.68.
+  - Simplicius, *In Physica* (`tlg4013.tlg004`): 3.29–3.70 → 3.28–3.69.
+  - Philoponus, *In Analytica Priora* (`tlg4015.tlg002`): 2.0 → 2.1 (joined with the former 2.1).
+  - Ammonius, *In Isagogen* (`tlg4016.tlg001`): 2.60–2.126 → 2.61–2.127.
+  - Ammonius, *In Categorias* (`tlg4016.tlg002`): 1.1–1.25 → 1.2–1.26.
+  - Ammonius, *In Analytica Priora* (`tlg4016.tlg004`): 4.2–4.5 → 4.3–4.6; 7.10–7.17 → 7.11–7.18 and 7.18–7.19 →
+    7.20–7.21; 20.1–20.16 → 20.2–20.17.
+  - Eustratius et al., *In Ethica Nicomachea* (`tlg4031.tlg002`): 9.27–9.80 → 9.28–9.81.
+- Totals: 12,369 lemma divisions (12,366 in 1.1.0) and 12,251 Bekker references (12,253: three that were given twice
+  now stand once, and one is new). The lines, pages and apparatus entries are unchanged.
+
 ## 1.1.0 (2026-12-15)
 
 - The divisions and Bekker references of 15 places in nine files corrected on the page images. They were found by

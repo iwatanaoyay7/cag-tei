@@ -62,6 +62,7 @@
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 96 errors of the transcription corrected; 23 evident misprints of the edition given as choice/sic/corr; 13 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text; 13 lines that are not text (letters of a diagram, a mark at the foot of the page, a line of the apparatus) taken out of the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 3 lemmata misprinted in the edition, kept as printed and given with the right reference (sic/corr), checked on the page images: p. 125 (288b28 for 188b28), p. 280 (297a30 for 197a30), p. 863 (132b14 for 232b14).</change>
       <change when="2026-12-15" who="#NI">The lemma of p. 635, ll. 20–23 (214b24) and its commentary, which had been split into two divisions, joined into one (checked on the page image); the following lemmata of the chapter renumbered in sequence.</change>
+      <change when="2026-12-16" who="#NI">The Bekker reference of the lemma of p. 77, l. 28, misprinted 185b31 in the edition, given with the right value 186b31 beside the printed one; checked on the page image.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -2971,8 +2972,7 @@
             </p>
           </div>
           <div type="textpart" subtype="lemma" n="50">
-            <milestone unit="bekker" n="185b31"/>
-            <quote type="lemma">
+            <quote type="lemma"><choice><sic><milestone unit="bekker" n="185b31"/></sic><corr><milestone unit="bekker" n="186b31"/></corr></choice>
               <lb n="28" xml:id="p77-27"/>Εἰ δὲ ἄλλῳ συμβέβηκε τὸ δίπουν καὶ τὸ ζῷον, καὶ μὴ<note type="apparatus" n="28" target="#p77-27">Εἰ δ’ t ἄλλο K</note><note type="apparatus" n="28-30" target="#p77-27 #p77-28 #p77-29">καὶ μή — ἑτέρῳ om. K</note>
               <lb n="29" xml:id="p77-28"/>ἐστιν ἑκάτερον ὅπερ ὄν τι, καὶ ὁ ἄνθρωπος ἂν εἴη τῶν συμβεβηκότων
               <lb n="30" xml:id="p77-29"/>ἑτέρῳ.

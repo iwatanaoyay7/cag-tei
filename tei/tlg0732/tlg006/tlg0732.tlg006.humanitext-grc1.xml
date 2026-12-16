@@ -58,6 +58,7 @@
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) corrected: the automatic division had closed every lemma after its first printed line, leaving the remaining lines of lemmata printed over two or more lines at the head of the following paragraph. Candidates were found from the letter-spacing of the lines on the page images (lemmata are printed spaced) and from the line geometry (centred last line, indented paragraph start), and every candidate was decided on the page image (Claude work teams; about 7,700 places in the corpus); the lines so decided are now inside the quotation, with pb inside the quotation where a lemma runs on to the next page. Where the lemma runs on in the same line as the commentary (Stephanus in De interpretatione), the quotation ends after the last spaced word and the paragraph continues in the same line without a new lb; where no lemma is printed and the paraphrase follows the Bekker reference directly (Michael in De partibus animalium from p. 37), the quotation is dropped and the division kept; centred last lines the edition does not count are inside the quotation as unnumbered lines.</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 148 errors of the transcription corrected; 13 evident misprints of the edition given as choice/sic/corr; 3 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text; 2 lines that are not text (letters of a diagram, a mark at the foot of the page, a line of the apparatus) taken out of the text.</change>
       <change when="2026-12-15" who="#NI">Lemma of p. 538, l. 20, printed after the words [Ἑτέρου. of the same line, encoded as a quotation with its Bekker reference (158a7), which had been left in the text; checked on the page image.</change>
+      <change when="2026-12-16" who="#NI">The lemma of p. 372, l. 9 (Καθάπερ ἀρετῆς πρὸς ἐπιστήμην, ὅτι τὸ μὲν ἐν πλείοσι.), encoded as a heading inside the preceding lemma, given a division of its own with the lemma as a quotation, checked on the page image; the following lemmata of the chapter renumbered in sequence.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -13999,13 +14000,17 @@
               <lb n="7" xml:id="p372-6"/>ἤγουν τοῖς ἀνθρώποις. τὴν δὲ ἀρετὴν καὶ ἐπιστήμην ἔλαβεν οὐχ ὡς<milestone type="alt-edition" unit="line" ed="Aldina 1513" n="35"/>
               <lb n="8" xml:id="p372-7"/>ἴδια ἀλλὰ πρὸς ἀπόδειξιν τοῦ ποῖα θεωρεῖται ἐν ὡρισμένοις ποῖα δὲ οὔ.]]
             </p>
-            <ab type="head"><lb n="9" xml:id="p372-8"/>Καθάπερ ἀρετῆς πρὸς ἐπιστήμην, ὅτι τὸ μὲν ἐν πλείοσι.<note type="apparatus" n="9" target="#p372-8">ἀρετῆς Arist. cf. vs. 1: ἀρετὴ libri ὅτι — πλείοσι ABDP: om. a</note></ab>
+          </div>
+          <div type="textpart" subtype="lemma" n="4">
+            <quote type="lemma">
+              <lb n="9" xml:id="p372-8"/>Καθάπερ ἀρετῆς πρὸς ἐπιστήμην, ὅτι τὸ μὲν ἐν πλείοσι.<note type="apparatus" n="9" target="#p372-8">ἀρετῆς Arist. cf. vs. 1: ἀρετὴ libri ὅτι — πλείοσι ABDP: om. a</note>
+            </quote>
             <p>
               <lb n="10" xml:id="p372-9"/>Ὅτι ἡ μὲν ἀρετὴ ἐν πλείοσι δυνάμεσι τῆς ψυχῆς γίνεται (καὶ γὰρ ἐν<note type="apparatus" n="10" target="#p372-9">ὅτι — πλείοσι a: ἡ δὲ ἀρετὴ ἐν μόνῳ τῷ λογιστικῷ: ἐν πλείοσι D: om. ABP δυνάμεσι τῆς ψυχῆς γίνεται om. a, sed cf. n. ad p. 370,26</note>
               <lb n="11" xml:id="p372-10"/>τῷ παθητικῷ καὶ τῷ λογιστικῷ), ἡ δὲ ἐπιστήμη ἐν μόνῳ τῷ λογιστικῷ.<note type="apparatus" n="11" target="#p372-10">ἡ — λογιστικῷ om. DP λογιστικῷ alterum aD: λογικῶ B</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="4">
+          <div type="textpart" subtype="lemma" n="5">
             <milestone unit="bekker" n="129a6"/>
             <quote type="lemma">
               <lb n="12" xml:id="p372-11"/>Ἔστι δὲ τὸ πρὸς ἄλλο ἴδιον ἀποδοῦναι.<note type="apparatus" n="12" target="#p372-11">—</note>
@@ -14021,7 +14026,7 @@
               <lb n="20" xml:id="p372-19"/>ὑπείκει αὐτοῖς.]]<note type="apparatus" n="20" target="#p372-19">aN Leo</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="5">
+          <div type="textpart" subtype="lemma" n="6">
             <milestone unit="bekker" n="129a17"/>
             <quote type="lemma">
               <lb n="21" xml:id="p372-20"/>Τῶν δὲ ἰδίων ἐστὶ λογικὰ μάλιστα.
@@ -14065,7 +14070,7 @@
               <lb n="26" xml:id="p373-25"/>πάντας δείξομεν πολιουμένους.⟧
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="6">
+          <div type="textpart" subtype="lemma" n="7">
             <milestone unit="bekker" n="129a26"/>
             <quote type="lemma">
               <lb n="27" xml:id="p373-26"/>Τὸ δ’ ἀεὶ πρὸς πολλοὺς χρόνους.
@@ -14077,7 +14082,7 @@
               <lb n="31" xml:id="p373-30"/>οὐκ ἔστι τὸ καθῆσθαι ἴδιον τοῦ Σωκράτους.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="7">
+          <div type="textpart" subtype="lemma" n="8">
             <milestone unit="bekker" n="129a28"/>
             <quote type="lemma">
               <lb n="32" xml:id="p373-31"/>Τὸ δὲ ποτὲ πρὸς τὸν νῦν λεγόμενον χρόνον ἐπισκοποῦμεν.<note type="apparatus" n="32-33" target="#p373-31 #p373-32">lemma ABDP: om. a πρὸς τὸν] καὶ τῷ B</note>
@@ -14098,7 +14103,7 @@
               <lb n="8" xml:id="p374-7"/>εὐεπιχείρητα καὶ πολλὰς ἀφορμὰς ἔχοντα λογικὰ καλεῖ.<note type="apparatus" n="8" target="#p374-7">περιέχοντα B</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="8">
+          <div type="textpart" subtype="lemma" n="9">
             <milestone unit="bekker" n="129a32"/>
             <quote type="lemma">
               <lb n="9" xml:id="p374-8"/>Τὸ μὲν οὖν πρὸς ἕτερον ἴδιον ῥηθὲν ἐκ τῶν περὶ τὸ<note type="apparatus" n="9" target="#p374-8">τὸ — ῥηθὲν om. a post μὲν add. γὰρ B</note>
@@ -14120,7 +14125,7 @@
               <lb n="23" xml:id="p374-22"/>φησί, κατασκευάζειν καὶ ἀνασκευάζειν τά τε καθ’ αὑτὰ ἴδια καὶ τὰ ἀεί.]]<note type="apparatus" n="23" target="#p374-22">fort. κατασκευάζοντα καὶ ἀνασκευάζοντα, at cf. p. 405,</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="9">
+          <div type="textpart" subtype="lemma" n="10">
             <milestone unit="bekker" n="129b1"/>
             <quote type="lemma">
               <lb n="24" xml:id="p374-23"/>Πρῶτον μὲν εἰ καλῶς.
@@ -14139,7 +14144,7 @@
               <lb n="3" xml:id="p375-2"/>τὴν φύσιν τοῦ πυρὸς ἢ τὴν ψυχήν.]]
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="10">
+          <div type="textpart" subtype="lemma" n="11">
             <milestone unit="bekker" n="129b2"/>
             <quote type="lemma">
               <lb n="4" xml:id="p375-3"/>Ἓν μέν, εἰ μὴ διὰ γνωριμωτέρων ἢ γνωριμωτέρων.<note type="apparatus" n="4" target="#p375-3">ἓν μὲν om. a μὴ om. A ἢ γνωριμώτερον A (B, pr. u): ἢ ἀγνωστοτέρων (ἀγνωστο in ras.) D: om. a</note>
@@ -14156,7 +14161,7 @@
               <lb n="13" xml:id="p375-12"/>γὰρ δῆλον τί ἐστι πῦρ τοῦ τί ἐστιν ἡ σφαιρικὴ ἄτομος.<note type="apparatus" n="13" target="#p375-12">τοῦ a: παρὸ N</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="11">
+          <div type="textpart" subtype="lemma" n="12">
             <milestone unit="bekker" n="129b13"/>
             <quote type="lemma">
               <lb n="14" xml:id="p375-13"/>Τὸ δέ, εἰ μὴ γνωριμώτερόν ἐστι.
@@ -14195,7 +14200,7 @@
               <lb n="15" xml:id="p376-14"/>εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="12">
+          <div type="textpart" subtype="lemma" n="13">
             <milestone unit="bekker" n="129b17"/>
             <quote type="lemma">
               <lb n="16" xml:id="p376-15"/>Ὥστε ὁποτέρου τούτων συμβάντος ἀσαφὲς γίνεται τὸ<milestone type="alt-edition" unit="line" ed="Aldina 1513" n="40"/>
@@ -14217,7 +14222,7 @@
               <lb n="30" xml:id="p376-29"/>τὰς κινήσεις καὶ τὰς αὐξήσεις καὶ τὰς ἄλλας ἐνεργείας ἀποτελοῦσιν.]
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="13">
+          <div type="textpart" subtype="lemma" n="14">
             <milestone unit="bekker" n="129b22"/>
             <quote type="lemma">
               <lb n="31" xml:id="p376-30"/>Κατασκευάζοντα δὲ εἰ διὰ γνωριμωτέρων κεῖται τὸ<note type="apparatus" n="31-32" target="#p376-30 #p376-31">lemma om. a κεῖται e κινεῖται corr. P</note>
@@ -14238,7 +14243,7 @@
               <lb n="7" xml:id="p377-6"/>πάντῃ καλῶς ἔχῃ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="14">
+          <div type="textpart" subtype="lemma" n="15">
             <milestone unit="bekker" n="129b23"/>
             <quote type="lemma">
               <lb n="8" xml:id="p377-7"/>Ἔσται γὰρ κατὰ τοῦτο.<milestone type="alt-edition" unit="page" ed="Aldina 1513" n="189"/>
@@ -14257,7 +14262,7 @@
               <lb n="19" xml:id="p377-18"/>καθ’ ὃν συνίσταται τὸ ἴδιον καλῶς ἀποδοθέν.]
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="15">
+          <div type="textpart" subtype="lemma" n="16">
             <milestone unit="bekker" n="129b30"/>
             <quote type="lemma">
               <lb n="20" xml:id="p377-19"/>Ἔπειτ’ ἀνασκευάζοντα μέν.
@@ -14278,7 +14283,7 @@
               <lb n="7" xml:id="p378-6"/>καὶ ἀποδεικνύναι μὴ καλῶς ἀποδεδομένον τὸ ἴδιον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="16">
+          <div type="textpart" subtype="lemma" n="17">
             <milestone unit="bekker" n="130a5"/>
             <quote type="lemma">
               <lb n="8" xml:id="p378-7"/>Ἔτι δὲ πρὸς τούτοις.<note type="apparatus" n="8" target="#p378-7">δὲ aB Arist.: om. ADP(P)</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="25"/>
@@ -14300,7 +14305,7 @@
               <lb n="22" xml:id="p378-21"/>σὺ φὴς τὸν κοιμώμενον αἰσθάνεσθαι; εἰ γάρ ᾐσθάνετο, καὶ ἑώρα.]
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="17">
+          <div type="textpart" subtype="lemma" n="18">
             <milestone unit="bekker" n="130a8"/>
             <quote type="lemma">
               <lb n="23" xml:id="p378-22"/>Κατασκευάζοντα δὲ εἰ μὴ πλείω σημαίνει.<note type="apparatus" n="23" target="#p378-22">κατασκευάζοντα δὲ om. a</note>
@@ -14332,7 +14337,7 @@
               <lb n="13" xml:id="p379-12"/>ἐκ τούτων συντιθέμενον, ἤγουν αὐτὸς ὁ λόγος δι’ οὗ ἀπεδόθη τὸ ἴδιον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="18">
+          <div type="textpart" subtype="lemma" n="19">
             <milestone unit="bekker" n="130a15"/>
             <quote type="lemma">
               <lb n="14" xml:id="p379-13"/>Εἰ πλεοναχῶς λέγεται.<note type="apparatus" n="14" target="#p379-13">λέγεται Arist.: λέγειτο (sic) a</note>
@@ -14354,7 +14359,7 @@
               <lb n="28" xml:id="p379-27"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="19">
+          <div type="textpart" subtype="lemma" n="20">
             <milestone unit="bekker" n="130a17"/>
             <quote type="lemma">
               <lb n="29" xml:id="p379-28"/>Δι’ ἃς δὲ αἰτίας, οὐκ ἄδηλόν ἐστιν ἐκ τῶν πρότερον<milestone type="alt-edition" unit="page" ed="Aldina 1513" n="189"/>
@@ -14370,7 +14375,7 @@
               <lb n="3" xml:id="p380-2"/>ἴδιον, προχειρισάμενος ἐπ’ αὐτοῦ ποιῆται τὸν ἔλεγχον.<note type="apparatus" n="3" target="#p380-2">ποιῆται aP: ποιεῖται ABD</note><milestone type="alt-edition" unit="page" ed="Aldina 1513" n="190"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="20">
+          <div type="textpart" subtype="lemma" n="21">
             <milestone unit="bekker" n="130a19"/>
             <quote type="lemma">
               <lb n="4" xml:id="p380-3"/>Οἷον ἐπεὶ τὸ ἐπίστασθαι τοῦτο πολλὰ σημαίνει.<note type="apparatus" n="4" target="#p380-3">ἐπεὶ a Arist.: om. ABDP</note>
@@ -14381,7 +14386,7 @@
               <lb n="7" xml:id="p380-6"/>προχείρισιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="21">
+          <div type="textpart" subtype="lemma" n="22">
             <milestone unit="bekker" n="130a29"/>
             <quote type="lemma">
               <lb n="8" xml:id="p380-7"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ πλεονάκις εἴρηκε τὸ<note type="apparatus" n="8-9" target="#p380-7 #p380-8">ἔσται δὲ συμπίπτον i. e. p. 130a34 lemma in a</note><note type="apparatus" n="8" target="#p380-7">ἔπειτα — μὲν om. D</note><note type="apparatus" n="8-9" target="#p380-7 #p380-8">εἴρηκε τὸ αὐτὸ ADP(C): τὸ αὐτὸ εἴρηται B et inv. ord. Arist.</note>
@@ -14401,7 +14406,7 @@
               <lb n="20" xml:id="p380-19"/>ὅτι ἡ γῆ τὸν κατώτατον ἐπέχει τόπον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="22">
+          <div type="textpart" subtype="lemma" n="23">
             <milestone unit="bekker" n="130b11"/>
             <quote type="lemma">
               <lb n="21" xml:id="p380-20"/>Εἰ τοιοῦτόν τι ἀποδέδωκεν.
@@ -14430,7 +14435,7 @@
               <lb n="13" xml:id="p381-12"/>ἀπό τινων, εἴ γε λάβοι τι τούτων ἐν τῷ ἀποδεδομένῳ ἰδίῳ.]<note type="apparatus" n="13" target="#p381-12">ἰδίῳ Leo</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="23">
+          <div type="textpart" subtype="lemma" n="24">
             <milestone unit="bekker" n="130b21"/>
             <quote type="lemma">
               <lb n="14" xml:id="p381-13"/>Οὐδενὶ κέχρηται κοινῷ.<note type="apparatus" n="14" target="#p381-13">— 18 ABDP: τὸ δὲ λέγειν ἴδιον τοῦ ζῴου τὸ ψυχὴν ἔχειν ἔοικε γραφικὸν εἶναι σφάλμα. (45) οὐ γὰρ ἠγνόησεν ὁ φιλόσοφος μὴ εἶναι ἴδιον τοῦ ζῴου τὸ ψυχὴν ἔχειν· κοινὸν γὰρ τοῦτο καὶ τοῖς φυτοῖς. κεῖσθαι γὰρ μᾶλλον ὀφείλει ζῴου ἴδιον εἶναι τὸ αἰσθητικὸν εἶναι ὡς τοῦ αἰσθητικοῦ μόνῳ τῷ ζῴῳ ἐφαρμόζοντος aN οὐδὲν B καλῶς — τὸ ἴδιον om. A</note>
@@ -14442,7 +14447,7 @@
               <lb n="18" xml:id="p381-17"/>ἀεὶ ὑπάρχον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="24">
+          <div type="textpart" subtype="lemma" n="25">
             <milestone unit="bekker" n="130b23"/>
             <quote type="lemma">
               <lb n="19" xml:id="p381-18"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ πλείω ἴδια ἀποδίδωσι<note type="apparatus" n="19" target="#p381-18">ἔπειτα — μὲν om. a</note>
@@ -14460,7 +14465,7 @@
             </p>
             </div>
           <pb n="382" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n437.jpg"/>
-          <div type="textpart" subtype="lemma" n="25">
+          <div type="textpart" subtype="lemma" n="26">
             <milestone unit="bekker" n="130b28"/>
             <quote type="lemma">
               <lb n="1" xml:id="p382-0"/>Ἀχρεῖον γὰρ γίνεται τὸ τοιοῦτον.
@@ -14481,7 +14486,7 @@
               <lb n="14" xml:id="p382-13"/>ὁποιονοῦν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="26">
+          <div type="textpart" subtype="lemma" n="27">
             <milestone unit="bekker" n="130b38"/>
             <quote type="lemma">
               <lb n="15" xml:id="p382-14"/>Εἰ αὐτῷ προσκέχρηται.
@@ -14495,7 +14500,7 @@
               <lb n="21" xml:id="p382-20"/>ὀφείλει ἄγνωστον εἶναι· χάριν γὰρ γνώσεως τοῦ ὑποκειμένου εἴληπται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="27">
+          <div type="textpart" subtype="lemma" n="28">
             <milestone unit="bekker" n="130b39"/>
             <quote type="lemma">
               <lb n="22" xml:id="p382-21"/>Ἢ τῶν αὐτοῦ τινι.<note type="apparatus" n="22" target="#p382-21">— p. 383,4 ABDP: ὁμοίως καὶ εἰ ληφθείη τι τῶν τοῦ ὑποκειμένου ὕστερον, (20) ἤγουν ὑστερογενὲς αὐτοῦ, ὡς ἴδιον αὐτοῦ, οὐ καλῶς ἀποδίδοται τὸ ἴδιον· τὰ γὰρ ὕστερα πιστοῦνται ἀπὸ τῶν πρώτων, οὐ μὴν τὰ πρῶτα ἀπὸ τῶν ὑστέρων. εἰ οὖν λαμβάνοιμέν τι τοῦ ὑποκειμένου ὕστερον ὡς ἴδιον αὐτοῦ, οὐκ ἔσται γνωριμώτερον οὕτως τὸ ἴδιον· οὐ γὰρ ἂν γένοιτο ἡμῖν τὸ ὑποκείμενον διὰ τοιούτου ἰδίου γνώριμον. ὁ γὰρ εἰπὼν ἴδιον τοῦ ζῴου οὐσίαν, ἧς εἶδός ἐστιν ὁ ἄνθρωπος, ἥμαρτε λαβών τι τοῦ ζῴου· μέρος γὰρ (25) ζῴου ὁ ἄνθρωπος καὶ ὑστερογενὲς αὐτοῦ aN</note>
@@ -14526,7 +14531,7 @@
               <lb n="12" xml:id="p383-11"/>δυνατόν ἐστι νοῆσαι ζῷον μὴ εὐθὺς συνεπινοοῦντας καὶ ψυχὴν καὶ σῶμα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="28">
+          <div type="textpart" subtype="lemma" n="29">
             <milestone unit="bekker" n="131a12"/>
             <quote type="lemma">
               <lb n="13" xml:id="p383-12"/>Τὸν αὐτὸν δὲ τρόπον καὶ ἐπὶ τῶν ἄλλων σκεπτέον ἐστί.<note type="apparatus" n="13" target="#p383-12">ἄλλων] λοιπῶν a σκεπτέον ἐστί om. a ἐστί om. BD post ἐστί add. τῶν μὴ ποιούντων γνώριμον BP 14—18 aN</note>
@@ -14539,7 +14544,7 @@
               <lb n="18" xml:id="p383-17"/>καλῶς ἀποδέδοται.]]
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="29">
+          <div type="textpart" subtype="lemma" n="30">
             <milestone unit="bekker" n="131a13"/>
             <quote type="lemma">
               <lb n="19" xml:id="p383-18"/>Ἀνασκευάζοντα μὲν εἴ τινι προσκέχρηται ἢ ἀντικειμένῳ<note type="apparatus" n="19-20" target="#p383-18 #p383-19">lemma ante p. 384,10 καλῶς collocant ABDP: εἴ τινι προσκέχρηται ἢ ἀντικειμένῳ lemma in a</note><note type="apparatus" n="19" target="#p383-18">εἴ τινι] εἴ τι τινὶ προσκέχρηται· εἰ τινὶ μὴ B ἢ om. A 21—p. 384,4 τὰ ἐναντία ABDP: εἴ τινι, φησίν, ἀντικειμένῳ τῷ ἰδίῳ προσκέχρηταί τις εἰς τὴν τοῦ ἰδίου ἀπόδοσιν, οὐ καλῶς ποιεῖται τὴν ἀπόδοσιν τοῦ ἰδίου· τὰ γὰρ ἀντικείμενα ἅμα εἰσὶ τῇ φύσει, τὰ δὲ ἅμα τῇ φύσει ἢ ὕστερα οὐ ποιεῖ τὸ ὑποκείμενον γνωριμώτερον. διὰ τοῦτο τὸ ἀποδιδόμενον ἴδιόν τινος (40) πρότερον (adde δεῖ) εἶναι τῇ φύσει καὶ γνωριμώτερον, ἵνα καὶ τὸ ὑποκείμενον ποιῇ γνώριμον. οἷον ὁ θεὶς τοῦ ἀγαθοῦ ἴδιον τὸ ἐναντίον τῷ κακῷ ἀντικείμενον ἔλαβεν εἰς τὴν ἀπόδοσιν τοῦ ἰδίου καὶ διὰ τοῦτο ἁμαρτάνει· ἐχρῆν γὰρ αὐτῷ (αὐτὸ a) λαβεῖν πρότερον τῇ φύσει καὶ γνωριμώτερον εἰς τὴν τοῦ ἰδίου ἀπόδοσιν. ὡσαύτως καὶ εἰ λάβοι τὸ ἴδιον ὕστερον τῇ φύσει ὂν τοῦ ὑποκειμένου, ὡς εἴ τις εἴποι ἀνθρώπου ἴδιον τὸ νοῦν καὶ ἐπιστήμην (45) δέχεσθαι ἢ τὸ ἐν γήρᾳ πολιοῦσθαι· ταῦτα γὰρ ὕστερα τοῦ ἀνθρώπου. ἅμα δὲ τῇ φύσει οὐ μόνον τὰ ἀντικείμενά εἰσι κατὰ τὴν τῶν ἐναντίων ἀντίθεσιν ἀλλὰ καὶ τὰ κατὰ τὴν τῶν πρός τι aN</note>
@@ -14564,7 +14569,7 @@
               <lb n="12" xml:id="p384-11"/>ἅμα τῇ φύσει.<note type="apparatus" n="12" target="#p384-11">ἅμα om. BP</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="30">
+          <div type="textpart" subtype="lemma" n="31">
             <milestone unit="bekker" n="131a20"/>
             <quote type="lemma">
               <lb n="13" xml:id="p384-12"/>Κατασκευάζοντα δὲ εἰ μηδενὶ προσκέχρηται μήτ’ ἀντικειμένῳ.
@@ -14576,7 +14581,7 @@
               <lb n="17" xml:id="p384-16"/>τῇ γνώσει ἀλλὰ τῷ πράγματι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="31">
+          <div type="textpart" subtype="lemma" n="32">
             <milestone unit="bekker" n="131a27"/>
             <quote type="lemma">
               <lb n="18" xml:id="p384-17"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ τὸ μὴ ἀεὶ παρεπόμενον.<note type="apparatus" n="18" target="#p384-17">εἰ τὸ μὴ ἀεὶ παρεπόμενον ἴδιον ἀποδέδωκεν lemma in a</note>
@@ -14612,7 +14617,7 @@
               <lb n="22" xml:id="p385-21"/>καλῶς ἢ μὴ λαμβάνεσθαί εἰσι δεικτικοί, ἀλλὰ καὶ τοῦ εἰ ἴδιόν ἐστιν ἢ οὔ.<note type="apparatus" n="22" target="#p385-21">οὗ om. P δὲ alterum aN: om. ABD</note><note type="apparatus" n="22" target="#p385-21">καλοῦ B ἢ prius superscr. B post μὴ add. καλῶς a οὗ AD: μή aB</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="30"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="32">
+          <div type="textpart" subtype="lemma" n="33">
             <milestone unit="bekker" n="131a32"/>
             <quote type="lemma">
               <lb n="23" xml:id="p385-22"/>Ἔτι δὲ πρὸς τούτοις.<note type="apparatus" n="23" target="#p385-22">— p. 386,19 aN</note>
@@ -14631,7 +14636,7 @@
               <lb n="7" xml:id="p386-6"/>τῆς ὑπάρξεως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="33">
+          <div type="textpart" subtype="lemma" n="34">
             <milestone unit="bekker" n="131b5"/>
             <quote type="lemma">
               <lb n="8" xml:id="p386-7"/>Ἔπειτ’ ἀνασκευάζοντα μὲν εἰ τὸ νῦν ἴδιον.
@@ -14650,7 +14655,7 @@
               <lb n="19" xml:id="p386-18"/>διδόναι ἐπιτιμήσεως.]
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="34">
+          <div type="textpart" subtype="lemma" n="35">
             <milestone unit="bekker" n="131b19"/>
             <quote type="lemma">
               <lb n="20" xml:id="p386-19"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ τοιοῦτον ἀποδέδωκε τὸ<note type="apparatus" n="20-21" target="#p386-19 #p386-20">εἰ τοιοῦτον ἀποδέδωκε τὸ ἴδιον lemma in a</note><note type="apparatus" n="20" target="#p386-19">ἀποδέδοται A: ἀπέδωκε D</note>
@@ -14665,7 +14670,7 @@
             </p>
             </div>
           <pb n="387" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n442.jpg"/>
-          <div type="textpart" subtype="lemma" n="35">
+          <div type="textpart" subtype="lemma" n="36">
             <milestone unit="bekker" n="131b20"/>
             <quote type="lemma">
               <lb n="1" xml:id="p387-0"/>Οὐ γὰρ ἔσται καλῶς κείμενον τὸ ἴδιον.<note type="apparatus" n="1" target="#p387-0">ante lemma add. εἰς τὸ ῥητὸν τοῦ αὐτοῦ ιβʹ (δωδεκάτου D: om. B) τόπου ABD lemma om. a</note><milestone type="alt-edition" unit="page" ed="Aldina 1513" n="193"/>
@@ -14708,7 +14713,7 @@
               <lb n="4" xml:id="p388-3"/>λέγεται ὁρᾶσθαι τὸ σῶμα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="36">
+          <div type="textpart" subtype="lemma" n="37">
             <milestone unit="bekker" n="131b37"/>
             <quote type="lemma">
               <lb n="5" xml:id="p388-4"/>Εἰ τὸν ὅρον ὡς ἴδιον ἀποδέδωκε.
@@ -14727,7 +14732,7 @@
               <lb n="16" xml:id="p388-15"/>μὴ σημαῖνον δὲ οὐσίαν, καλῶς ἀποδέδοται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="37">
+          <div type="textpart" subtype="lemma" n="38">
             <milestone unit="bekker" n="132a10"/>
             <quote type="lemma">
               <lb n="17" xml:id="p388-16"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ μὴ εἰς τὸ τί ἐστιν ὁ θείς.<note type="apparatus" n="17" target="#p388-16">ἔπειτα — μὲν om. a ὁ θεὶς — ἐστιν (18) om. AD 18—24 ABDP: ὥσπερ ἐν τῷ ὅρῳ λαμβάνομεν τὸ γένος, οὕτω καὶ ὅτε τὸ ἴδιόν τινος ἀποδίδομεν, ὀφείλομεν τὸ ὑποκείμενον τιθέναι καὶ ἀνάγειν εἰς τὸ τί (40) ἐστιν, ἤγουν εἰς τὸ γένος, καὶ λαμβάνειν μὲν πρῶτον τὸ γένος καὶ οὕτως τὰ λοιπὰ τοῦ ἰδίου προσάπτειν καὶ χωρίζειν τῶν ἄλλων. ὀφείλομεν γὰρ ἐν τῷ ἰδίῳ τοιαῦτα λαμβάνειν μετὰ τὸ γένος δυνάμενα χωρίζειν τὸ ὑποκείμενον ἀπὸ πάντων τῶν ἄλλων. ὥστε τὸ μὴ οὕτως ἔχον τὸ ἴδιον, ἐν ᾧ δηλονότι οὐκ ἐλήφθη τὸ γένος, οὐ καλῶς ἀπεδόθη aN</note>
@@ -14752,7 +14757,7 @@
               <lb n="3" xml:id="p389-2"/>οὐ καλῶς ἀπέδωκε τὸ ἴδιον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="38">
+          <div type="textpart" subtype="lemma" n="39">
             <milestone unit="bekker" n="132a23"/>
             <quote type="lemma">
               <lb n="4" xml:id="p389-3"/>Πότερον δ’ ἴδιόν ἐστιν ὅλως.
@@ -14770,7 +14775,7 @@
               <lb n="14" xml:id="p389-13"/>ἴδιον ῥητέον ἐξ ἀνάγκης.<milestone type="alt-edition" unit="line" ed="Aldina 1513" n="10"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="39">
+          <div type="textpart" subtype="lemma" n="40">
             <milestone unit="bekker" n="132a24"/>
             <quote type="lemma">
               <lb n="15" xml:id="p389-14"/>Οἱ γὰρ ἁπλῶς κατασκευάζοντες τὸ ἴδιον ὅτι καλῶς<note type="apparatus" n="15-16" target="#p389-14 #p389-15">lemma om. a</note>
@@ -14786,7 +14791,7 @@
               <lb n="23" xml:id="p389-22"/>ἁμαρτάνων ἁμαρτάνει καὶ τοῦ πράγματος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="40">
+          <div type="textpart" subtype="lemma" n="41">
             <milestone unit="bekker" n="132a26"/>
             <quote type="lemma">
               <lb n="24" xml:id="p389-23"/>Ἐν ἐκείνοις οὖν ῥηθήσονται.<note type="apparatus" n="24 et 25" target="#p389-23 #p389-24">ῥηθήσεται a(f)</note>
@@ -14797,7 +14802,7 @@
             </p>
             </div>
           <pb n="390" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n445.jpg"/>
-          <div type="textpart" subtype="lemma" n="41">
+          <div type="textpart" subtype="lemma" n="42">
             <milestone unit="bekker" n="132a27"/>
             <quote type="lemma">
               <lb n="1" xml:id="p390-0"/>Πρῶτον μὲν οὖν ἀνασκευάζοντα ἐπιβλέπειν ἐφ’ ἕκαστον.<note type="apparatus" n="1" target="#p390-0">ἀνασκευάζοντα AD Arist.: ἀνασκευάζοντας aBP(DPuf) ἐπιβλέπειν ἐφ’ ἕκαστον om. a: ἐφ’ ἕκαστον om. P</note>
@@ -14815,7 +14820,7 @@
               <lb n="11" xml:id="p390-10"/>μὲν ὑπάρχον μὴ μόνῳ δὲ ἢ τὸ μὴ παντὶ ἀλλὰ τὸ παντὶ καὶ μόνῳ.<note type="apparatus" n="11" target="#p390-10">μόνῳ] οἷον εἴ τις, φησίν, εἴποι ἴδιον εἶναι τοῦ γεωμέτρου τὸ ἀνεξαπάτητον εἶναι ὑπὸ λόγου· μηδενὶ γὰρ γεωμέτρῃ τὸ ἀνεξαπάτητον ὑπάρχει aN τὸ alterum AB: τῷ DP</note><note type="apparatus" n="11" target="#p390-10">δὲ om. P τῷ (ante μὴ et ante παντὶ) P</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="42">
+          <div type="textpart" subtype="lemma" n="43">
             <milestone unit="bekker" n="132a28"/>
             <quote type="lemma">
               <lb n="12" xml:id="p390-11"/>Ἢ εἰ μὴ κατὰ τοῦτο ἀληθεύεται.<note type="apparatus" n="12" target="#p390-11">ἢ εἰ — p. 391, 1 μόνῳ] τὸ δὲ εἰ μὴ κατὰ τοῦτο ἀληθεύεται ἀντὶ τοῦ ‘εἰ μὴ μόνῳ αὐτῷ ὑπάρχει ἀλλὰ καὶ ἄλλοις εἴδεσιν’· ἐνδέχεται γὰρ τὸ ἀποδοθὲν ἴδιόν τινος παντὶ μὲν ὑπάρχειν τῷ εἴδει ἐκείνῳ οὗ ἀποδέδοται ἴδιον, μὴ μέντοι ἐκείνῳ μόνῳ ἐνεῖναι ἀλλὰ καὶ ἄλλοις aN</note><note type="apparatus" n="12" target="#p390-11">lemma om. D τοῦτο AP: τοῦ B ἀληθεύεται BP: ἀποδέδοται A post lemma add. ex Arist. ἢ εἰ μὴ ἔστιν ἴδιον ἑκάστου αὐτῶν (sequentia induxit P) ἢ εἰ μὴ κατὰ τοῦτο ἀληθεύεται ABP</note>
@@ -14840,7 +14845,7 @@
               <lb n="11" xml:id="p391-10"/>μείζους τῆς μιᾶς ποτὲ δὲ τὴν μίαν μείζονα τῶν λοιπῶν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="43">
+          <div type="textpart" subtype="lemma" n="44">
             <milestone unit="bekker" n="132a34"/>
             <quote type="lemma">
               <lb n="12" xml:id="p391-11"/>Κατασκευάζοντα δὲ εἰ κατὰ παντὸς ἀληθεύεται καὶ<note type="apparatus" n="12" target="#p391-11">post δέ add. φησιν a πάντα P ἀληθεύεται aAB Arist.: ἠλήθευται DP</note>
@@ -14851,7 +14856,7 @@
               <lb n="15" xml:id="p391-14"/>ὑπάρχειν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="44">
+          <div type="textpart" subtype="lemma" n="45">
             <milestone unit="bekker" n="132b3"/>
             <quote type="lemma">
               <lb n="16" xml:id="p391-15"/>Εἰ μὴ καθ’ οὗ τοὔνομα, καὶ ὁ λόγος ἀληθεύεται.<note type="apparatus" n="16" target="#p391-15">lemma om. a καθὸ A ὁ λόγος καὶ τοὔνομα B</note>
@@ -14863,7 +14868,7 @@
               <lb n="20" xml:id="p391-19"/>λόγος γὰρ γίνεται, εἰ μετὰ τοῦ γένους εἴη τὸ ἴδιον ἀποδιδόμενον.<note type="apparatus" n="20" target="#p391-19">εἴη a: ᾖ ABDP ἴδιον superscr. P¹ ἀποδιδόμενον P: ἀποδεδομένον aABD</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="45">
+          <div type="textpart" subtype="lemma" n="46">
             <milestone unit="bekker" n="132b13"/>
             <quote type="lemma">
               <lb n="21" xml:id="p391-20"/>Κατασκευάζοντα δὲ εἰ καθ’ οὗ ὁ λόγος, καὶ τοὔνομα<note type="apparatus" n="21" target="#p391-20">— p. 392,7 ABDP: om. a δὲ AB Arist.: om. D: μὲν in ras. P² (fuerat δὲ) ὁ om. A</note>
@@ -14904,7 +14909,7 @@
               <lb n="26" xml:id="p392-25"/>καὶ τοὔνομα κατηγορεῖται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="46">
+          <div type="textpart" subtype="lemma" n="47">
             <milestone unit="bekker" n="132b19"/>
             <quote type="lemma">
               <lb n="27" xml:id="p392-26"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ τὸ ὑποκείμενον ἴδιον<note type="apparatus" n="27" target="#p392-26">ἔπειτα -- μὲν om. a μὲν om. D</note>
@@ -14932,7 +14937,7 @@
               <lb n="13" xml:id="p393-12"/>γῆς, καλῶς ἂν κατασκευασθήσεται κατὰ τὴν τοῦ τόπου τούτου παράδοσιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="47">
+          <div type="textpart" subtype="lemma" n="48">
             <milestone unit="bekker" n="132b31"/>
             <quote type="lemma">
               <lb n="14" xml:id="p393-13"/>Γῆς ἴδιον σῶμα τὸ βαρύτατον τῷ εἴδει.
@@ -14943,7 +14948,7 @@
               <lb n="17" xml:id="p393-16"/>γεγονυῖα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="48">
+          <div type="textpart" subtype="lemma" n="49">
             <milestone unit="bekker" n="132b35"/>
             <quote type="lemma">
               <lb n="18" xml:id="p393-17"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ κατὰ μέθεξιν.<note type="apparatus" n="18" target="#p393-17">εἰ κατὰ μέθεξιν ἀποδέδωκε τὸ ἴδιον lemma in a post εἰ add. τὸ B</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="25"/>
@@ -14971,7 +14976,7 @@
               <lb n="8" xml:id="p394-7"/>ἀποδεδομένον τὸ ἴδιον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="49">
+          <div type="textpart" subtype="lemma" n="50">
             <milestone unit="bekker" n="133a12"/>
             <quote type="lemma">
               <lb n="9" xml:id="p394-8"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ μὴ ἐνδέχεται ἅμα.<note type="apparatus" n="9" target="#p394-8">εἰ μὴ ἐνδέχεται ἅμα ὑπάρχειν τὸ ἴδιον lemma in a</note>
@@ -15005,7 +15010,7 @@
               <lb n="4" xml:id="p395-3"/>ἴδιον, κατασκευασθήσεται δι’ ὧν παραδίδωσιν ὁ τόπος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="50">
+          <div type="textpart" subtype="lemma" n="51">
             <milestone unit="bekker" n="133a24"/>
             <quote type="lemma">
               <lb n="5" xml:id="p395-4"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ τῶν αὐτῶν, ᾗ ταὐτά<note type="apparatus" n="5" target="#p395-4">ἔπειτα — μὲν om. a ᾗ ταυτόν B</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="10"/>
@@ -15035,7 +15040,7 @@
             </p>
             </div>
           <pb n="396" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n451.jpg"/>
-          <div type="textpart" subtype="lemma" n="51">
+          <div type="textpart" subtype="lemma" n="52">
             <milestone unit="bekker" n="133a35"/>
             <quote type="lemma">
               <lb n="1" xml:id="p396-0"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ τῶν αὐτῶν τῷ εἴδει.<note type="apparatus" n="1" target="#p396-0">ἔπειτα — μὲν om. a</note>
@@ -15055,7 +15060,7 @@
               <lb n="13" xml:id="p396-12"/>ἵππου ἴδιον ἂν εἴη τὸ ἑστάναι.<note type="apparatus" n="13" target="#p396-12">aN: οἷον ἀνθρώπου ἴδιον τὸ πεζὸν καὶ δίπουν, ἐπειδὴ (ἐπεὶ AP) καὶ ὄρνιθος τὸ πτηνὸν δίπουν. οὐκ ἀνθρώπου (αὐτοῦ AP) ἴδιον τὸ κινεῖσθαι ὑφ’ ἑαυτοῦ (ὑφ’ ἑ. om. P¹, ἐστὶν P²), ἐπεὶ μηδὲ (ἔστι δὲ μὴ B) ἵππου τὸ ἑστάναι ὑφ’ ἑαυτοῦ. οὐκ ἀσφαλὴς δὲ ὁ τόπος· ἀνθρώπου μὲν γὰρ ἴδιον τὸ πεζὸν καὶ δίπουν, οὐ μὴν καὶ ἵππου τὸ πεζὸν τετράπουν ABDP 11 κινεῖσθαι a: ἑστάναι N</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="52">
+          <div type="textpart" subtype="lemma" n="53">
             <milestone unit="bekker" n="133b5"/>
             <quote type="lemma">
               <lb n="14" xml:id="p396-13"/>ᾟ ζῷόν ἐστιν ἑκάτερον αὐτῶν τῷ συμβεβηκέναι.<note type="apparatus" n="14" target="#p396-13">— p. 397,14 ABDP: τὸ δὲ ᾗ ζῷῷ ἐστὶν ἑκατέρῳ αὐτῶν τὸ συμβεβηκέναι τοιοῦτον ἂν εἴη· ἤγουν καθὸ τὸ συμβεβηκέναι, ἤγουν τὸ ἵστασθαι καὶ κινεῖσθαι, ἑκατέρῳ αὐτῶν, ἤγουν τῷ ἵππῳ καὶ τῷ ἀνθρώπῳ, καθὸ ζῴῳ, καὶ ἀμφοτέροις ἔνεστιν, ἤγουν ὁμογενέσι. ψευδῆ δέ φησιν εἶναι τὸν τόπον καὶ οὐκ ἀληθεύοντα ἐπὶ (40) πάντων ἐν τῷ κατασκευάζειν, ὅταν τὸ μὲν ἓν τῶν λεχθέντων ἰδίων εἴδει ἑνὶ ὑπάρχῃ, ὡς τὸ πεζὸν δίπουν τῷ ἀνθρώπῳ, τὸ δὲ ἕτερον πολλοῖς, ὡς τὸ πεζὸν τετράπουν· ὁμογενὲς μὲν γάρ ἐστι τὸ πεζὸν δίπουν τῷ πεζῷ τετράποδι, ἀλλ’ ἐπεὶ τὸ μὲν πεζὸν δίπουν ἑνὶ εἴδει ὑπάρχει, τῷ ἀνθρώπῳ, τὸ δὲ πεζὸν τετράπουν πολλοῖς, οὐ δύναται κατασκευασθῆναι. τότε οὖν ἔσται ὁ τόπος χρήσιμος πρὸς κατασκευήν, ὅταν ἑκατέρῳ τῶν ὁμογενῶν εἰδῶν ἑκάτερον τῶν ὁμογενῶν ἰδίων μόνῳ ἐκείνῳ ᾖ καὶ οὐ πλείοσιν aN</note><note type="apparatus" n="14" target="#p396-13">ᾗ A ζῷον ABDP(DPcu): ζῴῳ Arist. ἑκάτερον ABDP (Bu, pr. AB, rc. c): ἑκατέρῳ Arist. τῷ ABD, Pcorr. (Du, pr. c, corr. f): τὸ Ppr., Arist.</note>
@@ -15071,7 +15076,7 @@
               <lb n="2" xml:id="p397-1"/>τῷ συμβεβηκέναι.<note type="apparatus" n="2" target="#p397-1">τῷ A cf. p. 396,14: τὸ BDP</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="53">
+          <div type="textpart" subtype="lemma" n="54">
             <milestone unit="bekker" n="133b11"/>
             <quote type="lemma">
               <lb n="3" xml:id="p397-2"/>Οὗτος ὁ τόπος ψευδής ἐστιν.<note type="apparatus" n="3" target="#p397-2">post οὗτος add. δ’ Arist. (om. Ac)</note>
@@ -15090,7 +15095,7 @@
               <lb n="14" xml:id="p397-13"/>ἀντίθεσίν τινα ἔχειν πρὸς ἄλληλα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="54">
+          <div type="textpart" subtype="lemma" n="55">
             <milestone unit="bekker" n="133b15"/>
             <quote type="lemma">
               <lb n="15" xml:id="p397-14"/>Ἐπεὶ δὲ τὸ ταὐτὸν καὶ τὸ ἕτερον πολλαχῶς λέγεται.<note type="apparatus" n="15" target="#p397-14">τὸ alterum om. P πολλαχῶς λέγεται om. a</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="45"/>
@@ -15121,7 +15126,7 @@
               <lb n="12" xml:id="p398-11"/>οὗ ἀπεδόθη.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="55">
+          <div type="textpart" subtype="lemma" n="56">
             <milestone unit="bekker" n="133b31"/>
             <quote type="lemma">
               <lb n="13" xml:id="p398-12"/>Κατασκευάζοντα δὲ ῥητέον ὡς οὐκ ἔστιν ἁπλῶς.<note type="apparatus" n="13" target="#p398-12">lemma om. a</note>
@@ -15171,7 +15176,7 @@
               <lb n="25" xml:id="p399-24"/>καὶ ἀπὸ τῶν πτώσεων καὶ ἀφ’ ἑτέρων ὧν ἂν δύνῃ.]
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="56">
+          <div type="textpart" subtype="lemma" n="57">
             <milestone unit="bekker" n="134a5"/>
             <quote type="lemma">
               <lb n="26" xml:id="p399-25"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ τὸ φύσει ὑπάρχον.<note type="apparatus" n="26" target="#p399-25">εἰ τὸ φύσει ὑπάρχον βουλόμενος lemma in a εἰ] ἢ A</note>
@@ -15195,7 +15200,7 @@
               <lb n="9" xml:id="p400-8"/>τὸ ἐπιστήμης εἶναι δεκτικῷ.<note type="apparatus" n="9" target="#p400-8">τὸ ἐπιστήμης εἶναι δεκτικῶ BD et, ut videtur, A (idem habuisse videtur P, in quo —ναι δεκτι— servata sunt): κατὰ τὸ ἐπιστήμης δεκτικόν a</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="57">
+          <div type="textpart" subtype="lemma" n="58">
             <milestone unit="bekker" n="134a18"/>
             <quote type="lemma">
               <lb n="10" xml:id="p400-9"/>Ἔτι ὅσα λέγεται ὡς κατ’ ἄλλο τι πρῶτον.<note type="apparatus" n="10" target="#p400-9">ὅσα λέγεται post πρῶτον collocat D post πρῶτον add. ex Arist. ἢ ὡς πρῶτον αὐτό BP</note>
@@ -15220,7 +15225,7 @@
               <lb n="2" xml:id="p401-1"/>ἰδίου ἀπόδοσιν μετὰ τοῦ γένους ποιεῖσθαι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="58">
+          <div type="textpart" subtype="lemma" n="59">
             <milestone unit="bekker" n="134a26"/>
             <quote type="lemma">
               <lb n="3" xml:id="p401-2"/>Συμβαίνει δ’ ἐν ἐνίοις τῶν ἰδίων.
@@ -15238,7 +15243,7 @@
               <lb n="13" xml:id="p401-12"/>ἑκάστου τὸ ἴδιον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="59">
+          <div type="textpart" subtype="lemma" n="60">
             <milestone unit="bekker" n="134a31"/>
             <quote type="lemma">
               <lb n="14" xml:id="p401-13"/>Καθάπερ πυρὸς τὸ λεπτομερέστατον.
@@ -15250,7 +15255,7 @@
               <lb n="18" xml:id="p401-17"/>ὑπάρξει τῶν εἰδῶν τῶν ὑπὸ τὸ πῦρ ὄντων.<note type="apparatus" n="18" target="#p401-17">aN: οὐ γὰρ παντὶ πυρὶ (πυρὶ παντὶ B) τοῦτο ὑπάρχει, ἀλλ’ ἐν (ἀλλὰ omisso ἐν B) τῷ εἴδει αὐτοῦ ἐστι τοῦτο (ἀλλ’ ἐν τῷ εἴδει add. B) ABDP</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="60">
+          <div type="textpart" subtype="lemma" n="61">
             <milestone unit="bekker" n="134b5"/>
             <quote type="lemma">
               <lb n="19" xml:id="p401-18"/>Μὴ προσθεὶς μὲν οὖν τὸ φύσει ἁμαρτάνει.<note type="apparatus" n="19" target="#p401-18">lemma om. a</note>
@@ -15265,7 +15270,7 @@
             </p>
             </div>
           <pb n="402" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n457.jpg"/>
-          <div type="textpart" subtype="lemma" n="61">
+          <div type="textpart" subtype="lemma" n="62">
             <milestone unit="bekker" n="134b22"/>
             <quote type="lemma">
               <lb n="1" xml:id="p402-0"/>Μὴ διαστείλας δὲ τὸ τῷ εἴδει.<note type="apparatus" n="1" target="#p402-0">lemma om. a</note>
@@ -15280,7 +15285,7 @@
               <lb n="8" xml:id="p402-7"/>μόνον τὸ φῶς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="62">
+          <div type="textpart" subtype="lemma" n="63">
             <milestone unit="bekker" n="134b23"/>
             <quote type="lemma">
               <lb n="9" xml:id="p402-8"/>Τὸ γὰρ καθ’ ὑπερβολήν.
@@ -15291,7 +15296,7 @@
               <lb n="12" xml:id="p402-11"/>θεωρεῖσθαι, καθάπερ τὸ κουφότατον τῷ πυρί.<note type="apparatus" n="12" target="#p402-11">καθάπερ τοῦ πυρὸς τὸ κουφότατον Arist.</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="63">
+          <div type="textpart" subtype="lemma" n="64">
             <milestone unit="bekker" n="134b28"/>
             <quote type="lemma">
               <lb n="13" xml:id="p402-12"/>Οὐ γάρ ἐστιν ἓν εἶδος τοῦ πυρός.<note type="apparatus" n="13" target="#p402-12">ἐστὶν ἓν P Arist.: ἕν ἐστιν B: ἔνεστιν a: ἓν AD</note>
@@ -15317,7 +15322,7 @@
               <lb n="5" xml:id="p403-4"/>τοῦ πυρὸς κοινῶς.<note type="apparatus" n="5" target="#p403-4">τοῦ D: om. BP</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="64">
+          <div type="textpart" subtype="lemma" n="65">
             <milestone unit="bekker" n="134b30"/>
             <quote type="lemma">
               <lb n="6" xml:id="p403-5"/>Διὰ τοῦτο οὐ δεῖ, εἰ τῷ εἴδει προστεθείη, ἕτερον εἶναι<note type="apparatus" n="6" target="#p403-5">εἰ D: δὲ (?) τὸ superscr. P: om. B(ABc): ὅταν Arist. προστεθείη scripsi: προστεθῇ D Arist.: προσετέθη BP</note><note type="apparatus" n="6-7" target="#p403-5 #p403-6">εἶναι εἶδος B Arist.: inv. ord. D: εἶδος P</note>
@@ -15337,7 +15342,7 @@
             </p>
             </div>
           <pb n="404" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n459.jpg"/>
-          <div type="textpart" subtype="lemma" n="65">
+          <div type="textpart" subtype="lemma" n="66">
             <milestone unit="bekker" n="135a1"/>
             <quote type="lemma">
               <lb n="1" xml:id="p404-0"/>Ἔτι δὲ πρὸς τούτοις ταὐτὸν εἶναι συμβήσεται.<note type="apparatus" n="1" target="#p404-0">lemma a: om. ABDP</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="20"/>
@@ -15358,7 +15363,7 @@
               <lb n="14" xml:id="p404-13"/>ἀποδίδως τὸ ἴδιον, καθ’ ἕνα τῶν ἐκτεθέντων.<note type="apparatus" n="14" target="#p404-13">aN</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="66">
+          <div type="textpart" subtype="lemma" n="67">
             <milestone unit="bekker" n="135a9"/>
             <quote type="lemma">
               <lb n="15" xml:id="p404-14"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ αὐτὸ αὑτοῦ ἴδιον ἔθηκε.<note type="apparatus" n="15" target="#p404-14">ἔπειτα — μὲν om. a αὐτὸ aD Arist.: τὸ αὐτὸ ABP αὐτοῦ Arist.: αὐτοῦ ADP: ἑαυτοῦ aB(D)</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="30"/>
@@ -15375,7 +15380,7 @@
             </p>
             </div>
           <pb n="405" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n460.jpg"/>
-          <div type="textpart" subtype="lemma" n="67">
+          <div type="textpart" subtype="lemma" n="68">
             <milestone unit="bekker" n="135a16"/>
             <quote type="lemma">
               <lb n="1" xml:id="p405-0"/>Οἷον ἐπεὶ ὁ θεὶς ζῴου ἴδιον τὸ οὐσία ἔμψυχος.
@@ -15391,7 +15396,7 @@
               <lb n="9" xml:id="p405-8"/>οἷς δ’ ἂν προσῇ καὶ σαφεστέρως καὶ γνωριμωτέρως, μᾶλλον ἐναρμόττει.<note type="apparatus" n="9" target="#p405-8">προσῆκον B ἂν ἁρμόττοι B</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="68">
+          <div type="textpart" subtype="lemma" n="69">
             <milestone unit="bekker" n="135a20"/>
             <quote type="lemma">
               <lb n="10" xml:id="p405-9"/>Ἔπειτα ἐπὶ τῶν ὁμοιομερῶν σκεπτέον ἐστίν, ἀνασκευάζοντα<note type="apparatus" n="10" target="#p405-9">ἐπὶ aBP Arist.: ἐκ AD σκεπτέον κτλ. om. a</note>
@@ -15435,7 +15440,7 @@
               <lb n="10" xml:id="p406-9"/>ὡς ὅλου λαμβανομένου καὶ τῶν μορίων ἑκάστου.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="69">
+          <div type="textpart" subtype="lemma" n="70">
             <milestone unit="bekker" n="135b7"/>
             <quote type="lemma">
               <lb n="11" xml:id="p406-10"/>Ἔπειτα ἐκ τῶν ἀντικειμένων σκεπτέον ἐστίν.<note type="apparatus" n="11" target="#p406-10">ἐστίν om. aP</note>
@@ -15447,7 +15452,7 @@
               <lb n="15" xml:id="p406-14"/>πρῶτον ἀπὸ τῶν ἐναντίων ἄρχεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="70">
+          <div type="textpart" subtype="lemma" n="71">
             <milestone unit="bekker" n="135b10"/>
             <quote type="lemma">
               <lb n="16" xml:id="p406-15"/>Τῷ βελτίστῳ δὲ τὸ χείριστον.
@@ -15459,7 +15464,7 @@
               <lb n="20" xml:id="p406-19"/>ἐπὶ ταύτης ὁ αὐτὸς λόγος· πᾶσα γὰρ κακία ἕξις ἐστὶν ἡ χειρίστη.<note type="apparatus" n="20" target="#p406-19">ἐπὶ ταύτης D: ἐπὶ τῆς αὐτῆς aBP: ἐπεὶ ταῦτα A πᾶσα—λέγεται (21) om. A κακία om. P</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="71">
+          <div type="textpart" subtype="lemma" n="72">
             <milestone unit="bekker" n="135b24"/>
             <quote type="lemma">
               <lb n="21" xml:id="p406-20"/>Οἷον ἐπεὶ λέγεται διπλάσιον μὲν πρὸς ἥμισυ.<note type="apparatus" n="21" target="#p406-20">ante οἷον add. lemmatis loco δεύτερον δ’ ἐκ τῶν πρός τι (i. e. p. 135b17) a fort. τὸ μὲν διπλάσιον πρὸς τὸ ex Arist. scribendum, nam ad b24, non b19 sequentia pertinent</note>
@@ -15480,7 +15485,7 @@
               <lb n="8" xml:id="p407-7"/>οὐ γὰρ μόνον τοῦτο ὑπερέχον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="72">
+          <div type="textpart" subtype="lemma" n="73">
             <milestone unit="bekker" n="135b27"/>
             <quote type="lemma">
               <lb n="9" xml:id="p407-8"/>Τρίτον ἀνασκευάζοντα μὲν εἰ τῆς ἕξεως τὸ καθ’ ἕξιν<note type="apparatus" n="9" target="#p407-8">εἰ] ἡ a</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="35"/>
@@ -15492,7 +15497,7 @@
               <lb n="13" xml:id="p407-12"/>ἕξεως ἴδιον, καὶ ἡ στέρησις τῆς στερήσεως, καὶ ἔμπαλιν.<note type="apparatus" n="13" target="#p407-12">καὶ alterum om. aB</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="73">
+          <div type="textpart" subtype="lemma" n="74">
             <milestone unit="bekker" n="136a5"/>
             <quote type="lemma">
               <lb n="14" xml:id="p407-13"/>Ἔπειτα ἐκ τῶν φάσεων καὶ τῶν ἀποφάσεων.<note type="apparatus" n="14" target="#p407-13">φάσεων AP Arist. cf. vs. 16: καταφάσεων aBD τῶν alterum ABP Arist.: om. aD</note>
@@ -15517,7 +15522,7 @@
               <lb n="3" xml:id="p408-2"/>μέν, οὐχ ὡς ἴδιον δέ.”<note type="apparatus" n="3" target="#p408-2">δέ — ἴδιον εἶναι (p. 414, 17) om. D, in quo exciderunt folia duo</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="74">
+          <div type="textpart" subtype="lemma" n="75">
             <milestone unit="bekker" n="136a14"/>
             <quote type="lemma">
               <lb n="4" xml:id="p408-3"/>Δεύτερον δὲ ἐκ τῶν κατηγορουμένων ἢ μὴ κατηγορουμένων<note type="apparatus" n="4" target="#p408-3">— 7 ABP: δεύτερον δὲ ἐκ τῶν κατηγορουμένων, ἤτοι ἰδίων καταφατικῶς λεγομένων, ἢ μὴ κατηγορουμένων, τουτέστιν ἰδίων ἀποφατικῶς λεγομένων, καὶ ὧν κατηγορεῖται, ἤτοι ὑποκειμένων καταφατικῶς, καὶ ὧν μὴ κατηγορεῖται, ἤτοι ὑποκειμένων στερητικῶς λεγομένων aN</note><note type="apparatus" n="4" target="#p408-3">ἢ μὴ κατηγορουμένων om. P(A)</note>
@@ -15533,7 +15538,7 @@
               <lb n="12" xml:id="p408-11"/>εἰκότως δὲ εἶπε τὸν ἄνθρωπον φάσιν, ἐπεὶ μέρος ἐστὶ προτάσεως.<note type="apparatus" n="12" target="#p408-11">aN 9 an ὁμοίως?</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="75">
+          <div type="textpart" subtype="lemma" n="76">
             <milestone unit="bekker" n="136a29"/>
             <quote type="lemma">
               <lb n="13" xml:id="p408-12"/>Τρίτον δὲ ἐξ αὐτῶν τῶν ὑποκειμένων.<note type="apparatus" n="13" target="#p408-12">δὲ aA Arist.: om. BP</note><note type="apparatus" n="13" target="#p408-12">— p. 409, 8 ABP: ἐνταῦθα ἓν ἴδιον δυσὶν ὑποκειμένοις σκοπεῖν παραινεῖ ἐναντίως τῷ πρώτῳ τόπῳ, ὃς δύο ἴδια πρὸς ἓν ὑποκείμενον ἐξετάζειν ἔλεγεν. ὁρμᾶται — τοῦ ὄντος (p. 409, 9 — 23). εἰς τὸ αὐτό. παραδοὺς τόπον πρῶτον ἀπὸ τῶν ἀντικειμένων κατὰ ἀντίφασιν ἀνασκευαστικόν, ἐν ᾧ ἓν μὲν ἦν τὸ ὑποκείμενον δύο δὲ τὰ κατηγορούμενα, τὸ μὲν καταφατικῶς τὸ δὲ ἀποφατικῶς, ὅ ἐστι κυρίως ἀντίφασις (ὅ — ἀντίφασις om. N), δεύτερον δὲ ἐν ᾧ τά τε ὑποκείμενα (25) δύο καὶ τὰ κατηγορούμενα δύο ἐλαμβάνετο (ἐλαμβάνετο om. N) καὶ ἄμφω αἱ συζυγίαι ἀντιφατικῶς ἀντικείμεναι, καὶ δείξας τοῦτον καὶ πρὸς ἀνασκευὴν καὶ πρὸς κατασκευὴν χρήσιμον, τρίτης μνημονεύει ἀντιθέσεως, ἐν ᾗ (καὶ δείξας — ἐν ᾗ a: ὃς καὶ ἀνασκευαστικὸς καὶ κατασκευαστικός ἐστι, τρίτον τοῦτον ἐκτίθησιν, ἐν ᾧ N) τὸ (δὲ a) μὲν κατηγορούμενον ἓν λαμβάνει δύο δὲ τὰ ὑποκείμενα ἀντιφατικῶς ἀντικείμενα, ἐναντίως τῷ πρώτῳ τόπῳ. καὶ τοῦτον δὲ ἀνασκευαστικὸν μόνον εἶναί φησι· πρὸς κατασκευὴν γὰρ οὐκ ἔστι χρήσιμος, ἐπεὶ ψευδής ἐστι. καὶ δείκνυσι τὴν αἰτίαν, ὡς εἴρηται ἀνωτέρω aN</note><note type="apparatus" n="13" target="#p408-12">post αὐτῶν add. μὴ κατηγορουμένα — μὴ κατηγορεῖται e vv. 6. 7 A</note>
@@ -15571,7 +15576,7 @@
               <lb n="23" xml:id="p409-22"/>ἔστι γὰρ καὶ τοῦ ὄντος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="76">
+          <div type="textpart" subtype="lemma" n="77">
             <milestone unit="bekker" n="136b3"/>
             <quote type="lemma">
               <lb n="24" xml:id="p409-23"/>Ἔπειτα δὲ ἐκ τῶν ἀντιδιῃρημένων.<note type="apparatus" n="24" target="#p409-23">δὲ] καὶ B</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="30"/>
@@ -15603,7 +15608,7 @@
               <lb n="17" xml:id="p410-16"/>σωφροσύνης τὸ τοῦ ἐπιθυμητικοῦ καθ’ αὑτὸ ἀρετὴν εἶναι.<note type="apparatus" n="17" target="#p410-16">τοῦ ἐπιθυμητικοῦ τὸ libri: transposui καθὸ αὐτὸ P</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="77">
+          <div type="textpart" subtype="lemma" n="78">
             <milestone unit="bekker" n="136b15"/>
             <quote type="lemma">
               <lb n="18" xml:id="p410-17"/>Ἔπειτ’ ἐκ τῶν πτώσεων, ἀνασκευάζοντα μέν.<note type="apparatus" n="18" target="#p410-17">ἀνασκευάζοντα μέν om. a</note>
@@ -15628,7 +15633,7 @@
               <lb n="8" xml:id="p411-7"/>καὶ κατασκευαστικός ἐστιν.<note type="apparatus" n="8" target="#p411-7">ἐστὶν om. P</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="78">
+          <div type="textpart" subtype="lemma" n="79">
             <milestone unit="bekker" n="136b33"/>
             <quote type="lemma">
               <lb n="9" xml:id="p411-8"/>Ἔπειτα ἐκ τῶν ὁμοίως ἐχόντων.<note type="apparatus" n="9" target="#p411-8">lemma om. a τῶν ὁμοίως] spatium vacuum reliquit P</note>
@@ -15640,7 +15645,7 @@
               <lb n="13" xml:id="p411-12"/>ἢ εἰ τὸ ἕτερον τοῦ ἑτέρου ἴδιον, καὶ τὸ λοιπὸν τοῦ λοιποῦ.<note type="apparatus" n="13" target="#p411-12">post λοιποῦ add. ἔσται a</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="79">
+          <div type="textpart" subtype="lemma" n="80">
             <milestone unit="bekker" n="137a8"/>
             <quote type="lemma">
               <lb n="14" xml:id="p411-13"/>Ἔπειτα ἐκ τῶν ὡσαύτως ἐχόντων.
@@ -15670,7 +15675,7 @@
               <lb n="9" xml:id="p412-8"/>ὁμοίως ἔχειν μὴ ἔχειν ὁμοίως.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="80">
+          <div type="textpart" subtype="lemma" n="81">
             <milestone unit="bekker" n="137a18"/>
             <quote type="lemma">
               <lb n="10" xml:id="p412-9"/>Κατασκευάζοντι δὲ οὐδὲν οὗτος ὁ τόπος χρήσιμος.<note type="apparatus" n="10" target="#p412-9">lemma om. a post τόπος add. ἐστὶ Arist. (om. D)</note>
@@ -15686,7 +15691,7 @@
               <lb n="18" xml:id="p412-17"/>ἴδιον πλειόνων εἶναι ἴδιον οὐ δύναται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="81">
+          <div type="textpart" subtype="lemma" n="82">
             <milestone unit="bekker" n="137a21"/>
             <quote type="lemma">
               <lb n="19" xml:id="p412-18"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ τὸ κατὰ τὸ εἶναι λεγόμενον<note type="apparatus" n="19-20" target="#p412-18 #p412-19">εἰ τὸ κατὰ τὸ εἶναι λεγόμενον lemma in a</note>
@@ -15700,7 +15705,7 @@
             </p>
             </div>
           <pb n="413" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n468.jpg"/>
-          <div type="textpart" subtype="lemma" n="82">
+          <div type="textpart" subtype="lemma" n="83">
             <milestone unit="bekker" n="137b3"/>
             <quote type="lemma">
               <lb n="1" xml:id="p413-0"/>Ἔπειτα ἐπιβλέπειν ἐπὶ τὴν ἰδέαν τοῦ κειμένου.<note type="apparatus" n="1" target="#p413-0">ἔπειτα om. a</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="40"/>
@@ -15720,7 +15725,7 @@
               <lb n="13" xml:id="p413-12"/>ὑπὸ τῶν τὰς ἰδέας τιθέντων.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="83">
+          <div type="textpart" subtype="lemma" n="84">
             <milestone unit="bekker" n="137b14"/>
             <quote type="lemma">
               <lb n="14" xml:id="p413-13"/>Ἔπειτα ἐκ τοῦ μᾶλλον καὶ ἧττον.<note type="apparatus" n="14" target="#p413-13">post καὶ add. τοῦ A(D)</note>
@@ -15750,7 +15755,7 @@
               <lb n="9" xml:id="p414-8"/>τῶν κατασκευαστικῶν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="84">
+          <div type="textpart" subtype="lemma" n="85">
             <milestone unit="bekker" n="138a4"/>
             <quote type="lemma">
               <lb n="10" xml:id="p414-9"/>Δεύτερον ἀνασκευάζοντα μὲν εἰ τὸ μᾶλλον τοῦ μᾶλλον.<note type="apparatus" n="10" target="#p414-9">δεύτερον — φθάνοντι (12) initio paginae perierunt in P εἰ τὸ κτλ. om. a</note>
@@ -15771,7 +15776,7 @@
               <lb n="23" xml:id="p414-22"/>διαφέρουσαν λαμβάνει.<note type="apparatus" n="23" target="#p414-22">διαφέρουσαν AD: διαφέροντα aBP</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="85">
+          <div type="textpart" subtype="lemma" n="86">
             <milestone unit="bekker" n="138a13"/>
             <quote type="lemma">
               <lb n="24" xml:id="p414-23"/>Τρίτον ἀνασκευάζοντα μὲν εἰ οὗ μᾶλλόν ἐστιν ἴδιον.<note type="apparatus" n="24" target="#p414-23">post τρίτον add. δὲ P Arist. cf. vs. 10, p. 415,6 ἔστιν ἴδιον om. a</note>
@@ -15788,7 +15793,7 @@
               <lb n="5" xml:id="p415-4"/>πλειόνων ἴδιον εἶναι· διὸ οὐδ’ ἀπὸ τοῦ ἧττόν ἐστι κατασκευαστικός.<note type="apparatus" n="5" target="#p415-4">εἶναι ἴδιον aA ἐστὶ om. D</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="86">
+          <div type="textpart" subtype="lemma" n="87">
             <milestone unit="bekker" n="138a21"/>
             <quote type="lemma">
               <lb n="6" xml:id="p415-5"/>Τέταρτον ἀνασκευάζοντα μέν.<note type="apparatus" n="6" target="#p415-5">post τέταρτον add. δ’ Arist. (om. Du) cf. p. 414, 10. 24</note>
@@ -15799,7 +15804,7 @@
               <lb n="9" xml:id="p415-8"/>σύγκρισιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="87">
+          <div type="textpart" subtype="lemma" n="88">
             <milestone unit="bekker" n="138a30"/>
             <quote type="lemma">
               <lb n="10" xml:id="p415-9"/>Ἔπειτα ἐκ τῶν ὁμοίως ὑπαρχόντων.<note type="apparatus" n="10" target="#p415-9">lemma om. P</note><milestone type="alt-edition" unit="line" ed="Aldina 1513" n="35"/>
@@ -15822,7 +15827,7 @@
             </p>
             </div>
           <pb n="416" facs="https://archive.org/download/pt2commentariain02akaduoft/page/n471.jpg"/>
-          <div type="textpart" subtype="lemma" n="88">
+          <div type="textpart" subtype="lemma" n="89">
             <milestone unit="bekker" n="138b6"/>
             <quote type="lemma">
               <lb n="1" xml:id="p416-0"/>Δεύτερον δὲ ἀνασκευάζοντα μὲν εἰ τὸ ὁμοίως ὂν ἴδιον<note type="apparatus" n="1-2" target="#p416-0 #p416-1">lemma om. a</note><note type="apparatus" n="1" target="#p416-0">δὲ om. D(B) μὲν om. A post ὁμοίως add. ὡς A ὄν post αὐτοῦ collocat A: om. D(u)</note>
@@ -15841,7 +15846,7 @@
               <lb n="12" xml:id="p416-11"/>ἀλλ’ οὐ πρώτου.<note type="apparatus" n="12" target="#p416-11">ἄλλο· οὐ P</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="89">
+          <div type="textpart" subtype="lemma" n="90">
             <milestone unit="bekker" n="138b16"/>
             <quote type="lemma">
               <lb n="13" xml:id="p416-12"/>Τρίτον δὲ ἀνασκευάζοντα μὲν εἰ οὗ ὁμοίως ἐστὶν ἴδιον.<note type="apparatus" n="13" target="#p416-12">δὲ AP, superscr. B, Arist.: om. aD οὗ μᾶλλον P: οὕτως a</note>
@@ -15853,7 +15858,7 @@
               <lb n="17" xml:id="p416-16"/>ἂν δεικνύοιτο ὅτι μηδὲ ὁμοίως ἀμφοτέροις ὑπάρχει.<note type="apparatus" n="17" target="#p416-16">ἂν δείκνυται AD ὅλως aP ἀμφότερα aP: compend. A</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="90">
+          <div type="textpart" subtype="lemma" n="91">
             <milestone unit="bekker" n="138b27"/>
             <quote type="lemma">
               <lb n="18" xml:id="p416-17"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ δυνάμει τὸ ἴδιον ἀποδιδούς.<note type="apparatus" n="18-19" target="#p416-17 #p416-18">εἰ δυνάμει τὸ ἴδιον lemma in a</note>
@@ -15873,7 +15878,7 @@
               <lb n="4" xml:id="p417-3"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="91">
+          <div type="textpart" subtype="lemma" n="92">
             <milestone unit="bekker" n="138b31"/>
             <quote type="lemma">
               <lb n="5" xml:id="p417-4"/>Τὸ γὰρ τοιοῦτον ἴδιον οἷον ἀναπνεῖσθαι ἀναπνευστόν<note type="apparatus" n="5" target="#p417-4">τὸ — ἴδιον om. aB post οἷον add. τῷ a</note>
@@ -15890,7 +15895,7 @@
               <lb n="14" xml:id="p417-13"/>εἶναι καὶ ἀεὶ ὑπάρχειν τῷ οὗ ἐστιν ἴδιον.<note type="apparatus" n="14" target="#p417-13">τῷ A: τοῦ aBDP</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="92">
+          <div type="textpart" subtype="lemma" n="93">
             <milestone unit="bekker" n="139a1"/>
             <quote type="lemma">
               <lb n="15" xml:id="p417-14"/>Κατασκευάζοντα δὲ εἰ τῇ δυνάμει ἀποδιδοὺς τὸ ἴδιον.<note type="apparatus" n="15" target="#p417-14">τῇ ABD Arist.: τοῦ P: τις a ἀποδιδοὺς τὸ ἴδιον om. a</note>
@@ -15922,7 +15927,7 @@
               <lb n="16" xml:id="p418-15"/>παθεῖν ἢ ποιῆσαι), καλῶς ἀποδέδωκε τὸ ἴδιον ἑκατέρου.]<note type="apparatus" n="16" target="#p418-15">ἀποδέδωκε N: ἀπέδωκε a</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="93">
+          <div type="textpart" subtype="lemma" n="94">
             <milestone unit="bekker" n="139a9"/>
             <quote type="lemma">
               <lb n="17" xml:id="p418-16"/>Ἔπειτα ἀνασκευάζοντα μὲν εἰ ὑπερβολῇ τέθεικε τὸ ἴδιον.<note type="apparatus" n="17" target="#p418-16">lemma om. aD ὑπερβολῶν A(D)</note>

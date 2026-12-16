@@ -56,6 +56,7 @@
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 263 errors of the transcription corrected; 10 evident misprints of the edition given as choice/sic/corr; 8 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 6 lemmata corrected on the page images: p. 64 (988b2 → 988b22), p. 179 (990a1 → 996a1), p. 286 (1007a27 → 1007a23), p. 654 (1062b23 → 1062b33), p. 729 (1076a39 → 1076b39), p. 835 (1093a7 → 1093b7).</change>
       <change when="2026-12-15" who="#NI">Lemmata checked on the page images: p. 286, l. 25 given its printed Bekker reference 1007a27 (the change to 1007a23 of 2026-11-24 was wrong) and the reference left at the head of the quotation removed from the text; divisions made for the lemmata of p. 581, l. 12 (1048b35), p. 604, l. 30 (1052b1) and p. 618, l. 35 (1055a6, encoded as a heading before), the following lemmata of chapters 9 and 10 renumbered in sequence.</change>
+      <change when="2026-12-16" who="#NI">The last line of the lemma of p. 568, ll. 37–38 (1046a36; τοιαῦται.), encoded as a heading before, made part of the lemma quotation; checked on the page image.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -23519,8 +23520,8 @@
             <milestone unit="bekker" n="1046a36"/>
             <quote type="lemma">
               <lb n="37" xml:id="p568-36"/>Ἐπεὶ δ’ αἱ μὲν ἐν τοῖς ἀψύχοις ἐνυπάρχουσιν ἀρχαὶ
+              <lb n="38" xml:id="p568-37"/>τοιαῦται.
             </quote>
-            <ab type="head"><lb n="38" xml:id="p568-37"/>τοιαῦται.</ab>
             <p>
               <lb n="39" xml:id="p568-38"/>Ἐπειδή, φησί, τῶν δυνάμεων αἱ μὲν ἀρχαὶ ἐνυπάρχουσιν ἐν τοῖς<milestone type="alt-edition" unit="line" ed="Bonitz 1847" n="10"/>
             </p>

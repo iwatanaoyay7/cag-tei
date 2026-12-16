@@ -58,6 +58,7 @@
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) corrected: the automatic division had closed every lemma after its first printed line, leaving the remaining lines of lemmata printed over two or more lines at the head of the following paragraph. Candidates were found from the letter-spacing of the lines on the page images (lemmata are printed spaced) and from the line geometry (centred last line, indented paragraph start), and every candidate was decided on the page image (Claude work teams; about 7,700 places in the corpus); the lines so decided are now inside the quotation, with pb inside the quotation where a lemma runs on to the next page. Where the lemma runs on in the same line as the commentary (Stephanus in De interpretatione), the quotation ends after the last spaced word and the paragraph continues in the same line without a new lb; where no lemma is printed and the paraphrase follows the Bekker reference directly (Michael in De partibus animalium from p. 37), the quotation is dropped and the division kept; centred last lines the edition does not count are inside the quotation as unnumbered lines.</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 12 errors of the transcription corrected; 10 evident misprints of the edition given as choice/sic/corr; 2 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
       <change when="2026-12-15" who="#NI">Division made for the lemma of p. 141, ll. 17–18 (Bekker 1a6), which had been left in the preceding paragraph with its reference misread in the text, checked on the page image; the following lemmata of the chapter renumbered in sequence.</change>
+      <change when="2026-12-16" who="#NI">P. 123, l. 12 (Ὄγδοον κεφάλαιον τῶν προτεθέντων…), encoded as a heading, made a line of the commentary (the first line of a paragraph); checked on the page image.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -658,9 +659,7 @@
               <lb n="9" xml:id="p123-8"/>Ἀριστοτέλους διὰ τῶν Ἀριστοτέλους ἐξηγήσηται. δεῖ αὐτὸν πάντα εἰδέναι
               <lb n="10" xml:id="p123-9"/>τὰ Πλάτωνος, ἵνα σύμφωνον ἑαυτῷ τὸν Πλάτωνα ἀποδείξῃ τὰ Ἀριστοτέλους
               <lb n="11" xml:id="p123-10"/>τῶν Πλάτωνος εἰσαγωγὴν ποιούμενος. ἐν οἷς ἡ πρᾶξις.<note type="apparatus" n="11" target="#p123-10">πλάτωνα P</note>
-            </p>
-            <ab type="head"><lb n="12" xml:id="p123-11"/>Ὄγδοον κεφάλαιον τῶν προτεθέντων τὸ ζητῆσαι τί τὸ εἶδος τῆς Ἀριστοτέλους<note type="apparatus" n="12" target="#p123-11">alt. τὸ om. K</note></ab>
-            <p>
+              <lb n="12" xml:id="p123-11"/>Ὄγδοον κεφάλαιον τῶν προτεθέντων τὸ ζητῆσαι τί τὸ εἶδος τῆς Ἀριστοτέλους<note type="apparatus" n="12" target="#p123-11">alt. τὸ om. K</note>
               <lb n="13" xml:id="p123-12"/>ἀπαγγελίας. οὐχ ἓν τοίνυν τοῦτο, ἀλλὰ διάφορον, εἰ μηδ’ ἂν<note type="apparatus" n="13" target="#p123-12">τοῦτο τοίνυν coll. P</note>
               <lb n="14" xml:id="p123-13"/>εἴποι τις ἄλλῳ τρόπῳ ἓν τῷ πανταχοῦ πρόσφορον εἶναι αὐτὸ τοῖς ὑποκειμένοις<note type="apparatus" n="14" target="#p123-13">εἴπῃ P αὐτὸ scripsi: αὐτῶ libri</note>
               <lb n="15" xml:id="p123-14"/>πράγμασιν· ὡς γὰρ πρόσφορον δοκεῖ ἓν εἶναι· παντοίων γὰρ<note type="apparatus" n="15" target="#p123-14">post πράγμασιν add. ὡς γὰρ πρόσφορον εἶναι αὐτῶ τοῖς ὑποκειμένοις πράγμασιν del. H ἓν om. K γὰρ om. b</note>

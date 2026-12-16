@@ -57,6 +57,7 @@
       <change when="2026-11-05" who="#NI">Apparatus entries printed out of numerical order (e.g. 33 … 32) separated from the preceding entry; words hyphenated across lines joined in Latin text as in Greek; words mixing Greek and Latin letters (OCR errors, about 130, including manuscript sigla) corrected on the page images; marginal folio marks left in the text removed; validated against TEI P5 version 4.12.0 (recorded in TEI/@version).</change>
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) corrected: the automatic division had closed every lemma after its first printed line, leaving the remaining lines of lemmata printed over two or more lines at the head of the following paragraph. Candidates were found from the letter-spacing of the lines on the page images (lemmata are printed spaced) and from the line geometry (centred last line, indented paragraph start), and every candidate was decided on the page image (Claude work teams; about 7,700 places in the corpus); the lines so decided are now inside the quotation, with pb inside the quotation where a lemma runs on to the next page. Where the lemma runs on in the same line as the commentary (Stephanus in De interpretatione), the quotation ends after the last spaced word and the paragraph continues in the same line without a new lb; where no lemma is printed and the paraphrase follows the Bekker reference directly (Michael in De partibus animalium from p. 37), the quotation is dropped and the division kept; centred last lines the edition does not count are inside the quotation as unnumbered lines.</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 183 errors of the transcription corrected; 13 evident misprints of the edition given as choice/sic/corr; 9 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text; 10 lines that are not text (letters of a diagram, a mark at the foot of the page, a line of the apparatus) taken out of the text.</change>
+      <change when="2026-12-16" who="#NI">Checked on the page images: the lemma of p. 116, ll. 3–4 encoded as a quotation with its Bekker reference 270b4, which had been left in the text (P. 270b4); the division that began at p. 529, l. 1, in the middle of a quotation of Empedocles, removed and the following lemmata of the chapter renumbered in sequence.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -4351,9 +4352,12 @@
             </p>
           </div>
           <div type="textpart" subtype="lemma" n="26">
-            <p>
-              <lb n="3" xml:id="p116-2"/>P. 270b4 Ἔοικε δὲ ὅ τε λόγος τοῖς φαινομένοις μαρτυρεῖν ἕως<note type="apparatus" n="3" target="#p116-2">δὲ om. c</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="35"/>
+            <milestone unit="bekker" n="270b4"/>
+            <quote type="lemma">
+              <lb n="3" xml:id="p116-2"/>Ἔοικε δὲ ὅ τε λόγος τοῖς φαινομένοις μαρτυρεῖν ἕως<note type="apparatus" n="3" target="#p116-2">δὲ om. c</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="35"/>
               <lb n="4" xml:id="p116-3"/>τοῦ ἀδύνατον γὰρ ἄλλως.
+            </quote>
+            <p>
               <lb n="5" xml:id="p116-4"/>Δύο ταῦτα πρὸς τὴν τῆς ἀληθείας πίστιν ἡμῖν συμβάλλεται ὅ τε
               <lb n="6" xml:id="p116-5"/>ἀποδεικτικὸς λόγος καὶ ἡ κοινὴ τῶν ἀνθρώπων πρόληψις ἤτοι ἡ ἀπὸ τῆς<note type="apparatus" n="6" target="#p116-5">ἡ (alt.)] suprascr. E²</note>
               <lb n="7" xml:id="p116-6"/>αἰσθήσεως ἐνάργεια· καὶ συμφωνούντων μὲν αὐτῶν καὶ μάλιστα ἐπὶ τῶν<note type="apparatus" n="7" target="#p116-6">ἐνέργεια B</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="40"/>
@@ -20297,9 +20301,7 @@
               <lb n="32" xml:id="p528-31"/>ἀλλ’ ἄμφω ὑπ’ ἀμφοῖν λέγονται γίνεσθαι. καὶ τάχα οὐδὲν κωλύει παραθέσθαι
               <lb n="33" xml:id="p528-32"/>τινὰ τῶν τοῦ Ἐμπεδοκλέους ἐπῶν τοῦτο δηλοῦντα·<note type="apparatus" n="33" target="#p528-32">Ἐμπεδοκλέους] v. 169 sq.</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="25"/>
             </p>
-            </div>
-          <pb n="529" facs="https://archive.org/download/commentariaina07akaduoft/page/n550.jpg"/>
-          <div type="textpart" subtype="lemma" n="59">
+            <pb n="529" facs="https://archive.org/download/commentariaina07akaduoft/page/n550.jpg"/>
             <p>
               <lb n="1" xml:id="p529-0"/>Αὐτὰρ ἐγὼ παλίνορσος ἐλεύσομαι ἐς πόρον ὕμνων,
               <lb n="2" xml:id="p529-1"/>τὸν πρότερον κατέλεξα, λόγῳ λόγον ἐξοχετεύων<note type="apparatus" n="2" target="#p529-1">τὸν AF: τοῦ c λόγῳ AF: λόγου c ἐξοχετεύων Fc: adnectens b: ἐπιχετεύων A: ἐποχετεύων Brandis</note>
@@ -20361,7 +20363,7 @@
               <lb n="26" xml:id="p530-25"/>τῶν ἡνωμένων καὶ ἕνωσιν τῶν διακεκριμένων ὑποτίθεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="60">
+          <div type="textpart" subtype="lemma" n="59">
             <milestone unit="bekker" n="295a32"/>
             <quote type="lemma">
               <lb n="27" xml:id="p530-26"/>Ἄτοπον δὲ καὶ τὸ μὴ συννοεῖν ἕως τοῦ οἱ μὲν οὖν πλεῖστοι<note type="apparatus" n="27" target="#p530-26">συννοεῖν F: συν‐ paene evan. A</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="40"/>
@@ -20406,7 +20408,7 @@
               <lb n="31" xml:id="p531-30"/>δὲ τὸ ἐπὶ τὸ ἄνω.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="61">
+          <div type="textpart" subtype="lemma" n="60">
             <milestone unit="bekker" n="295b10"/>
             <quote type="lemma">
               <lb n="32" xml:id="p531-31"/>Εἰσὶ δέ τινες, οἳ διὰ τὴν ὁμοιότητά φασιν αὐτὴν
@@ -20582,7 +20584,7 @@
               <lb n="15" xml:id="p536-14"/>μέτεισιν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="62">
+          <div type="textpart" subtype="lemma" n="61">
             <milestone unit="bekker" n="296a24"/>
             <quote type="lemma">
               <lb n="16" xml:id="p536-15"/>Ἡμεῖς δὲ λέγομεν πρῶτον, πότερον ἔχει κίνησιν ἢ<note type="apparatus" n="16" target="#p536-15">λέγομεν A: λέγωμεν Fc</note>
@@ -20740,7 +20742,7 @@
               <lb n="21" xml:id="p540-20"/>μέσῳ κεῖσθαι καὶ ἠρεμεῖν.<note type="apparatus" n="21" target="#p540-20">κεῖσθαι F: κινεῖσθαι Ab: om. c καὶ om. c</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="63">
+          <div type="textpart" subtype="lemma" n="62">
             <milestone unit="bekker" n="296b26"/>
             <quote type="lemma">
               <lb n="22" xml:id="p540-21"/>Πρὸς δὲ τούτοις δῆλον ἐκ τῶν εἰρημένων τὸ αἴτιον<milestone type="alt-edition" unit="line" ed="Karsten 1865" n="25"/>
@@ -20770,7 +20772,7 @@
               <lb n="10" xml:id="p541-9"/>τὸ πεφυκέναι οὕτω, καὶ ἄλλην οὐ χρὴ ζητεῖν.<note type="apparatus" n="10" target="#p541-9">οὕτως c</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="64">
+          <div type="textpart" subtype="lemma" n="63">
             <milestone unit="bekker" n="297a2"/>
             <quote type="lemma">
               <lb n="11" xml:id="p541-10"/>Μαρτυρεῖ δὲ τούτοις ἕως τοῦ τοσαῦτα εἰρήσθω περὶ<milestone type="alt-edition" unit="line" ed="Karsten 1865" n="5"/>
@@ -20813,7 +20815,7 @@
               <lb n="10" xml:id="p542-9"/>ἐφεξῆς ἐπὶ τὸν περὶ τοῦ σχήματος μεταβαίνει λόγον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="65">
+          <div type="textpart" subtype="lemma" n="64">
             <milestone unit="bekker" n="297a8"/>
             <quote type="lemma">
               <lb n="11" xml:id="p542-10"/>Σχῆμα δὲ ἔχειν σφαιροειδὲς ἀναγκαῖον αὐτὴν ἕως τοῦ<note type="apparatus" n="11" target="#p542-10">δ’ c ἔχειν F: ἔχει A αὐτὴν Kc: om. F: εἶναι A</note><milestone type="alt-edition" unit="column" ed="Karsten 1865" n="242b"/>
@@ -20949,7 +20951,7 @@
               <lb n="27" xml:id="p545-26"/>καὶ οὕτως ἀναγκαῖον αὐτὴν σφαιροειδῆ εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="66">
+          <div type="textpart" subtype="lemma" n="65">
             <milestone unit="bekker" n="297b18"/>
             <quote type="lemma">
               <lb n="28" xml:id="p545-27"/>Καὶ ὅτι πάντα φέρεται τὰ βάρη πρὸς ὁμοίας γωνίας<note type="apparatus" n="28" target="#p545-27">βάρη AF: βαρέα c</note>
@@ -20988,7 +20990,7 @@
               <lb n="23" xml:id="p546-22"/>γῆς ἀποστάσεις τὰς ἀπὸ τοῦ μέσου μὴ πάντῃ ἴσας εἶναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="67">
+          <div type="textpart" subtype="lemma" n="66">
             <milestone unit="bekker" n="297b23"/>
             <quote type="lemma">
               <lb n="24" xml:id="p546-23"/>Ἔτι δὲ καὶ διὰ τῶν φαινομένων ἕως τοῦ σφαιροειδὴς<milestone type="alt-edition" unit="line" ed="Karsten 1865" n="5"/>
@@ -21023,7 +21025,7 @@
               <lb n="14" xml:id="p547-13"/>δὲ ταῖς ἐκλείψεσιν ἀεὶ κυρτὴν ἔχει τὴν ὁρίζουσαν γραμμήν.<note type="apparatus" n="14" target="#p547-13">ὁρίζουσαν A: διορίζουσαν Fc</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="35"/>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="68">
+          <div type="textpart" subtype="lemma" n="67">
             <milestone unit="bekker" n="297b30"/>
             <quote type="lemma">
               <lb n="15" xml:id="p547-14"/>Ἔτι δὲ διὰ τὰς τῶν ἄστρων φαντασίας ἕως τοῦ τοῦτο<note type="apparatus" n="15" target="#p547-14">τὰς AF: τῆς c</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="40"/>
@@ -21063,7 +21065,7 @@
               <lb n="12" xml:id="p548-11"/>οἰκοῦσι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="69">
+          <div type="textpart" subtype="lemma" n="68">
             <milestone unit="bekker" n="298a15"/>
             <quote type="lemma">
               <lb n="13" xml:id="p548-12"/>Καὶ τῶν μαθηματικῶν δέ, ὅσοι τὸ μέγεθος ἀναλογίζεσθαι<note type="apparatus" n="13" target="#p548-12">μαθηματικῶν F: corr. ex μαθητικῶν A δέ AF: om. c</note><milestone type="alt-edition" unit="line" ed="Karsten 1865" n="30"/>

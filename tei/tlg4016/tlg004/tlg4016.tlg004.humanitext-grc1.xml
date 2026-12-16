@@ -51,6 +51,7 @@
       <change when="2026-11-05" who="#NI">Apparatus entries printed out of numerical order (e.g. 33 … 32) separated from the preceding entry; words hyphenated across lines joined in Latin text as in Greek; words mixing Greek and Latin letters (OCR errors, about 130, including manuscript sigla) corrected on the page images; marginal folio marks left in the text removed; validated against TEI P5 version 4.12.0 (recorded in TEI/@version).</change>
       <change when="2026-11-05" who="#NI">Extent of the lemma quotations (quote[@type='lemma']) checked on the page images: lemmata closed before their last printed line (the quotation was closed when the collation text was covered, so a short centred last line could be left out) extended; abbreviated lemmata (Ἀλλὰ … γένη.) whose quotation had taken in the first line of the commentary shortened (11 places in the pilot works); candidates found from the letter-spacing of the lines on the page images and the line geometry and decided on the page images (Claude work teams).</change>
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 13 errors of the transcription corrected; 5 evident misprints of the edition given as choice/sic/corr; 1 evident misprint of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
+      <change when="2026-12-16" who="#NI">Lemmata checked on the page images: divisions made for the lemmata of p. 41, l. 8 (30a19), p. 47, l. 1 (32b9), p. 47, l. 37 (32b25) and p. 70, l. 1 (41b6), whose references had stood inside the preceding division; the lemma of p. 48, l. 9 (32b38) and that of p. 72, l. 31 (41b39) made to begin on their own lines (the first had begun on the heading of chapter 8 before it, the second on the last line of the preceding commentary), and the reference given twice in each removed once; the following lemmata of chapters 4, 7 and 20 renumbered in sequence; the full stop after διαφέρει (p. 72, l. 30), lost in the transcription, restored.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -1720,7 +1721,6 @@
               <lb n="41" xml:id="p40-39"/>τούτους· ζῷον παντὶ ἀνθρώπῳ ἀναγκαίως, ἄνθρωπος παντὶ κινουμένῳ ὑπαρχόντως,
             </p>
             <pb n="41" facs="https://archive.org/download/commentariainari04akaduoft/page/n906.jpg"/>
-            <milestone unit="bekker" n="30a19"/>
             <p>
               <lb n="1" xml:id="p41-0"/>καὶ ζῷον παντὶ κινουμένῳ ὑπαρχόντως ἀλλ’ οὐκ ἀναγκαίως· οὔτε, ὡς ὁ Ἰάμβλιχος,
               <lb n="2" xml:id="p41-1"/>τῆς ἐλάττονος ὑπαρχούσης πρὸς τῷ ἀναγκαίῳ οὔσης ἀναγκαῖον συνάγεται
@@ -1728,12 +1728,18 @@
               <lb n="5" xml:id="p41-3"/>ἀλλ’ οὐδ’ ἀντίφασις <milestone type="alt-edition" unit="folio" ed="cod. Parisinus gr. 2064" n="229v"/> γίνεται ἀντιτιθέντων ἡμῶν τρόπον τρόπῳ, ποσὸν ποσῷ, ποιὸν
               <lb n="6" xml:id="p41-4"/>ποιῷ· ψεῦδος γὰρ καὶ τὸ ἐνδέχεται τινὰ ἄνθρωπον ζῷον καὶ τὸ ἀνάγκη μηδένα ἄνθρωπον
               <lb n="7" xml:id="p41-5"/>ζῷον.
+            </p>
+          </div>
+          <div type="textpart" subtype="lemma" n="2">
+            <milestone unit="bekker" n="30a19"/>
+            
+            <p>
               <lb n="8" xml:id="p41-6"/>Τὸ δὲ Β τῷ Γ ὑπαρχέτω μόνον. ἰδοὺ τῆς μείζονος ἀναγκαίας οὔσης
               <lb n="9" xml:id="p41-7"/>τὴν ἐλάττονα οὐ καλεῖ μὴ ἀναγκαίαν ἀλλ’ ὑπάρχουσαν ὡς πρὸς τῷ ἀναγκαίῳ οὖσαν,
               <lb n="10" xml:id="p41-8"/>καίτοι, ὅτε ἡ ἐλάττων ἀναγκαία ἐστίν, τὴν μείζονα μὴ ἀναγκαίαν καλῶν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="2">
+          <div type="textpart" subtype="lemma" n="3">
             <milestone unit="bekker" n="30a23"/>
             
             <p>
@@ -1746,7 +1752,7 @@
               <lb n="17" xml:id="p41-15"/>τινί· ὑπόκειται δὲ καὶ παντὶ ὑπάρχειν· ὅπερ ἀδύνατον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="3">
+          <div type="textpart" subtype="lemma" n="4">
             <milestone unit="bekker" n="30a28"/>
             
             <p>
@@ -1754,7 +1760,7 @@
               <lb n="19" xml:id="p41-17"/>Ἀριστότελες· διὰ τί γὰρ μὴ καὶ πρότερον, ὅτε ἀναγκαῖον συνῆγες παραλογιζόμενος;<note type="apparatus" n="19" target="#p41-17">ἀριστοτέλες P, ε alt. ex η, ut videtur, corr. P1</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="4">
+          <div type="textpart" subtype="lemma" n="5">
             <milestone unit="bekker" n="30a31"/>
             
             <p>
@@ -1763,7 +1769,7 @@
               <lb n="22" xml:id="p41-20"/>καλεῖ. ἡ γὰρ αὐτὴ ἀπόδειξις, δι’ ἀδυνάτου καὶ δι’ ὅρων.<note type="apparatus" n="22" target="#p41-20">αὐτὴ scripsi: αὐτῆς P ad</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="5">
+          <div type="textpart" subtype="lemma" n="6">
             <milestone unit="bekker" n="30a33"/>
             
             <p>
@@ -2115,8 +2121,11 @@
               <lb n="45" xml:id="p46-44"/>δὲ ἐπ’ ἔλαττον σχεδὸν ἀδύνατον καὶ διαλεῖπον ἀδύνατον· διὰ γὰρ τὸ ἐπ’ ἔλαττον οὐκ
               <lb n="46" xml:id="p46-45"/>ἀναγκαῖον τὸ ὡς ἐπὶ τὸ πολύ· διὰ δὲ τὸ ὡς ἐπὶ τὸ πολὺ οὐκ ἀδύνατον τὸ ἐπ’ ἔλαττον.
             </p>
-            <pb n="47" facs="https://archive.org/download/commentariainari04akaduoft/page/n912.jpg"/>
+            </div>
+          <pb n="47" facs="https://archive.org/download/commentariainari04akaduoft/page/n912.jpg"/>
+          <div type="textpart" subtype="lemma" n="10">
             <milestone unit="bekker" n="32b9"/>
+            
             <p>
               <lb n="1" xml:id="p47-0"/>Διὰ τὸ μὴ ἀεὶ εἶναι ἄνθρωπον. δύο αἴτια τοῦ τὸ ὡς ἐπὶ τὸ πολὺ
               <lb n="2" xml:id="p47-1"/>ἐνδεχόμενον μὴ ἐκβαίνειν, ἢ τὸ ὑποκείμενον μὴ ὂν ἢ τὸ κατηγορούμενον μὴ ὄν·
@@ -2125,7 +2134,7 @@
               <lb n="5" xml:id="p47-4"/>τινα ἰδιότητα κατὰ γένος.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="10">
+          <div type="textpart" subtype="lemma" n="11">
             <milestone unit="bekker" n="32b9"/>
             
             <p>
@@ -2133,7 +2142,7 @@
               <lb n="7" xml:id="p47-6"/>ἀνάγκης τὸ εἶδος ἐπιγίνεται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="11">
+          <div type="textpart" subtype="lemma" n="12">
             <milestone unit="bekker" n="32b10"/>
             
             <p>
@@ -2143,7 +2152,7 @@
               <lb n="11" xml:id="p47-10"/>ὁ δὲ σεισμὸς τοῦ ἐπ’ ἔλαττον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="12">
+          <div type="textpart" subtype="lemma" n="13">
             <milestone unit="bekker" n="32b11"/>
             
             <p>
@@ -2151,7 +2160,7 @@
               <lb n="13" xml:id="p47-12"/>ἔλαττον, ἀλλὰ καὶ τῷ ὡς ἐπὶ τὸ πολύ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="13">
+          <div type="textpart" subtype="lemma" n="14">
             <milestone unit="bekker" n="32b13"/>
             
             <p>
@@ -2161,7 +2170,7 @@
               <lb n="17" xml:id="p47-16"/>καὶ τὴν αὐτὴν μιμουμένην τέχνην.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="14">
+          <div type="textpart" subtype="lemma" n="15">
             <milestone unit="bekker" n="32b14"/>
             
             <p>
@@ -2178,7 +2187,7 @@
               <lb n="28" xml:id="p47-27"/>ἔλαττον αἱ τέχναι τυγχάνουσι τοῦ τέλους, μᾶλλον ἀτεχνίαι εἰσὶν ἢ τέχναι.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="15">
+          <div type="textpart" subtype="lemma" n="16">
             <milestone unit="bekker" n="32b22"/>
             
             <p>
@@ -2187,7 +2196,7 @@
               <lb n="31" xml:id="p47-30"/>οἱ δὲ συλλογισμοὶ ὑπὸ τεχνῶν ἢ ἐπιστημῶν προβάλλονται.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="16">
+          <div type="textpart" subtype="lemma" n="17">
             <milestone unit="bekker" n="32b23"/>
             
             <p>
@@ -2197,12 +2206,17 @@
               <lb n="35" xml:id="p47-34"/>τύχη καὶ αὐτόματον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="17">
+          <div type="textpart" subtype="lemma" n="18">
             <milestone unit="bekker" n="32b24"/>
             
-            <milestone unit="bekker" n="32b25"/>
             <p>
               <lb n="36" xml:id="p47-35"/>Καὶ τίς. κατὰ τὸν τρόπον τοῦ συμπεράσματος.
+            </p>
+          </div>
+          <div type="textpart" subtype="lemma" n="19">
+            <milestone unit="bekker" n="32b25"/>
+            
+            <p>
               <lb n="37" xml:id="p47-36"/>Ἐπεὶ δὲ τὸ ἐνδέχεσθαι <milestone type="alt-edition" unit="folio" ed="cod. Parisinus gr. 2064" n="236r"/> τόδε τῷδε ὑπάρχειν. ὅτι τὸ ἐνδέχεσθαι
               <lb n="38" xml:id="p47-37"/>παντὶ δύο σημαίνει· πάντως μὲν γὰρ ὑπάρχει τὸ Α τοῖς ὑπὸ τὸ Β διὰ τὸν
               <lb n="39" xml:id="p47-38"/>ὅρον τοῦ κατὰ παντός, ἀλλ’ ἢ ἐνδεχομένοις μέρεσιν οὖσιν τοῦ Β ἢ ὑπάρχουσιν. καὶ
@@ -2218,7 +2232,7 @@
               <lb n="3" xml:id="p48-2"/>καὶ ἐπὶ τῆς ὑπάρχει παντὶ καὶ ἐξ ἀνάγκης παντὶ ἁρμόσει.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="18">
+          <div type="textpart" subtype="lemma" n="20">
             <milestone unit="bekker" n="32b27"/>
             
             <p>
@@ -2226,7 +2240,7 @@
               <lb n="5" xml:id="p48-4"/>ἀκουστέον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="19">
+          <div type="textpart" subtype="lemma" n="21">
             <milestone unit="bekker" n="32b34"/>
             
             <p>
@@ -2236,10 +2250,10 @@
           </div>
         </div>
         <div type="textpart" subtype="chapter" n="8">
+          <head><lb n="8" xml:id="p48-7"/>Α ΣΧΗΜΑ ΕΞ ΑΜΦΟΤΕΡΩΝ ΕΝΔΕΧΟΜΕΝΩΝ.</head>
           <div type="textpart" subtype="lemma" n="1">
             <milestone unit="bekker" n="32b38"/>
-            <head><lb n="8" xml:id="p48-7"/>Α ΣΧΗΜΑ ΕΞ ΑΜΦΟΤΕΡΩΝ ΕΝΔΕΧΟΜΕΝΩΝ.</head>
-            <milestone unit="bekker" n="32b38"/>
+            
             <p>
               <lb n="9" xml:id="p48-8"/>Ὅταν οὖν τὸ Α καὶ τὰ λοιπὰ τοῦ πρώτου σχήματος. [Εἰπὼν ποσαχῶς
               <lb n="10" xml:id="p48-9"/>ἐνδεχόμενόν ἐστιν καὶ ὁρισάμενος τὸ κυρίως ἐνδεχόμενον καὶ παραδοὺς τὰς
@@ -3762,59 +3776,62 @@
             <lb n="42" xml:id="p69-41"/>τελοῦσιν ὑπὸ τοὺς πέντε τρόπους.<note type="apparatus" n="42" target="#p69-41">post τρόπους add. τοὺς μὴ δι’ ὅλου Pb</note>
           </p>
           <pb n="70" facs="https://archive.org/download/commentariainari04akaduoft/page/n935.jpg"/>
-          <milestone unit="bekker" n="41b6"/>
-          <p>
-            <lb n="1" xml:id="p70-0"/>Ἔτι δὲ ἐν παντὶ δεῖ. θεωρήματα κοινὰ παραδίδωσι τῶν τριῶν σχημάτων.
-            <lb n="2" xml:id="p70-1"/>πρῶτον οὐ γίνεται συλλογισμὸς ἄνευ καθόλου προτάσεως· ὁ γὰρ ἐκ δύο μερικῶν<note type="apparatus" n="2" target="#p70-1">ἡ] οὑ (sic) P</note>
-            <lb n="3" xml:id="p70-2"/>οὐ συλλογίζεται· καὶ ἢ οὐ τὸ προκείμενον, ἢ τὸ ἐν ἀρχῇ αἰτεῖται. εἰ γὰρ δεῖ<note type="apparatus" n="3" target="#p70-2">ἢ alt. scripsi: ἦι P</note>
-            <lb n="4" xml:id="p70-3"/>δεῖξαι τὴν μουσικὴν ἡδονὴν σπουδαίαν, 〈ἂν〉 οὕτως εἴπῃ ‘ἡ μουσικὴ ἡδονὴ [ἡ] ἡδονή<note type="apparatus" n="4" target="#p70-3">ἂν addidi ἡ alt. delevi</note>
-            <lb n="5" xml:id="p70-4"/>ἐστιν· ἡ ἡδονὴ σπουδαία· ἡ μουσικὴ ἄρα ἡδονὴ σπουδαία ἐστίν’, οὐ συλλογίζεται·
-            <lb n="6" xml:id="p70-5"/>δέδεικται γὰρ ὅτι ἐκ δύο μερικῶν οὐδὲν ἀναγκαῖον συνάγεται. ἔπειτα δέ, ὅταν λέγῃ
-            <lb n="7" xml:id="p70-6"/>‘ἡ ἡδονὴ σπουδαία ἐστίν’, εἰ μὲν πρὸς τὴν γεωμετρικὴν ἡδονὴν ἀποβλέψας φησίν, οὐ
-            <lb n="8" xml:id="p70-7"/>τὸ προκείμενον συνάγεται· εἰ δὲ πρὸς τὴν μουσικὴν ἡδονήν, τὸ ἐν ἀρχῇ αἰτήσεται.
-            <lb n="9" xml:id="p70-8"/>ἄμεινον δὲ μὴ τρία τμήματα ποιεῖν ἀλλὰ δύο· πάντως γὰρ οὐ συλλογίζεται· ἡ δὲ 〈οὐδέν,〉<note type="apparatus" n="9" target="#p70-8">τμήμα in fine versus P οὐδέν addidi</note>
-            <lb n="10" xml:id="p70-9"/>οὐδὲ τὸ προκείμενον· ἢ τὸ προκείμενον μέν, μετὰ δὲ τοῦ[το] τὸ ἐν ἀρχῇ αἰτεῖσθαι.<note type="apparatus" n="10" target="#p70-9">τοῦ scripsi: τοῦτο P</note>
-            <lb n="11" xml:id="p70-10"/>μὴ οὖν λεγέτωσαν οἱ γεωμέτραι ‘ἐπειδὴ τὸ Α τῷ Β ἴσον, τὸ δὲ Β τῷ Γ ἴσον, καὶ τὸ
-            <lb n="12" xml:id="p70-11"/>Α ἄρα τῷ Γ ἴσον’· ἀληθῆ γὰρ συλλογίζονται οὐ διὰ τὴν πλοκὴν ἀλλὰ διὰ τὴν ὕλην·<note type="apparatus" n="12" target="#p70-11">ἀλληθῆ P</note>
-            <lb n="13" xml:id="p70-12"/>διὸ καὶ οἱ Στωικοὶ ἀμεθόδως περαίνοντάς <milestone type="alt-edition" unit="folio" ed="cod. Parisinus gr. 2064" n="256v"/> φασιν αὐτούς· ἀλλὰ τὰς δύο μερικὰς
-            <lb n="14" xml:id="p70-13"/>μίαν μερικὴν ποιείτωσαν καὶ προστιθέτωσαν τὴν καθόλου· οἷον τὰ ΑΒ τῷ αὐτῷ ἴσα·
-            <lb n="15" xml:id="p70-14"/>πάντα τὰ τῷ αὐτῷ ἴσα καὶ ἀλλήλοις ἴσα· τὰ ΑΒ ἄρα ἴσα ἀλλήλοις. ἢ ὡς ἡ λέξις,<note type="apparatus" n="15" target="#p70-14">ἴσαι (post ἀλλ.) P</note>
-            <lb n="16" xml:id="p70-15"/>μὴ λεγέτωσαν ‘ἐπειδὴ αἵδε αἱ τῶν ἡμικυκλίων ἴσαι, ὧν αἵδε αἱ τοῦ τμήματος ἴσαι,
-            <lb n="17" xml:id="p70-16"/>λοιπαὶ ἄρα αἵδε αἱ πρὸς τῇ βάσει τοῦ ἰσοσκελοῦς τριγώνου ἴσαι’· οὕτω δὲ μᾶλλον·
-            <lb n="18" xml:id="p70-17"/>‘αἵδε αἱ τοῦ ἰσοσκελοῦς καταλείπονται ἀπὸ ἴσων ἴσων ἀφῃρημένων· πάντα τὰ καταλειπόμενα
-            <lb n="19" xml:id="p70-18"/>μετὰ ἀφαίρεσιν ἴσων ἀπὸ ἴσων ἴσα ἐστίν· αἵδε ἄρα τοῦ ἰσοσκελοῦς τριγώνου<note type="apparatus" n="19" target="#p70-18">ἀφαίρεσιν] ι alt. ex ει corr. P</note>
-            <lb n="20" xml:id="p70-19"/>ἴσαι εἰσίν’. μερικὸν δὲ τὸ τόδε τῷδε ἴσον οὐ διὰ τὸ δεικτικόν (ἐπὶ γὰρ τῶν καθόλου
-            <lb n="21" xml:id="p70-20"/>ποιοῦνται τὸν λόγον πανταχοῦ οἱ γεωμέτραι), ἀλλ’ ὅτι τὸ ἀπροσδιόριστον ἰσοδυναμεῖ<note type="apparatus" n="21" target="#p70-20">πανταχοῦ e versu antecedenti, ubi post ἴσον supra τὸν λόγον positum est, huc transposui οἱ scripsi: οἷον P</note>
-            <lb n="22" xml:id="p70-21"/>τῷ μερικῷ.
-            <lb n="23" xml:id="p70-22"/>Δεύτερον κοινὸν τῶν τριῶν σχημάτων. τὸ συμπέρασμα οὐ πάντως ἔοικε μιᾷ τῶν
-            <lb n="24" xml:id="p70-23"/>προτάσεων, οὐδὲ κατὰ ποσὸν οὐδὲ κατὰ ποιόν· κατὰ μὲν τὸ ποσόν, ἐπειδὴ ἐν τρίτῳ<note type="apparatus" n="24" target="#p70-23">οὔτε—οὐ f. 199 v P (= Pb)</note>
-            <lb n="25" xml:id="p70-24"/>σχήματι ἐξ ἀμφοτέρων καθόλου μερικὸν συνάγεται· κατὰ δὲ τὸ ποιόν, ἐπειδή, εἰ καὶ<note type="apparatus" n="25" target="#p70-24">καὶ Pb: om. P</note>
-            <lb n="26" xml:id="p70-25"/>κατὰ τὸ καταφατικὸν καὶ ἀποφατικὸν καὶ ὑπάρχον καὶ ἀναγκαῖον καὶ ἐνδεχόμενον ἢ
-            <lb n="27" xml:id="p70-26"/>ἀμφοτέραις ταῖς προτάσεσιν ἔοικεν ἢ μιᾷ πάντως, οὐ δήπου καὶ κατὰ τὸ ψεῦδος καὶ
-            <lb n="28" xml:id="p70-27"/>ἀληθές, ἅπερ καὶ αὐτὰ ποιά εἰσιν καὶ τρόποι· ἀληθὲς γὰρ καὶ ἐξ ἀμφοτέρων ψευδῶν<note type="apparatus" n="28" target="#p70-27">εἰσὶν om. Pb</note>
-            <lb n="29" xml:id="p70-28"/>συνάγεται.
-            <lb n="30" xml:id="p70-29"/>Ὅτι εἰπὼν ἐκ δύο ἀποφάσεων ἢ μερικῶν μὴ γίνεσθαι συλλογισμὸν μόνον τὸ δεύτερον
-            <lb n="31" xml:id="p70-30"/>ἐπεξεργάζεται. κείσθω γάρ, τουτέστιν προκείσθω εἰς ζήτησιν, εἰ ἡ μουσικὴ
-            <lb n="32" xml:id="p70-31"/>ἡδονὴ σπουδαία ἐστίν.
-            <lb n="33" xml:id="p70-32"/>ΑΓ, ΒΔ καλεῖ τὰς τῶν ἡμικυκλίων γωνίας, ΓΔ τὰς τοῦ τμήματος, ΕΖ τὰς τοῦ
-            <lb n="34" xml:id="p70-33"/>τριγώνου· καὶ τὰ στοιχεῖα γὰρ τῶν γωνιῶν τῶν ἡμικυκλίων διαιρεῖ εἰς τὰ στοιχεῖα
-            <lb n="35" xml:id="p70-34"/>τῶν γωνιῶν τοῦ τμήματος καὶ τοῦ τριγώνου· τὰς δὲ πλευρὰς τοῦ τριγώνου ΑΒ καλεῖ.
-            <lb n="36" xml:id="p70-35"/>τρεῖς εἰσι συλλογισμοί· αἱ ΑΓ, ΒΔ γωνίαι ἡμικυκλίων ἴσων εἰσὶν γωνίαι· πᾶσαι αἱ τῶν
-            <lb n="37" xml:id="p70-36"/>ἴσων ἡμικυκλίων <milestone type="alt-edition" unit="folio" ed="cod. Parisinus gr. 2064" n="257r"/> γωνίαι ἴσαι· αἱ ΑΓ, ΒΔ ἄρα γωνίαι ἴσαι. πάλιν αἱ ΓΔ τοῦ
-            <lb n="38" xml:id="p70-37"/>αὐτοῦ τμήματός εἰσιν γωνίαι· πᾶσαι αἱ τοῦ αὐτοῦ τμήματός εἰσι γωνίαι ἴσαι διὰ τὴν<note type="apparatus" n="38" target="#p70-37">πᾶσαι—γωνίαι in mrg. sup. repetit P</note>
-            <lb n="39" xml:id="p70-38"/>[ε] ἐφαρμογήν· [πάλιν] αἱ ΓΔ ἄρα γωνίαι ἴσαι. πάλιν αἱ ΕΖ τοῦ τριγώνου γωνίαι<note type="apparatus" n="39" target="#p70-38">εʹ delevi πάλιν prius ut e vs. 37 translatum delevi ΕΖ scripsi: ΑΒ P itemque p. 71,1</note>
-            <lb n="40" xml:id="p70-39"/>καταλείπονται μετὰ ἀφαίρεσιν ἴσων ἀπὸ ἴσων· πάντα τὰ καταλειπόμενα κατὰ ἀφαίρεσιν<note type="apparatus" n="40" target="#p70-39">an etiam alt. loco μετὰ? cf. vs. 19</note>
-          </p>
-          <pb n="71" facs="https://archive.org/download/commentariainari04akaduoft/page/n936.jpg"/>
-          <p>
-            <lb n="1" xml:id="p71-0"/>ἴσων ἀπὸ ἴσων ἴσα ἐστίν· καὶ αἱ ΕΖ ἄρα τοῦ τριγώνου γωνίαι ἴσαι εἰσίν· ὅπερ * * *<note type="apparatus" n="1" target="#p71-0">supple ἔδει δεῖξαι ἀντὶ et post</note>
-            <lb n="2" xml:id="p71-1"/>δὲ οὕτω λέγειν φασί τινες ‘ἐπειδὴ αἱ ΑΓ, ΒΔ ἴσαι, ὧν αἱ ΓΔ ἴσαι, λοιπαὶ ἄρα αἱ ΕΖ<note type="apparatus" n="2" target="#p71-1">δὲ adde τοῦ</note><note type="apparatus" n="2" target="#p71-1">ΒΔ scripsi: ΒΓ Ρ</note>
-            <lb n="3" xml:id="p71-2"/>γωνίαι τοῦ ἰσοσκελοῦς τριγώνου ἴσαι εἰσίν· διχῶς ἁμαρτάνοντες· καὶ γὰρ ἄμφω μερικαί,
-            <lb n="4" xml:id="p71-3"/>ἐπειδὴ ἀπροσδιόριστοι· καὶ ὅτι τὴν μείζονα παρῆκαν τὴν τὸ κῦρος ἔχουσαν ἐν τοῖς
-            <lb n="5" xml:id="p71-4"/>συλλογισμοῖς καὶ ἀξιώματος λόγον ἐπέχουσαν, τὴν δὲ ἐλάττονα διεῖλον εἰς δύο. καὶ ἐντεῦθεν
-            <lb n="6" xml:id="p71-5"/>τὸ ἐν ἀρχῇ αἰτοῦνται· ὃ γὰρ μὴ ἔδειξαν, οἴονται δεδειχέναι.
-          </p>
           <div type="textpart" subtype="lemma" n="1">
+            <milestone unit="bekker" n="41b6"/>
+            
+            <p>
+              <lb n="1" xml:id="p70-0"/>Ἔτι δὲ ἐν παντὶ δεῖ. θεωρήματα κοινὰ παραδίδωσι τῶν τριῶν σχημάτων.
+              <lb n="2" xml:id="p70-1"/>πρῶτον οὐ γίνεται συλλογισμὸς ἄνευ καθόλου προτάσεως· ὁ γὰρ ἐκ δύο μερικῶν<note type="apparatus" n="2" target="#p70-1">ἡ] οὑ (sic) P</note>
+              <lb n="3" xml:id="p70-2"/>οὐ συλλογίζεται· καὶ ἢ οὐ τὸ προκείμενον, ἢ τὸ ἐν ἀρχῇ αἰτεῖται. εἰ γὰρ δεῖ<note type="apparatus" n="3" target="#p70-2">ἢ alt. scripsi: ἦι P</note>
+              <lb n="4" xml:id="p70-3"/>δεῖξαι τὴν μουσικὴν ἡδονὴν σπουδαίαν, 〈ἂν〉 οὕτως εἴπῃ ‘ἡ μουσικὴ ἡδονὴ [ἡ] ἡδονή<note type="apparatus" n="4" target="#p70-3">ἂν addidi ἡ alt. delevi</note>
+              <lb n="5" xml:id="p70-4"/>ἐστιν· ἡ ἡδονὴ σπουδαία· ἡ μουσικὴ ἄρα ἡδονὴ σπουδαία ἐστίν’, οὐ συλλογίζεται·
+              <lb n="6" xml:id="p70-5"/>δέδεικται γὰρ ὅτι ἐκ δύο μερικῶν οὐδὲν ἀναγκαῖον συνάγεται. ἔπειτα δέ, ὅταν λέγῃ
+              <lb n="7" xml:id="p70-6"/>‘ἡ ἡδονὴ σπουδαία ἐστίν’, εἰ μὲν πρὸς τὴν γεωμετρικὴν ἡδονὴν ἀποβλέψας φησίν, οὐ
+              <lb n="8" xml:id="p70-7"/>τὸ προκείμενον συνάγεται· εἰ δὲ πρὸς τὴν μουσικὴν ἡδονήν, τὸ ἐν ἀρχῇ αἰτήσεται.
+              <lb n="9" xml:id="p70-8"/>ἄμεινον δὲ μὴ τρία τμήματα ποιεῖν ἀλλὰ δύο· πάντως γὰρ οὐ συλλογίζεται· ἡ δὲ 〈οὐδέν,〉<note type="apparatus" n="9" target="#p70-8">τμήμα in fine versus P οὐδέν addidi</note>
+              <lb n="10" xml:id="p70-9"/>οὐδὲ τὸ προκείμενον· ἢ τὸ προκείμενον μέν, μετὰ δὲ τοῦ[το] τὸ ἐν ἀρχῇ αἰτεῖσθαι.<note type="apparatus" n="10" target="#p70-9">τοῦ scripsi: τοῦτο P</note>
+              <lb n="11" xml:id="p70-10"/>μὴ οὖν λεγέτωσαν οἱ γεωμέτραι ‘ἐπειδὴ τὸ Α τῷ Β ἴσον, τὸ δὲ Β τῷ Γ ἴσον, καὶ τὸ
+              <lb n="12" xml:id="p70-11"/>Α ἄρα τῷ Γ ἴσον’· ἀληθῆ γὰρ συλλογίζονται οὐ διὰ τὴν πλοκὴν ἀλλὰ διὰ τὴν ὕλην·<note type="apparatus" n="12" target="#p70-11">ἀλληθῆ P</note>
+              <lb n="13" xml:id="p70-12"/>διὸ καὶ οἱ Στωικοὶ ἀμεθόδως περαίνοντάς <milestone type="alt-edition" unit="folio" ed="cod. Parisinus gr. 2064" n="256v"/> φασιν αὐτούς· ἀλλὰ τὰς δύο μερικὰς
+              <lb n="14" xml:id="p70-13"/>μίαν μερικὴν ποιείτωσαν καὶ προστιθέτωσαν τὴν καθόλου· οἷον τὰ ΑΒ τῷ αὐτῷ ἴσα·
+              <lb n="15" xml:id="p70-14"/>πάντα τὰ τῷ αὐτῷ ἴσα καὶ ἀλλήλοις ἴσα· τὰ ΑΒ ἄρα ἴσα ἀλλήλοις. ἢ ὡς ἡ λέξις,<note type="apparatus" n="15" target="#p70-14">ἴσαι (post ἀλλ.) P</note>
+              <lb n="16" xml:id="p70-15"/>μὴ λεγέτωσαν ‘ἐπειδὴ αἵδε αἱ τῶν ἡμικυκλίων ἴσαι, ὧν αἵδε αἱ τοῦ τμήματος ἴσαι,
+              <lb n="17" xml:id="p70-16"/>λοιπαὶ ἄρα αἵδε αἱ πρὸς τῇ βάσει τοῦ ἰσοσκελοῦς τριγώνου ἴσαι’· οὕτω δὲ μᾶλλον·
+              <lb n="18" xml:id="p70-17"/>‘αἵδε αἱ τοῦ ἰσοσκελοῦς καταλείπονται ἀπὸ ἴσων ἴσων ἀφῃρημένων· πάντα τὰ καταλειπόμενα
+              <lb n="19" xml:id="p70-18"/>μετὰ ἀφαίρεσιν ἴσων ἀπὸ ἴσων ἴσα ἐστίν· αἵδε ἄρα τοῦ ἰσοσκελοῦς τριγώνου<note type="apparatus" n="19" target="#p70-18">ἀφαίρεσιν] ι alt. ex ει corr. P</note>
+              <lb n="20" xml:id="p70-19"/>ἴσαι εἰσίν’. μερικὸν δὲ τὸ τόδε τῷδε ἴσον οὐ διὰ τὸ δεικτικόν (ἐπὶ γὰρ τῶν καθόλου
+              <lb n="21" xml:id="p70-20"/>ποιοῦνται τὸν λόγον πανταχοῦ οἱ γεωμέτραι), ἀλλ’ ὅτι τὸ ἀπροσδιόριστον ἰσοδυναμεῖ<note type="apparatus" n="21" target="#p70-20">πανταχοῦ e versu antecedenti, ubi post ἴσον supra τὸν λόγον positum est, huc transposui οἱ scripsi: οἷον P</note>
+              <lb n="22" xml:id="p70-21"/>τῷ μερικῷ.
+              <lb n="23" xml:id="p70-22"/>Δεύτερον κοινὸν τῶν τριῶν σχημάτων. τὸ συμπέρασμα οὐ πάντως ἔοικε μιᾷ τῶν
+              <lb n="24" xml:id="p70-23"/>προτάσεων, οὐδὲ κατὰ ποσὸν οὐδὲ κατὰ ποιόν· κατὰ μὲν τὸ ποσόν, ἐπειδὴ ἐν τρίτῳ<note type="apparatus" n="24" target="#p70-23">οὔτε—οὐ f. 199 v P (= Pb)</note>
+              <lb n="25" xml:id="p70-24"/>σχήματι ἐξ ἀμφοτέρων καθόλου μερικὸν συνάγεται· κατὰ δὲ τὸ ποιόν, ἐπειδή, εἰ καὶ<note type="apparatus" n="25" target="#p70-24">καὶ Pb: om. P</note>
+              <lb n="26" xml:id="p70-25"/>κατὰ τὸ καταφατικὸν καὶ ἀποφατικὸν καὶ ὑπάρχον καὶ ἀναγκαῖον καὶ ἐνδεχόμενον ἢ
+              <lb n="27" xml:id="p70-26"/>ἀμφοτέραις ταῖς προτάσεσιν ἔοικεν ἢ μιᾷ πάντως, οὐ δήπου καὶ κατὰ τὸ ψεῦδος καὶ
+              <lb n="28" xml:id="p70-27"/>ἀληθές, ἅπερ καὶ αὐτὰ ποιά εἰσιν καὶ τρόποι· ἀληθὲς γὰρ καὶ ἐξ ἀμφοτέρων ψευδῶν<note type="apparatus" n="28" target="#p70-27">εἰσὶν om. Pb</note>
+              <lb n="29" xml:id="p70-28"/>συνάγεται.
+              <lb n="30" xml:id="p70-29"/>Ὅτι εἰπὼν ἐκ δύο ἀποφάσεων ἢ μερικῶν μὴ γίνεσθαι συλλογισμὸν μόνον τὸ δεύτερον
+              <lb n="31" xml:id="p70-30"/>ἐπεξεργάζεται. κείσθω γάρ, τουτέστιν προκείσθω εἰς ζήτησιν, εἰ ἡ μουσικὴ
+              <lb n="32" xml:id="p70-31"/>ἡδονὴ σπουδαία ἐστίν.
+              <lb n="33" xml:id="p70-32"/>ΑΓ, ΒΔ καλεῖ τὰς τῶν ἡμικυκλίων γωνίας, ΓΔ τὰς τοῦ τμήματος, ΕΖ τὰς τοῦ
+              <lb n="34" xml:id="p70-33"/>τριγώνου· καὶ τὰ στοιχεῖα γὰρ τῶν γωνιῶν τῶν ἡμικυκλίων διαιρεῖ εἰς τὰ στοιχεῖα
+              <lb n="35" xml:id="p70-34"/>τῶν γωνιῶν τοῦ τμήματος καὶ τοῦ τριγώνου· τὰς δὲ πλευρὰς τοῦ τριγώνου ΑΒ καλεῖ.
+              <lb n="36" xml:id="p70-35"/>τρεῖς εἰσι συλλογισμοί· αἱ ΑΓ, ΒΔ γωνίαι ἡμικυκλίων ἴσων εἰσὶν γωνίαι· πᾶσαι αἱ τῶν
+              <lb n="37" xml:id="p70-36"/>ἴσων ἡμικυκλίων <milestone type="alt-edition" unit="folio" ed="cod. Parisinus gr. 2064" n="257r"/> γωνίαι ἴσαι· αἱ ΑΓ, ΒΔ ἄρα γωνίαι ἴσαι. πάλιν αἱ ΓΔ τοῦ
+              <lb n="38" xml:id="p70-37"/>αὐτοῦ τμήματός εἰσιν γωνίαι· πᾶσαι αἱ τοῦ αὐτοῦ τμήματός εἰσι γωνίαι ἴσαι διὰ τὴν<note type="apparatus" n="38" target="#p70-37">πᾶσαι—γωνίαι in mrg. sup. repetit P</note>
+              <lb n="39" xml:id="p70-38"/>[ε] ἐφαρμογήν· [πάλιν] αἱ ΓΔ ἄρα γωνίαι ἴσαι. πάλιν αἱ ΕΖ τοῦ τριγώνου γωνίαι<note type="apparatus" n="39" target="#p70-38">εʹ delevi πάλιν prius ut e vs. 37 translatum delevi ΕΖ scripsi: ΑΒ P itemque p. 71,1</note>
+              <lb n="40" xml:id="p70-39"/>καταλείπονται μετὰ ἀφαίρεσιν ἴσων ἀπὸ ἴσων· πάντα τὰ καταλειπόμενα κατὰ ἀφαίρεσιν<note type="apparatus" n="40" target="#p70-39">an etiam alt. loco μετὰ? cf. vs. 19</note>
+            </p>
+            <pb n="71" facs="https://archive.org/download/commentariainari04akaduoft/page/n936.jpg"/>
+            <p>
+              <lb n="1" xml:id="p71-0"/>ἴσων ἀπὸ ἴσων ἴσα ἐστίν· καὶ αἱ ΕΖ ἄρα τοῦ τριγώνου γωνίαι ἴσαι εἰσίν· ὅπερ * * *<note type="apparatus" n="1" target="#p71-0">supple ἔδει δεῖξαι ἀντὶ et post</note>
+              <lb n="2" xml:id="p71-1"/>δὲ οὕτω λέγειν φασί τινες ‘ἐπειδὴ αἱ ΑΓ, ΒΔ ἴσαι, ὧν αἱ ΓΔ ἴσαι, λοιπαὶ ἄρα αἱ ΕΖ<note type="apparatus" n="2" target="#p71-1">δὲ adde τοῦ</note><note type="apparatus" n="2" target="#p71-1">ΒΔ scripsi: ΒΓ Ρ</note>
+              <lb n="3" xml:id="p71-2"/>γωνίαι τοῦ ἰσοσκελοῦς τριγώνου ἴσαι εἰσίν· διχῶς ἁμαρτάνοντες· καὶ γὰρ ἄμφω μερικαί,
+              <lb n="4" xml:id="p71-3"/>ἐπειδὴ ἀπροσδιόριστοι· καὶ ὅτι τὴν μείζονα παρῆκαν τὴν τὸ κῦρος ἔχουσαν ἐν τοῖς
+              <lb n="5" xml:id="p71-4"/>συλλογισμοῖς καὶ ἀξιώματος λόγον ἐπέχουσαν, τὴν δὲ ἐλάττονα διεῖλον εἰς δύο. καὶ ἐντεῦθεν
+              <lb n="6" xml:id="p71-5"/>τὸ ἐν ἀρχῇ αἰτοῦνται· ὃ γὰρ μὴ ἔδειξαν, οἴονται δεδειχέναι.
+            </p>
+          </div>
+          <div type="textpart" subtype="lemma" n="2">
             <milestone unit="bekker" n="41b30"/>
             
             <p>
@@ -3825,7 +3842,7 @@
               <lb n="11" xml:id="p71-10"/>τοῦ ἐξ ἀνάγκης οὐδενὶ καὶ κατὰ τοῦ ἐνδέχεται οὐδενί· ἀμφοτέραις οὖν ἔοικεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="2">
+          <div type="textpart" subtype="lemma" n="3">
             <milestone unit="bekker" n="41b31"/>
             
             <p>
@@ -3836,14 +3853,14 @@
               <lb n="16" xml:id="p71-15"/>τρόπου.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="3">
+          <div type="textpart" subtype="lemma" n="4">
             <milestone unit="bekker" n="41b33"/>
             
             <p>
               <lb n="17" xml:id="p71-16"/>Ὅτι δυνατὸν καλεῖ τὸν ἀτελῆ ὡς δυνάμει τέλειον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="4">
+          <div type="textpart" subtype="lemma" n="5">
             <milestone unit="bekker" n="41b36"/>
             
             <p>
@@ -3900,7 +3917,7 @@
               <lb n="24" xml:id="p72-23"/>Καὶ ὅτι πᾶσα ἀπόδειξις. πᾶσαν κατασκευὴν <milestone type="alt-edition" unit="folio" ed="cod. Parisinus gr. 2064" n="258v"/> ἀπόδειξιν ἐκάλεσεν.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="5">
+          <div type="textpart" subtype="lemma" n="6">
             <milestone unit="bekker" n="41b37"/>
             
             <p>
@@ -3908,23 +3925,21 @@
               <lb n="26" xml:id="p72-25"/>συνηγορίᾳ, ἢ τῷ ὑποκειμένῳ, ὡς ἐν τῇ δευτέρᾳ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="6">
+          <div type="textpart" subtype="lemma" n="7">
             <milestone unit="bekker" n="41b38"/>
             
             <p>
               <lb n="27" xml:id="p72-26"/>Οἷον τὸ Ε διά τε τῶν ΑΒ καὶ τῶν ΓΔ. τοῦτο παράδειγμα τῆς
               <lb n="28" xml:id="p72-27"/>δευτέρας συνηγορίας τῆς τὸ αὐτό, τὸ Ε τυχόν, συναγούσης δι’ ἄλλων καὶ ἄλλων ὅρων
               <lb n="29" xml:id="p72-28"/>τῷ ὑποκειμένῳ, οἷον τῶν ΑΒ καὶ ΓΔ· καὶ γὰρ τὰ ΑΒ τῶν ΓΔ τῷ ὑποκειμένῳ
+              <lb n="30" xml:id="p72-29"/>διαφέρει.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="7">
+          <div type="textpart" subtype="lemma" n="8">
             <milestone unit="bekker" n="41b39"/>
+            
             <p>
-              <lb n="30" xml:id="p72-29"/>διαφέρει
-            </p>
-            <milestone unit="bekker" n="41b39"/>
-            <ab type="head"><lb n="31" xml:id="p72-30"/>Ἢ διὰ τῶν ΑΒ καὶ ΒΓ καὶ ΑΓ. τοῦτο παράδειγμα τῆς πρώτης</ab>
-            <p>
+              <lb n="31" xml:id="p72-30"/>Ἢ διὰ τῶν ΑΒ καὶ ΒΓ καὶ ΑΓ. τοῦτο παράδειγμα τῆς πρώτης
               <lb n="32" xml:id="p72-31"/>ὅπου τὸ αὐτὸ συνάγεται, οἷον τὸ Ε, δι’ ἄλλων καὶ ἄλλων τῇ σχέσει μόνον·
               <lb n="33" xml:id="p72-32"/>διὸ καὶ ἕνα κοινὸν ὅρον ἔχουσι καὶ ἕνα διάφορον τὰ ΑΒ καὶ ΒΓ καὶ ΑΓ· καὶ γὰρ τὸ
               <lb n="34" xml:id="p72-33"/>δεύτερον πρῶτον γίνεται τῆς μείζονος ἀντιστραφείσης, τὸ δὲ τρίτον τῆς ἐλάττονος.
@@ -3933,7 +3948,7 @@
               <lb n="37" xml:id="p72-36"/>σχήματι τῷ ΑΓ ἡ μείζων ἔμεινε τοῦ ΑΒ, τὸ Α.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="8">
+          <div type="textpart" subtype="lemma" n="9">
             <milestone unit="bekker" n="41b40"/>
             
             <head><lb n="38" xml:id="p72-37"/>Τούτων δ’ ὄντων οὐχ εἷς ἀλλὰ πολλοί εἰσιν οἱ συλλογισμοί.</head>
@@ -3942,7 +3957,7 @@
               <lb n="40" xml:id="p72-39"/>πρόβλημα.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="9">
+          <div type="textpart" subtype="lemma" n="10">
             <milestone unit="bekker" n="42a1"/>
             
             <head><lb n="41" xml:id="p72-40"/>Ἢ πάλιν ὅταν ἑκάτερον. ἡ τρίτη συνηγορία ἡ καὶ πιθανωτέρα,</head>
@@ -3957,7 +3972,7 @@
             </note>
             </div>
           <pb n="73" facs="https://archive.org/download/commentariainari04akaduoft/page/n938.jpg"/>
-          <div type="textpart" subtype="lemma" n="10">
+          <div type="textpart" subtype="lemma" n="11">
             <milestone unit="bekker" n="42a3"/>
             
             <p>
@@ -3976,7 +3991,7 @@
               <lb n="13" xml:id="p73-12"/>τοῦ γεωμέτρου.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="11">
+          <div type="textpart" subtype="lemma" n="12">
             <milestone unit="bekker" n="42a6"/>
             
             <p>
@@ -4020,7 +4035,7 @@
               <lb n="4" xml:id="p74-3"/>αὐτὸν ταῖς παρεμβολαῖς.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="12">
+          <div type="textpart" subtype="lemma" n="13">
             <milestone unit="bekker" n="42a24"/>
             
             <p>
@@ -4034,7 +4049,7 @@
               <lb n="12" xml:id="p74-11"/>δὲ τοῦτο συνάγει μήτε ἄλλο συνάγον αὐτό.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="13">
+          <div type="textpart" subtype="lemma" n="14">
             <milestone unit="bekker" n="42a28"/>
             
             <p>
@@ -4045,7 +4060,7 @@
               <lb n="17" xml:id="p74-16"/>ἅπαξ.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="14">
+          <div type="textpart" subtype="lemma" n="15">
             <milestone unit="bekker" n="42a34"/>
             
             <p>
@@ -4053,7 +4068,7 @@
               <lb n="19" xml:id="p74-18"/>ἢ καλλωπισμοῦ χάριν τοῦ λόγου λαμβάνοιτο.<note type="apparatus" n="19" target="#p74-18">καλλωπισμοῦ P χάριν post 18 κρύψεως coll. P pr.</note>
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="15">
+          <div type="textpart" subtype="lemma" n="16">
             <milestone unit="bekker" n="42a35"/>
             
             <p>
@@ -4066,7 +4081,7 @@
               <lb n="26" xml:id="p74-25"/>γὰρ ἡ λέγουσα τὸ ζῷον ἔμψυχον.
             </p>
           </div>
-          <div type="textpart" subtype="lemma" n="16">
+          <div type="textpart" subtype="lemma" n="17">
             <milestone unit="bekker" n="42b1"/>
             
             <p>
