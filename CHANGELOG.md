@@ -5,6 +5,26 @@ Each file's `revisionDesc` records the changes to that file. Version numbers: th
 readings and numbers, the second for additions to the encoding or larger revisions of the divisions, the first for
 changes that affect how passages are cited.
 
+## 1.3.0 (2026-12-22)
+
+- Bekker numbers inside the text, CAG XXI.2 (the four commentaries on the *Rhetoric*). The edition prints them in square
+  brackets in the running text, and they had been part of the text. All 2,084 are now `milestone unit="bekker"`, with the
+  full number in `n` and the printed form in `rend`: Anonymus, *In Rhetorica* (`tlg4026.tlg001`) 1,761; the two fragments
+  (`tlg4026.tlg002`, `tlg4026.tlg003`) 24 and 12; Stephanus (`tlg9020.tlg001`) 287.
+  - Three misprints of the edition are given with the right number in `n`: `tlg4026.tlg001` p. 223 l. 3, printed
+    `[1404 a 2]` for `1414a2`, and p. 229 l. 28, `[1405 a 1]` for `1415a1`; `tlg9020.tlg001` p. 285 l. 11,
+    `[1371 a 21]` for `1373a21`.
+  - Six numbers damaged in the transcription are given as printed: `tlg4026.tlg001` p. 17 l. 12 `[1361a1]`, p. 60 l. 22
+    `[1369a5]`, p. 61 l. 15 `[1368b33]`, p. 61 l. 29 `[1369a2]`, p. 81 l. 20 `[1376a2]`, p. 122 l. 37 `[1392a4]`.
+- Anonymus, *In Rhetorica*, pp. 204–259: the second folio count of the right margin (`[f. 65r]` etc., 84 places), which
+  had been transcribed into the text, removed from it.
+- Three lemma quotations that had taken in a line of the commentary now end before it: Olympiodorus, *In Meteora*
+  (`tlg4019.tlg003`) p. 109 l. 21; Philoponus, *In De Generatione et Corruptione* (`tlg4015.tlg006`) p. 33 l. 24;
+  Philoponus, *In Physica* (`tlg4015.tlg009`) p. 347 l. 28. They were found in a check of all lemma quotations.
+- The lists of the numbers and of the folio marks are in `provenance/`.
+- Totals: 14,335 Bekker references (12,251 in 1.2.0). The divisions, their numbers, the lines, the pages and the
+  apparatus entries are unchanged.
+
 ## 1.2.0 (2026-12-16)
 
 - The divisions of 25 places in 15 files corrected on the page images. After version 1.1.0 we searched all 59 files

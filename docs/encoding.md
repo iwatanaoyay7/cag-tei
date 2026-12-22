@@ -66,6 +66,10 @@ records the details of its production; what is said here holds for all 59 files.
   before the lemma (normalised, e.g. `24a10`). A reference misprinted in the edition is kept and given with the
   right one, at the start of the lemma (`choice` cannot stand between divisions):
   `<quote type="lemma"><choice><sic><milestone unit="bekker" n="151a8"/></sic><corr><milestone unit="bekker" n="451a8"/></corr></choice>…`.
+  In the commentaries on the *Rhetoric* (CAG XXI.2), which have no lemma divisions, the edition prints Bekker numbers
+  in square brackets inside the running text; they are `<milestone unit="bekker" n="1361a5" rend="[a 5]"/>`, `n` the
+  full number and `rend` what the edition prints. Where the edition misprints the number, `n` has the right one. List:
+  `provenance/cag-21-2-bekker-marks-2026-12-01.tsv`.
 - Headings inside a div (sub-headings, closing formulas, labels of tables) are `ab type="head"`.
 - The divisions of 15 works (the "pilot" set) were made by hand; those of the other 44 automatically and reviewed
   (see each header).

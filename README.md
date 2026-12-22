@@ -1,6 +1,6 @@
 # CAG-TEI: the *Commentaria in Aristotelem Graeca* in TEI
 
-*Version 1.2.0 (2026-12-16). DOI of this version: [10.5281/zenodo.25279351](https://doi.org/10.5281/zenodo.25279351); DOI of the latest version: [10.5281/zenodo.24301130](https://doi.org/10.5281/zenodo.24301130).*
+*Version 1.3.0 (2026-12-22). DOI of the latest version: [10.5281/zenodo.24301130](https://doi.org/10.5281/zenodo.24301130).*
 
 A TEI P5 edition of the 59 commentaries of the *Commentaria in Aristotelem Graeca* (CAG I–XXIII, Berlin: Reimer
 1882–1909; 57 Greek, 2 Latin), transcribed from page images and encoded with:
@@ -20,7 +20,7 @@ All files validate against the TEI `tei_all` schema (P5 version 4.12.0).
 | Printed pages | 14,392 |
 | Lines | 474,795 (474,747 with the printed line number) |
 | Apparatus entries | 217,044 |
-| Lemmata with Bekker reference | 12,251 |
+| Bekker references | 14,335 (12,251 in the lemmatic commentaries; 2,084 printed inside the text of the commentaries on the *Rhetoric*) |
 | Older-edition references | 71,482 |
 | Licence | CC BY 4.0 (transcription and encoding); the printed edition is in the public domain |
 

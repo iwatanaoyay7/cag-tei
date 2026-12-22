@@ -38,6 +38,7 @@
       </editorialDecl>
     </encodingDesc>
     <revisionDesc>
+      <change when="2026-12-01" who="Humanitext Project" type="encoding">The Bekker numbers that the edition prints in square brackets inside the running text (12) are encoded as milestone[@unit="bekker"]: @n is the full number, @rend what the edition prints. No word of the text changed. List: provenance/cag-21-2-bekker-marks-2026-12-01.tsv.</change>
       <change when="2026-09-15" who="#NI">OCR of the page images in text mode (gemini-3-flash-preview; gemini-3.7-flash where it failed); body lines aligned to the physical lines of the page image; physical lines left without an OCR line read again (31 lines recovered in the corpus).</change>
       <change when="2026-09-24" who="#NI">Line numbers anchored on the printed marginal numerals; 75 doubtful pages of the corpus checked by eye.</change>
       <change when="2026-09-25" who="#NI">Automatic division into chapters, sections and lemmata; 459 uncertain boundaries of the corpus reviewed (273 removed, 119 added).</change>
@@ -74,13 +75,13 @@
                 <lb n="4" xml:id="p330-4"/>καὶ ἔβλαψαν. εἰσὶ δὲ οἱ τρόποι οἵδε· τὸ εἰς ἄτοπον ἀπάγειν, τὸ τὰ ὁμολογούμενα
                 <lb n="5" xml:id="p330-5"/>ἐρωτᾶν, καὶ τὸ ἐρωτᾶν τότε, ὅταν μέλλῃς εἰς τοὐναντίον περιτρέπειν,<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="5"/>
                 <lb n="6" xml:id="p330-6"/>καὶ τὸ ἀληθέσι ψευδῆ συμπλέκοντα πυνθάνεσθαι.<note type="apparatus" n="6" target="#p330-6">ψευδῆ P: ψεύδη s</note>
-                <lb n="7" xml:id="p330-7"/>[1419 a 1] Εἰς μὲν οὖν τὸ ἄτοπον ἐμβάλλεις τὸν ἀντίδικον ἐρωτήσας<note type="apparatus" n="7" target="#p330-7">ἐμβάλλεις P: ἐμβαλεῖς s</note>
+                <lb n="7" xml:id="p330-7"/><milestone unit="bekker" n="1419a1" rend="[1419 a 1]"/> Εἰς μὲν οὖν τὸ ἄτοπον ἐμβάλλεις τὸν ἀντίδικον ἐρωτήσας<note type="apparatus" n="7" target="#p330-7">ἐμβάλλεις P: ἐμβαλεῖς s</note>
                 <lb n="8" xml:id="p330-8"/>οὕτως, ὡς Περικλῆς Λάμπωνα ἤρετο ‘τί ταῦτά ἐστιν’ ‘τὰ δρώμενα<note type="apparatus" n="8" target="#p330-8">ἐπήρετο Arist.</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="10"/>
                 <lb n="9" xml:id="p330-9"/>ἐν τοῖς μυστηρίοις;’ εἰπόντος δὲ τοῦ Λάμπωνος ὡς ‘οὐχ οἷόν τε ταῦτα<note type="apparatus" n="9" target="#p330-9">ταῦτα P: ταυτὶ s</note>
                 <lb n="10" xml:id="p330-10"/>τοῖς ἀμυήτοις ἐξαγγέλλειν’, ἀνήρετο ὁ Περικλῆς, εἰ αὐτὸς οἶδεν· † οὐ<note type="apparatus" n="10" target="#p330-10">ἤρετο Arist. οὐ om. Arist. (φάσκοντος δὲ), del. Schneidewin s</note>
                 <lb n="11" xml:id="p330-11"/>συμφήσαντος δὲ τοῦ Λάμπωνος ἐν τοῖς ‘οὐχ οἷόν τε ταυτὶ τοῖς ἀμυήτοις<note type="apparatus" n="11" target="#p330-11">ἐν— ἐξαγγέλλειν praeter necessitatem del. Schneidewin, qui notam marginalem (ἐν ἐνίοις οὐχ οἷόν κτλ.) irrepsisse putat, et Spengel, qui verba falso repetita esse dicit</note>
                 <lb n="12" xml:id="p330-12"/>ἐξαγγέλλειν’, ‘καὶ πῶς’ εἶπεν ‘ἀτέλεστος ὤν;’
-                <lb n="13" xml:id="p330-13"/>[a 5] Ὁμολογούμενα δὲ ἐρωτήσεις, εἰ τὰ ἐξ ἀνάγκης δοθησόμενα<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
+                <lb n="13" xml:id="p330-13"/><milestone unit="bekker" n="1419a5" rend="[a 5]"/> Ὁμολογούμενα δὲ ἐρωτήσεις, εἰ τὰ ἐξ ἀνάγκης δοθησόμενα<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
                 <lb n="14" xml:id="p330-14"/>ὑπὸ τῶν ἀντιδίκων πυνθάνοιο, καὶ ὧν ῥηθέντων ἐπὶ τὸ συμπέρασμα εὐθὺς<note type="apparatus" n="14" target="#p330-14">καὶ del. Finckh</note>
                 <lb n="15" xml:id="p330-15"/>† οὐ χωρήσεις, τὰ ὁμολογούμενα εὐθὺς παραλιπών, ὡς Πλάτων ἐν τῇ<note type="apparatus" n="15" target="#p330-15">οὐ del. Schneidewin s (cf. Arist.) εὐθὺς del. Schneidewin s; fort. iungenda sunt ὁμολογούμενα εὐθὺς, ut infra p. 331,2. 3 τὸ αὐτόθεν ὁμολογούμενον Πλάτων ἐν τῇ Σωκράτους ἀπολογίᾳ] p. 27 C</note>
                 <lb n="16" xml:id="p330-16"/>Σωκράτους ἀπολογίᾳ· λεγόντων γὰρ τῶν κατηγόρων, ὡς Σωκράτης θεοὺς<note type="apparatus" n="16" target="#p330-16">λεγόντων, λε margine abscisso perierunt, P θεοὺς Arist. s: θεὰς, ut mihi videtur, P</note>
@@ -91,7 +92,7 @@
                 <lb n="1" xml:id="p331-0"/>εἰ μὴ θεοὺς ἢ θεῶν παῖδας ἡγοῦνται αὐτούς· ὡς δὲ συνέφησαν, ‘ἔστι δέ,
                 <lb n="2" xml:id="p331-1"/>ὅστις θεοὺς οὐ νομίζει θεῶν παῖδας νομίζων;’ παρέλιπε γὰρ τὸ αὐτόθεν<note type="apparatus" n="2" target="#p331-1">αὐτὸ P</note><milestone type="alt-edition" unit="page" ed="Spengel 1867" n="148"/>
                 <lb n="3" xml:id="p331-2"/>ὁμολογούμενον, ὅτι ὁ δαιμόνια νομίζων θεοὺς νομίζει.
-                <lb n="4" xml:id="p331-3"/>[a 12] Εἰς τὸ ἐναντίον δὲ περιστήσεις, ὡς Λυσίας ἐν τῷ Ἐρατοσθένους·<note type="apparatus" n="4" target="#p331-3">Λυσίας ἐν τῷ Ἐρατοσθένους] 25—26 κατ’ post τῷ add. Séguier</note>
+                <lb n="4" xml:id="p331-3"/><milestone unit="bekker" n="1419a12" rend="[a 12]"/> Εἰς τὸ ἐναντίον δὲ περιστήσεις, ὡς Λυσίας ἐν τῷ Ἐρατοσθένους·<note type="apparatus" n="4" target="#p331-3">Λυσίας ἐν τῷ Ἐρατοσθένους] 25—26 κατ’ post τῷ add. Séguier</note>
                 <lb n="5" xml:id="p331-4"/>ἐπειδὴ γὰρ ὡμολόγει μὲν ἀπάγειν τὸν ἀδελφὸν αὐτοῦ Πολέμαρχον<note type="apparatus" n="5" target="#p331-4">ἀπάγειν P (cf. infra v.</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="5"/>
                 <lb n="6" xml:id="p331-5"/>διὰ τὸ προστάξαι τοὺς τριάκοντα, ὧν εἷς ἦν καὶ αὐτός, ἐρωτηθεὶς δέ, εἰ
                 <lb n="7" xml:id="p331-6"/>παρῆν καὶ αὐτὸς προτεθείσης περὶ αὐτοῦ βουλῆς καὶ εἰ ἀντέλεγεν ἢ ἐπῄνει
@@ -99,15 +100,15 @@
                 <lb n="9" xml:id="p331-8"/>ἄλλοις, προσηρώτησεν, εἰ ἄδικα πάσχειν ἡγεῖτο αὑτόν, καὶ συγχωρήσαντος<note type="apparatus" n="9" target="#p331-8">προσηρώτησεν P: προσηρώτα s αὐτόν s (ἡμᾶς Lysias): αὐτόθεν P</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="10"/>
                 <lb n="10" xml:id="p331-9"/>ἐπήγαγεν “εἶτα, ὦ σχετλιώτατε πάντων, ἀντέλεγες μέν, ἵνα σώσειας, συνελάμβανες<note type="apparatus" n="10" target="#p331-9">μὲν Lysias s: ἐν non cognovi in P</note>
                 <lb n="11" xml:id="p331-10"/>δέ, ἵνα ἀποκτείνῃς;”<note type="apparatus" n="11" target="#p331-10">ἀποκτείνῃς P et ο Lysiae cod. Palat.: ἀποκτείνοις s</note>
-                <lb n="12" xml:id="p331-11"/>[a 13] Τελευταῖος δὲ τοῦ ἐρωτᾶν καιρός, ὅταν μὴ ἐγχωρῇ λῦσαι τὴν<note type="apparatus" n="12" target="#p331-11">ἐρωτᾶν Schneidewin s: ἔρωτ P</note><note type="apparatus" n="12-13" target="#p331-11 #p331-12">τὴν ἐ| finis versus |, tum cr. VI litt. evan., tum σοφιστικῶς P: τὴν ἐρώτησιν, ἀλλ’ ἢ σοφιστικῶς Schneidewin ex Aristotele, s: εἰ μὴ pro ἀλλ’ ἢ add. Séguier (ὅταν μὴ ἐνῇ ἀλλ’ ἢ σοφιστικῶς ἀποκρινάμενον λῦσαι Arist.)</note>
+                <lb n="12" xml:id="p331-11"/><milestone unit="bekker" n="1419a13" rend="[a 13]"/> Τελευταῖος δὲ τοῦ ἐρωτᾶν καιρός, ὅταν μὴ ἐγχωρῇ λῦσαι τὴν<note type="apparatus" n="12" target="#p331-11">ἐρωτᾶν Schneidewin s: ἔρωτ P</note><note type="apparatus" n="12-13" target="#p331-11 #p331-12">τὴν ἐ| finis versus |, tum cr. VI litt. evan., tum σοφιστικῶς P: τὴν ἐρώτησιν, ἀλλ’ ἢ σοφιστικῶς Schneidewin ex Aristotele, s: εἰ μὴ pro ἀλλ’ ἢ add. Séguier (ὅταν μὴ ἐνῇ ἀλλ’ ἢ σοφιστικῶς ἀποκρινάμενον λῦσαι Arist.)</note>
                 <lb n="13" xml:id="p331-12"/>ἐρώτησιν † σοφιστικῶς ἀποκρινόμενον· οἷον ‘τὰ μὲν ἔστι, τὰ δὲ οὔ’ ἢ ‘πῇ<note type="apparatus" n="13" target="#p331-12">ἀποκρινόμενον P: ἀποκρινάμενον s Arist. δὲ P: δ’ s</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
                 <lb n="14" xml:id="p331-13"/>μὲν ἀληθὲς τὸ λεγόμενον, πῇ δὲ ψεῦδός ἐστι’· πρὸς γὰρ τοὺς οὕτως ἀποκριναμένους<note type="apparatus" n="14" target="#p331-13">οὕτως P: οὕτω s</note>
                 <lb n="15" xml:id="p331-14"/>οἱ ἀκροώμενοι θορυβοῦσιν ὡς ἀποροῦντας καὶ οὐκ ἔχοντας
                 <lb n="16" xml:id="p331-15"/>ἀντειπεῖν.
-                <lb n="17" xml:id="p331-16"/>[a 16] Δεῖ δὲ παρὰ ταῦτα μηδένα ἄλλον τρόπον ἐρωτήσεων τῶν<note type="apparatus" n="17" target="#p331-16">δεῖ, εῖ man. post. in charta agglutinata, P</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
+                <lb n="17" xml:id="p331-16"/><milestone unit="bekker" n="1419a16" rend="[a 16]"/> Δεῖ δὲ παρὰ ταῦτα μηδένα ἄλλον τρόπον ἐρωτήσεων τῶν<note type="apparatus" n="17" target="#p331-16">δεῖ, εῖ man. post. in charta agglutinata, P</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
                 <lb n="18" xml:id="p331-17"/>πρὸς τὸν ἀντίδικον ἐπινοεῖν· ἐνστάντος γὰρ τοῦ ἐρωτωμένου πρὸς ὁτιοῦν,<note type="apparatus" n="18" target="#p331-17">ἐρωτωμένου (ου man. post.) πρὸς (π cognoscitur et pars litterae ρ) P πρὸς ὁτιοῦν del. Bake</note>
                 <lb n="19" xml:id="p331-18"/>οὐ πρὸς ὁτιοῦν ἡττῆσθαι δόξει.<note type="apparatus" n="19" target="#p331-18">οὐ πρὸς ὁτιοῦν del. s si enim institerit, obtinere videtur Arist. Tr.: ἐὰν γὰρ ἐνστῇ, κεκρατῆσθαι δοκεῖ Arist. cet.</note>
-                <lb n="20" xml:id="p331-19"/>[a 19] Δεῖ δὲ † ὁμοίως ἐρωτᾶν μηδὲ διὰ πολλῶν ἐρωτημάτων περαιοῦσθαι<note type="apparatus" n="20" target="#p331-19">ὁμοίως Ps: συντόμως Schneidewin: συντόνως Bake ἐρωτημάτων Finckh: ῥημάτων Ps περαίνεσθαι Finckh cf. p. 332,17 ἐρωτήσεων συμπεραίνει</note>
+                <lb n="20" xml:id="p331-19"/><milestone unit="bekker" n="1419a19" rend="[a 19]"/> Δεῖ δὲ † ὁμοίως ἐρωτᾶν μηδὲ διὰ πολλῶν ἐρωτημάτων περαιοῦσθαι<note type="apparatus" n="20" target="#p331-19">ὁμοίως Ps: συντόμως Schneidewin: συντόνως Bake ἐρωτημάτων Finckh: ῥημάτων Ps περαίνεσθαι Finckh cf. p. 332,17 ἐρωτήσεων συμπεραίνει</note>
                 <lb n="21" xml:id="p331-20"/>τὰ ἐνθυμήματα· ἀσθενὴς γὰρ ὁ ἀκροατής.<note type="apparatus" n="21" target="#p331-20">ἐνθυμήματα scripsi ex Aristotele (infra p. 332,17 τὸν συλλογισμόν): ἐν, tum cr. IV (plures utique quam tres) litterae evanuerunt, | finis versus |ματα P manu priore, manu posteriore in lacuna scripta sunt οήμα (legitur igitur ἐνοήμα|ματα): ἐννοήματα s</note>
                 <lb n="22" xml:id="p331-21"/>Φεύγοντος τοῦ ἐρωτωμένου τὴν ἀπόκρισιν καὶ ἀνάγκαζε αὐτὸν<note type="apparatus" n="22" target="#p331-21">ἐρωτωμένου Schneidewin s: ἐρωτουμένου P καὶ certo legitur in P: om. s: μὴ Finckh ἀνάγκαζε Finckh: ἀναγκάζει Ps</note>
                 <lb n="23" xml:id="p331-22"/>ἀποκρίνεσθαι· οἵ τε γὰρ φεύγοντες τὰς ἀποκρίσεις ἐγνωκέναι δοκοῦσι<note type="apparatus" n="23" target="#p331-22">τε γὰρ man. post. P ἐγνωκέναι Ps: ἀπεγνωκέναι Bake</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="25"/>
@@ -144,7 +145,7 @@
           <head><lb n="20" xml:id="p332-19"/>ΠΕΡΙ ΑΠΟΚΡΙΣΕΩΣ.</head>
           <div type="textpart" subtype="section" n="1">
             <p>
-              <lb n="21" xml:id="p332-20"/>[1419 a 19] Τρόποι δὲ αὐτῶν ἢ διώσασθαι τὰς ἀποκρίσεις τέλεον ἢ<note type="apparatus" n="21" target="#p332-20">δὲ P: δ’ s: τέτταρες Schneidewin διωσόμεθα Schneidewin (cf. p. 333,6)</note>
+              <lb n="21" xml:id="p332-20"/><milestone unit="bekker" n="1419a19" rend="[1419 a 19]"/> Τρόποι δὲ αὐτῶν ἢ διώσασθαι τὰς ἀποκρίσεις τέλεον ἢ<note type="apparatus" n="21" target="#p332-20">δὲ P: δ’ s: τέτταρες Schneidewin διωσόμεθα Schneidewin (cf. p. 333,6)</note>
               <lb n="22" xml:id="p332-21"/>φθάσαντες αὐτοὺς ἐρωτήσομεν· εἰ ἄρα δὲ ἀποκρίνα<milestone type="alt-edition" unit="page" ed="Spengel 1867" n="150"/>σθαι δεῖ, τὴν αἰτίαν<note type="apparatus" n="22" target="#p332-21">“scrib. εἰ δ’ ἄρα” s δεῖ man. post. P</note><note type="apparatus" n="22" target="#p332-21">sq. cf. Arist. ἀποκρίνασθαι δὲ δεῖ πρὸς μὲν τὰ ἀμφίβολα διαιροῦντα λόγῳ καὶ μὴ συντόμως, πρὸς δὲ τὰ δοκοῦντα ἐναντία τὴν λύσιν φέροντα εὐθὺς τῇ ἀποκρίσει, πρὶν ἐπερωτῆσαί τὸ ἐπιὸν ἢ συλλογίσασθαι</note>
             </p>
             <pb n="333" facs="https://archive.org/download/commentariaina21pt12akaduoft/page/n670.jpg"/>
@@ -160,22 +161,22 @@
               <lb n="9" xml:id="p333-8"/>ἐρωτῶμεν αὐτούς’, ἃ ῥᾴδιά ἐστιν ἀποκρίνασθαι, οἷον ἐπειδὰν ἐρωτᾷ με,<note type="apparatus" n="9" target="#p333-8">ἐρωτῶμεν P: ἐρωτήσομεν Schneidewin s (cf. p. 332, 22)</note>
               <lb n="10" xml:id="p333-9"/>τί 〈ἂν〉 ἐποίησα· ‘οὐκ ἂν τόδε, ἀλλὰ τόδε’, οἷον ‘οὐκ ἂν ἐσυκοφάντουν<note type="apparatus" n="10" target="#p333-9">ἂν add. s (cf. Gregor. Cor. VII 1204, 6 Walz. τί ἂν ἐποίησας) οὐκ ἂν (ante τόδε) P: “fort. οὐ” s οὐκ ἂν ἐσυκοφάντουν s Bake ex Gregor.: ἐσυκοφάντουν οὐκ ἂν P</note>
               <lb n="11" xml:id="p333-10"/>τοὺς φίλους, ἀλλ’ εἰργαζόμην’.<note type="apparatus" n="11" target="#p333-10">εἰργαζόμην, ρ man. post., P</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
-              <lb n="12" xml:id="p333-11"/>[a 25] Ἐὰν δὲ ἀναγκαῖον ᾖ πάντως ἀποκρίνασθαι, αἰτίαν τινὰ χρὴ
+              <lb n="12" xml:id="p333-11"/><milestone unit="bekker" n="1419a25" rend="[a 25]"/> Ἐὰν δὲ ἀναγκαῖον ᾖ πάντως ἀποκρίνασθαι, αἰτίαν τινὰ χρὴ
               <lb n="13" xml:id="p333-12"/>προστιθέναι τῇ ἀποκρίσει, οἷον ὡς Ὑπερίδης ἐρωτηθεὶς ὑπὸ Ἀριστογείτονος,<note type="apparatus" n="13" target="#p333-12">αἰτίαν τινα P</note><note type="apparatus" n="13" target="#p333-12">ὑπερι, evan. ceterae litt., ἐρωτηθεὶς P Hyperid. fr. 32 Sauppe</note>
               <lb n="14" xml:id="p333-13"/>εἰ ἔγραψε τοὺς δούλους ἐλευθέρους εἶναι, ἔφη, ἵνα μὴ οἱ ἐλεύθεροι δουλεύωσι.<note type="apparatus" n="14" target="#p333-13">ἔγραφε P: γέγραφε Bake: ἔγραψε Greg. Cor. VII 1204, 9 Walz.</note><note type="apparatus" n="14-15" target="#p333-13 #p333-14">δουλεύωσιν s</note>
               <lb n="15" xml:id="p333-14"/>
-              <lb n="16" xml:id="p333-15"/>[a 20] Τά γε μὴν ἀμφίβολα οἷον τὸ ‘πῇ μὲν ἔπραξα, πῇ δὲ οὔ’<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
+              <lb n="16" xml:id="p333-15"/><milestone unit="bekker" n="1419a20" rend="[a 20]"/> Τά γε μὴν ἀμφίβολα οἷον τὸ ‘πῇ μὲν ἔπραξα, πῇ δὲ οὔ’<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
               <lb n="17" xml:id="p333-16"/>ἐξαπλοῦν τῷ λόγῳ καὶ τὰς αἰτίας προστιθέναι, οἷον ‘τόδε μὲν ἔπραξα διὰ<note type="apparatus" n="17" target="#p333-16">ἐξαπλοῦν δεῖ Séguier</note>
               <lb n="18" xml:id="p333-17"/>τόδε’, καὶ ὅλως τὰς βραχυλογίας καὶ συντομίας παρέχεσθαι ἐπὶ ταῖς ἀποκρίσεσι,
               <lb n="19" xml:id="p333-18"/>† τὰ δὲ προσδιορισμοῦ φευκτέον. <milestone type="alt-edition" unit="page" ed="Spengel 1867" n="151"/><note type="apparatus" n="19" target="#p333-18">τοὺς δὲ προσδιορισμοὺς Finckh: fort. τὰ δὲ προσδιορισμοῦ 〈δεόμενα〉</note>
-              <lb n="20" xml:id="p333-19"/>[a 21] Εἰ δὲ εἰς ἐναντίον ἡ ἐρώτησις ἀπάγει, τὴν λύσιν φέρειν χρὴ ἤτοι<note type="apparatus" n="20" target="#p333-19">εἰς | fin. vers. | ἐναντίον (in margine certe nil scriptum erat) P: εἰς τοὐναντίον s</note>
+              <lb n="20" xml:id="p333-19"/><milestone unit="bekker" n="1419a21" rend="[a 21]"/> Εἰ δὲ εἰς ἐναντίον ἡ ἐρώτησις ἀπάγει, τὴν λύσιν φέρειν χρὴ ἤτοι<note type="apparatus" n="20" target="#p333-19">εἰς | fin. vers. | ἐναντίον (in margine certe nil scriptum erat) P: εἰς τοὐναντίον s</note>
               <lb n="21" xml:id="p333-20"/>πρὸ τοῦ ἐπιόντος ἐρωτήματος ἢ ἁπλῶς πρὸ τοῦ συμπερανθῆναι τὸν συλλογισμὸν
               <lb n="22" xml:id="p333-21"/>τῷ ἐρωτῶντι· σχεδὸν γὰρ οὐκ ἄδηλον εὐθὺς ἐρωτῶντος, ὅτι βούλεται
               <lb n="23" xml:id="p333-22"/>ὁ λόγος· ὥστε φθάσαντα τὴν αἰτίαν ἐπενεγκεῖν, ἢ ἀφαιρήσει τὸν τόπον.<note type="apparatus" n="23" target="#p333-22">fort. ἀναιρήσει τὸ ἄτοπον</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="5"/>
-              <lb n="24" xml:id="p333-23"/>[a 25] Ἔστι δὲ καὶ τῷ συμπεράσματι ὡς ἐρωτήματι χρῆσθαι μὴ
+              <lb n="24" xml:id="p333-23"/><milestone unit="bekker" n="1419a25" rend="[a 25]"/> Ἔστι δὲ καὶ τῷ συμπεράσματι ὡς ἐρωτήματι χρῆσθαι μὴ
               <lb n="25" xml:id="p333-24"/>προσποιούμενον, ὅτι ὁ ἐρωτῶν συμπέρασμα ἐπήγαγεν, ἀλλ’ ὡς πρὸς τὰς<note type="apparatus" n="25" target="#p333-24">προσποιούμενον, οσ absciss., P</note>
               <lb n="26" xml:id="p333-25"/>ἄλλας προτάσεις ἀποκρίνασθαι καὶ πρὸς τὸ συμπέρασμα ὡς ἐρωτῶντος.<note type="apparatus" n="26-27" target="#p333-25 #p333-26">ἐρωτῶντος· ἔτι ἀπομνημονεύουσι P: ἐρωτῶντος ἔτι, * ἀπομνημονεύουσι s (“suppleas οἷον” s)</note>
-              <lb n="27" xml:id="p333-26"/>[a 31] Ἔτι ἀπομνημονεύουσι περὶ τοῦ τῆς ἐφορείας εὐθυνομένου<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="10"/>
+              <lb n="27" xml:id="p333-26"/><milestone unit="bekker" n="1419a31" rend="[a 31]"/> Ἔτι ἀπομνημονεύουσι περὶ τοῦ τῆς ἐφορείας εὐθυνομένου<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="10"/>
               <lb n="28" xml:id="p333-27"/>Λάκωνος· ἑαλωκότων ἔτι τῶν συναρχόντων ἐρωτηθείς, εἰ δοκήσει † δικαίως<note type="apparatus" n="28" target="#p333-27">“fort. Λάκωνος ὃς” s ἔτι P: ἤδη Schneidewin: del. s δοκήσει P: del. Schneidewin s: δοκήσει ὅτι Séguier (cf. Arist. εἰ δοκοῦσιν αὐτῷ δικαίως ἀπολωλέναι ἅτεροι)</note>
             </p>
             <pb n="334" facs="https://archive.org/download/commentariaina21pt12akaduoft/page/n671.jpg"/>

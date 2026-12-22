@@ -37,6 +37,7 @@
       </editorialDecl>
     </encodingDesc>
     <revisionDesc>
+      <change when="2026-12-01" who="Humanitext Project" type="encoding">The Bekker numbers that the edition prints in square brackets inside the running text (24) are encoded as milestone[@unit="bekker"]: @n is the full number, @rend what the edition prints. No word of the text changed. List: provenance/cag-21-2-bekker-marks-2026-12-01.tsv.</change>
       <change when="2026-09-15" who="#NI">OCR of the page images in text mode (gemini-3-flash-preview; gemini-3.7-flash where it failed); body lines aligned to the physical lines of the page image; physical lines left without an OCR line read again (31 lines recovered in the corpus).</change>
       <change when="2026-09-24" who="#NI">Line numbers anchored on the printed marginal numerals; 75 doubtful pages of the corpus checked by eye.</change>
       <change when="2026-09-25" who="#NI">Automatic division into chapters, sections and lemmata; 459 uncertain boundaries of the corpus reviewed (273 removed, 119 added).</change>
@@ -70,7 +71,7 @@
           </div>
           <div type="textpart" subtype="section" n="15">
             <p>
-              <lb n="1" xml:id="p323-3"/>15. [1416a 28] Ὁ Εὐριπίδης τὸν Ὑγιαίνοντα ἠνάγκασε δοῦναι ἀντίδοσιν.
+              <lb n="1" xml:id="p323-3"/>15. <milestone unit="bekker" n="1416a28" rend="[1416a 28]"/> Ὁ Εὐριπίδης τὸν Ὑγιαίνοντα ἠνάγκασε δοῦναι ἀντίδοσιν.
               <lb n="2" xml:id="p323-4"/>ἡ δὲ ἀντίδοσις λειτούργημα ἦν ὑπὲρ τῆς πόλεως εἰς τριηραρχίας,
               <lb n="3" xml:id="p323-5"/>εἰς σιτίσεις, εἰς ἐκστρατείας, εἰς πλωίμους, ἵνα ἀνθ’ ἑαυτοῦ δώσει τις
               <lb n="4" xml:id="p323-6"/>τόσους ἢ τόσους. διὰ τοῦτο τοίνυν κατηγόρησε τοῦ Εὐριπίδου οὗτος ὁ<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="5"/>
@@ -95,7 +96,7 @@
           </div>
           <div type="textpart" subtype="section" n="16">
             <p>
-              <lb n="22" xml:id="p323-24"/>16. [1417 a 6] Φησὶν Ἡρόδοτος περὶ Αἰγυπτίων ἐν τῷ λόγῳ τῆς<note type="apparatus" n="22" target="#p323-24">Ἡρόδοτος] II 30 21*</note>
+              <lb n="22" xml:id="p323-24"/>16. <milestone unit="bekker" n="1417a6" rend="[1417 a 6]"/> Φησὶν Ἡρόδοτος περὶ Αἰγυπτίων ἐν τῷ λόγῳ τῆς<note type="apparatus" n="22" target="#p323-24">Ἡρόδοτος] II 30 21*</note>
               <lb n="23" xml:id="p323-25"/>μούσης Εὐτέρπης, ὅτι τὸν Ψαμμήτιχον ἀπεδίδρασκον τὸν βασιλέα αὐτῶν
               <lb n="24" xml:id="p323-26"/>τινὲς Αἰγύπτιοι· οὗτοι δὲ καὶ παρ’ αὐτοῦ <milestone type="alt-edition" unit="page" ed="Spengel 1867" n="156"/> πάλιν ἐκαλοῦντο ἀναμνήσαντος
             </p>
@@ -106,7 +107,7 @@
             <p>
               <lb n="1" xml:id="p324-0"/>αὐτοὺς παίδων καὶ γυναικῶν· τῶν δέ τινα λέγεται δείξαντα τὸ αἰδοῖον
               <lb n="2" xml:id="p324-1"/>εἰπεῖν, ἔνθα ἂν τοῦτο ᾖ, ἔσεσθαι αὐτοῖς καὶ γυναῖκας καὶ τέκνα.<note type="apparatus" n="2" target="#p324-1">ἔσεσθαι scripsi ex Herodoto: ἔσται V: ἔσται s καὶ τέκνα καὶ γυναῖκας Herod.</note>
-              <lb n="3" xml:id="p324-2"/>[1417 a 12] Ὅσα μὴ πραττόμενα ἢ οἶκτον ἢ. ἐὰν γὰρ πράξῃς<note type="apparatus" n="3" target="#p324-2">ἢ οἶκτον ἢ δείνωσιν φέρει Arist.</note>
+              <lb n="3" xml:id="p324-2"/><milestone unit="bekker" n="1417a12" rend="[1417 a 12]"/> Ὅσα μὴ πραττόμενα ἢ οἶκτον ἢ. ἐὰν γὰρ πράξῃς<note type="apparatus" n="3" target="#p324-2">ἢ οἶκτον ἢ δείνωσιν φέρει Arist.</note>
               <lb n="4" xml:id="p324-3"/>τινὰ εἰς οἶκτον κινοῦντα τοὺς δικαστάς, πάντως ἐκεῖνα κακά εἰσιν, οἷον εἰ<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="5"/>
               <lb n="5" xml:id="p324-4"/>πέπρακταί σοι φόνος ἤ τι ἕτερον τῶν ἀπειρημένων, τότε οἰκτίζονται ἐπὶ
               <lb n="6" xml:id="p324-5"/>σοὶ οἱ ἀκροαταί. σίγα οὖν περὶ τῶν τοιούτων. ἀλλὰ καὶ περὶ τῶν, ὅσα
@@ -115,7 +116,7 @@
               <lb n="9" xml:id="p324-8"/>πράγματα μεταχειρίσασθαι καὶ τοιῶσδε καὶ τοιῶσδε· οἷος ἦν τὰ πολλὰ ὁ
               <lb n="10" xml:id="p324-9"/>Ὀδυσσεύς, περὶ οὗ Κύκλωψ εἶπε πρὸς τοὺς Κύκλωπας ‘Οὔτις με βιάζεται<note type="apparatus" n="10" target="#p324-9">Οὖτις κτλ.] Hom. ι 408 βιάζεται Vs: κτείνει Hom. ἠδὲ Vs: οὐδὲ Hom.</note>
               <lb n="11" xml:id="p324-10"/>δόλῳ ἠδὲ βίηφι’ καὶ εὐθὺς ἀκούσαντες ἐκεῖνοι ἀπηλλάγησαν.<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
-              <lb n="12" xml:id="p324-11"/>[1417 a 13] Ἡ Ἀλκίνου παραδιήγησις. μέμνηται τούτου ὁ Πλάτων<note type="apparatus" n="12" target="#p324-11">Πλάτων] Reip. X 614 B. 615 E</note>
+              <lb n="12" xml:id="p324-11"/><milestone unit="bekker" n="1417a13" rend="[1417 a 13]"/> Ἡ Ἀλκίνου παραδιήγησις. μέμνηται τούτου ὁ Πλάτων<note type="apparatus" n="12" target="#p324-11">Πλάτων] Reip. X 614 B. 615 E</note>
               <lb n="13" xml:id="p324-12"/>ἐν τῷ ῑ λόγῳ τῶν Πολιτειῶν, ἔνθα περί τε τοῦ Ἀρμενίου Ἠρὸς λέγει
               <lb n="14" xml:id="p324-13"/>ἀλλὰ καὶ περὶ τοῦ Ἀριδαίου τοῦ ἐπὶ ἀσπαλάθων κναμπτομένου, περὶ οὗ<note type="apparatus" n="14" target="#p324-13">Ἀρδιαῖον — εἷλκον παρὰ τὴν ὁδὸν ἐκτὸς ἐπ’ ἀσπαλάθων κνάπτοντες Plat.</note>
               <lb n="15" xml:id="p324-14"/>ὁδῷ προϊόντες ἐροῦμεν.
@@ -123,7 +124,7 @@
           </div>
           <div type="textpart" subtype="section" n="17">
             <p>
-              <lb n="16" xml:id="p324-15"/>17. [1418 b 29] ‘Χρημάτων ἃ ἔλιπον οὐδὲν ἔτι.’ τί γάρ, ὅτι<note type="apparatus" n="16" target="#p324-15">χρημάτων κτλ.] Archiloch. fr. 74 Bergk. ἃ ἔλιπον Vs Arist. A: δ’ ἄελπτον Arist. vulg. οὐθέν ἐστιν Arist.</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
+              <lb n="16" xml:id="p324-15"/>17. <milestone unit="bekker" n="1418b29" rend="[1418 b 29]"/> ‘Χρημάτων ἃ ἔλιπον οὐδὲν ἔτι.’ τί γάρ, ὅτι<note type="apparatus" n="16" target="#p324-15">χρημάτων κτλ.] Archiloch. fr. 74 Bergk. ἃ ἔλιπον Vs Arist. A: δ’ ἄελπτον Arist. vulg. οὐθέν ἐστιν Arist.</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
               <lb n="17" xml:id="p324-16"/>ἴσως ὁ πατὴρ ταύτης ἦν ἐν τῇ οἰκείᾳ πατρίδι πλούσιος, ἐπεὶ δὲ πολιορκουμένης
               <lb n="18" xml:id="p324-17"/>τῆς αὑτοῦ πόλεως ἔφυγεν, ‘ἃ ἔλιπον’, φησίν, ‘ἐκεῖ χρήματα,
               <lb n="19" xml:id="p324-18"/>νῦν οὐδέν εἰσι. καὶ μή μοι ἀπιστήσητε· οὐδὲ γὰρ ἀπώμοτόν ἐστιν ὃ
@@ -132,7 +133,7 @@
           </div>
           <div type="textpart" subtype="section" n="18">
             <p>
-              <lb n="21" xml:id="p324-20"/>18. [1418 b 39] Περὶ δὲ ἐρωτήσεως. τότε ποίει τὴν ἐρώτησίν
+              <lb n="21" xml:id="p324-20"/>18. <milestone unit="bekker" n="1418b39" rend="[1418 b 39]"/> Περὶ δὲ ἐρωτήσεως. τότε ποίει τὴν ἐρώτησίν
               <lb n="22" xml:id="p324-21"/>σου, ὦ ῥῆτορ, ὅτε εἰς ἀτοπίαν εὐφυῶς κατακυλίσεις τὸν ἐρωτώμενον, ἐκ<note type="apparatus" n="22" target="#p324-21">κατακυλίσης s 27—29 schema sic dedit s: οἶδε τὰ μυστήρια ὁ λάμπων</note>
               <lb n="23" xml:id="p324-22"/>μιᾶς ἠρωτημένης προτάσεως καὶ ἑτέρας ἢ ὁμολογουμένης ἢ δοθείσης·
               <lb n="24" xml:id="p324-23"/>ὁμολογουμένου γὰρ εἰλημμένου ὡς παρὰ πάντων γινωσκομένου τοῦ ὅτι ὁ<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="30"/>
@@ -165,7 +166,7 @@
               <lb n="16" xml:id="p325-15"/>δυσδαίμων Πριαμικαῖς συμφοραῖς ὁ εὐδαίμων
               <lb n="17" xml:id="p325-16"/>περιπεσὼν καὶ ὑπομείνας<note type="apparatus" n="17" target="#p325-16">καὶ V: ἢ s</note>
               <lb n="18" xml:id="p325-17"/>αὐτάς
-              <lb n="19" xml:id="p325-18"/>17. [1418 b 27] Ἀνώτερον εἴρηται τὸ ὅπερ Ἰσοκράτης ποιεῖ
+              <lb n="19" xml:id="p325-18"/>17. <milestone unit="bekker" n="1418b27" rend="[1418 b 27]"/> Ἀνώτερον εἴρηται τὸ ὅπερ Ἰσοκράτης ποιεῖ
               <lb n="20" xml:id="p325-19"/>ἐν τῷ Φιλίππῳ καὶ ἐν τῇ Ἀντιδόσει· ἔγραψε γὰρ μετὰ τὴν γεγονυῖαν<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="25"/>
               <lb n="21" xml:id="p325-20"/>εἰρήνην μεταξὺ τοῦ Φιλίππου καὶ τῶν Ἀθηναίων παρ’ Αἰσχίνου καὶ Δημοσθένους
               <lb n="22" xml:id="p325-21"/>τῷ Φιλίππῳ ὡς φίλῳ καὶ παραινεῖ αὐτῷ ἀπὸ τοῦ νῦν διαλλάξαντα
@@ -187,24 +188,24 @@
               <lb n="3" xml:id="p326-2"/>γεγονὼς ἐτῶν λόγον.
             </p>
             <p>
-              <lb n="4" xml:id="p326-3"/>18. [1419 a 25] Καὶ συμπεραινόμενον. ἐὰν ἐρωτήσῃ τις τὸ
+              <lb n="4" xml:id="p326-3"/>18. <milestone unit="bekker" n="1419a25" rend="[1419 a 25]"/> Καὶ συμπεραινόμενον. ἐὰν ἐρωτήσῃ τις τὸ
               <lb n="5" xml:id="p326-4"/>συμπέρασμα, μὴ ἀποκρίνου τηνικαῦτα ‘ναί’, ἀλλὰ λέγε μὲν καὶ τὸ ‘ναί’,
               <lb n="6" xml:id="p326-5"/>προστίθει δὲ συνάμα καὶ τὴν αἰτίαν, ἵνα μὴ μεγάλως βλαβῇς. καὶ πλέκε<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
               <lb n="7" xml:id="p326-6"/>τὸν συλλογισμὸν μετὰ τοῦ συμπεράσματος καὶ τῆς αἰτίας οὕτως<note type="apparatus" n="7" target="#p326-6">τῆς V: τὰς s</note>
               <lb n="8" xml:id="p326-7"/>πονηρὰ ἔπραξας ἀπεδέξω τοὺς τετρακοσίους καὶ σύ, Σοφόκλεις;<note type="apparatus" n="8" target="#p326-7">Σοφοκλῆς s</note>
               <lb n="9" xml:id="p326-8"/>‘ναί· οὐ γὰρ ἦν ἄλλα βελτίω.’ ὁρᾷς, πῶς εὐθὺς ἐτέθη ἐν τῷ συμπεράσματι
               <lb n="10" xml:id="p326-9"/>ἡ αἰτία, ἵνα μὴ καὶ αὐτὸς τιμωρηθῇ, εἰ ταύτην ἐσίγησεν.<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
-              <lb n="11" xml:id="p326-10"/>[1419 a 31] Καὶ ὡς ὁ Λάκων. ἴδε καὶ τὸν τοῦ Λάκωνος
+              <lb n="11" xml:id="p326-10"/><milestone unit="bekker" n="1419a31" rend="[1419 a 31]"/> Καὶ ὡς ὁ Λάκων. ἴδε καὶ τὸν τοῦ Λάκωνος
               <lb n="12" xml:id="p326-11"/>συλλογισμόν, ὅπως ἀφορῶντος τοῦ συμπεράσματος εἰς βλάβην αὐτοῦ ὁ δὲ
               <lb n="13" xml:id="p326-12"/>ἀπέφησεν αὐτὸ θεὶς τὴν αἰτίαν
               <lb n="14" xml:id="p326-13"/>δικαίως ἀπώλοντο τούτοις τοῖς ἀποσφαγεῖσιν καὶ σὺ *<note type="apparatus" n="14" target="#p326-13">post σὺ in fine versus λέ non certo legitur, tum quaedam litterae prorsus evanuerunt, V: σὺ λέγεις s</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="25"/>
               <lb n="15" xml:id="p326-14"/>ἐφόροις συνέπραξας ἔφορος ὤν;
               <lb n="16" xml:id="p326-15"/>‘οὐ δῆτα· γνώμῃ γὰρ οἰκείᾳ ἔπραξα καὶ οὐ χρήμασιν, ὡς οὗτοι.’
-              <lb n="17" xml:id="p326-16"/>[1419 a 28] Πρόβουλοι δὲ παρ’ Ἀθηναίοις ἦσαν ὥσπερ οἱ παρὰ
+              <lb n="17" xml:id="p326-16"/><milestone unit="bekker" n="1419a28" rend="[1419 a 28]"/> Πρόβουλοι δὲ παρ’ Ἀθηναίοις ἦσαν ὥσπερ οἱ παρὰ
               <lb n="18" xml:id="p326-17"/>Ῥωμαίοις λεγόμενοι ὕπατοι.
-              <lb n="19" xml:id="p326-18"/>[1419 b 1] Ἐὰν μὴ πολὺ περιῇ τοῦ ἀληθοῦς· ὅταν γὰρ ἀληθέστερον<note type="apparatus" n="19" target="#p326-18">μὴ τὸ πολὺ Arist.</note>
+              <lb n="19" xml:id="p326-18"/><milestone unit="bekker" n="1419b1" rend="[1419 b 1]"/> Ἐὰν μὴ πολὺ περιῇ τοῦ ἀληθοῦς· ὅταν γὰρ ἀληθέστερον<note type="apparatus" n="19" target="#p326-18">μὴ τὸ πολὺ Arist.</note>
               <lb n="20" xml:id="p326-19"/>ᾖ τὸ συμπέρασμα, τότε καὶ χωρὶς αἰτίας τίθει.<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="30"/>
-              <lb n="21" xml:id="p326-20"/>[1419 b 2] Περὶ δὲ γελοίων. δεῖ πονηρεύεσθαί σε, ὦ ῥῆτορ· καὶ<note type="apparatus" n="21" target="#p326-20">δὲ τῶν γελοίων Arist.</note>
+              <lb n="21" xml:id="p326-20"/><milestone unit="bekker" n="1419b2" rend="[1419 b 2]"/> Περὶ δὲ γελοίων. δεῖ πονηρεύεσθαί σε, ὦ ῥῆτορ· καὶ<note type="apparatus" n="21" target="#p326-20">δὲ τῶν γελοίων Arist.</note>
               <lb n="22" xml:id="p326-21"/>ἐὰν μὲν ὁρᾷς τὸν ἀντίδικόν σου κατὰ σοῦ λέγοντα καὶ γενναῖα καὶ πιθανὰ<milestone type="alt-edition" unit="page" ed="Spengel 1867" n="159"/>
               <lb n="23" xml:id="p326-22"/>καὶ ὑπὸ τῶν ἀκροατῶν προσεκτικῶς ἀκουόμενον, τότε κίνησον γέλωτας,
               <lb n="24" xml:id="p326-23"/>ἵνα συγχεθεῖεν καὶ ὁ λέγων ἅμα καὶ οἱ ἀκούοντες, ὡς ὁ Δημοσθένης<note type="apparatus" n="24" target="#p326-23">συγχεθεῖεν (vix συγχηθεῖεν) V: συγχυθεῖεν s Δημοσθένης] 18,52; cf. schol. (Anon. in Rhet. p. 232, 14. 260,4)</note>
@@ -222,7 +223,7 @@
             </note>
             <pb n="327" facs="https://archive.org/download/commentariaina21pt12akaduoft/page/n664.jpg"/>
             <p>
-              <lb n="1" xml:id="p327-0"/>[1419 b 5] Εἴρηται δὲ καὶ ἐν τοῖς Περὶ ποιητικῆς, πόσα εἴδη
+              <lb n="1" xml:id="p327-0"/><milestone unit="bekker" n="1419b5" rend="[1419 b 5]"/> Εἴρηται δὲ καὶ ἐν τοῖς Περὶ ποιητικῆς, πόσα εἴδη
               <lb n="2" xml:id="p327-1"/>γελοῖα, ἀλλὰ καὶ ἐν τοῖς Νικομαχείοις Ἠθικοῖς περὶ τὸ τέλος που τοῦ<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="16"/>
               <lb n="3" xml:id="p327-2"/>Δ, ἔνθα λέγει περὶ τῆς ἀληθευτικῆς ἕξεως καὶ τῶν ἄκρων αὐτῆς, ἀλαζονείας
               <lb n="4" xml:id="p327-3"/>καὶ εἰρωνείας· ἀληθὴς μὲν γάρ ἐστιν ὁ τὰ ἀληθῆ καὶ οἰκεῖα αὑτῷ
@@ -237,7 +238,7 @@
               <lb n="13" xml:id="p327-12"/>γέλωτα διὰ τῶν τοιῶνδε ψόφων ἢ παροινήσεων ἢ σκωμμάτων. μεσότης<note type="apparatus" n="13" target="#p327-12">p. 1127 a</note><note type="apparatus" n="13" target="#p327-12">sq. 8 ἐκεῖ] Eth. Nic. Δ</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="30"/>
               <lb n="14" xml:id="p327-13"/>δ’ ἐν τούτοις ἡ ἐπιδεξιότης, ᾗ χρᾶται καὶ ἡ παλαιὰ κωμῳδία καὶ ὁ ἐλευθέριος<note type="apparatus" n="14" target="#p327-13">p. 1127 b 33 sq.</note><note type="apparatus" n="14" target="#p327-13">χρᾶται V: χρῆται s</note>
               <lb n="15" xml:id="p327-14"/>καὶ πεπαιδευμένος.
-              <lb n="16" xml:id="p327-15"/>[1419 b 7] Ἔστι δὲ εἰρωνεία. <milestone type="alt-edition" unit="page" ed="Spengel 1867" n="160"/> ἄλλως μεσότητος ἄκρον ἡ εἰρωνεία<note type="apparatus" n="16" target="#p327-15">δὲ Vs: δ’ ἡ Arist.</note>
+              <lb n="16" xml:id="p327-15"/><milestone unit="bekker" n="1419b7" rend="[1419 b 7]"/> Ἔστι δὲ εἰρωνεία. <milestone type="alt-edition" unit="page" ed="Spengel 1867" n="160"/> ἄλλως μεσότητος ἄκρον ἡ εἰρωνεία<note type="apparatus" n="16" target="#p327-15">δὲ Vs: δ’ ἡ Arist.</note>
               <lb n="17" xml:id="p327-16"/>κακία τις οὖσα καὶ ἄλλως ἡ βωμολοχία. ἀλλὰ καὶ τὰ τάχα ἀστεῖα,
               <lb n="18" xml:id="p327-17"/>ὧν μνήμην ποιεῖται ἐν τῇ Περὶ παίδων ἀναγωγῆς ὁ Χαιρωνεὺς Πλούταρχος,<note type="apparatus" n="18" target="#p327-17">ἀναγωγῆς scripsi: ἀναγωγῇ Vs: ἀγωγῆς Plut.: ἀγωγῇ cod. Paris. gr. 1951</note><note type="apparatus" n="18-19" target="#p327-17 #p327-18">Πλούταρχος] De lib. educ. p. 10 F sq. 6 C sq.</note>
               <lb n="19" xml:id="p327-18"/>βωμολοχίας ἄντικρύς εἰσιν, οὐκ εὐτραπελίας· ἅπαντες γὰρ οἱ<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="5"/>
@@ -247,16 +248,16 @@
           </div>
           <div type="textpart" subtype="section" n="19">
             <p>
-              <lb n="22" xml:id="p327-21"/>19. [1419 b 33] Ἀρχὴ μὲν τοῦ ἐπιλόγου ὀφείλει εἶναι τοιαύτη
+              <lb n="22" xml:id="p327-21"/>19. <milestone unit="bekker" n="1419b33" rend="[1419 b 33]"/> Ἀρχὴ μὲν τοῦ ἐπιλόγου ὀφείλει εἶναι τοιαύτη
               <lb n="23" xml:id="p327-22"/>ὅτι ‘ἃ ὑπεσχόμην ἢ ἐν τῷ προοιμίῳ ἢ ἐν τῇ διηγήσει εἰπεῖν κατὰ τοῦδε,
               <lb n="24" xml:id="p327-23"/>ἀπέδειξα ἐν τοῖς ἀγῶσι διὰ τῶνδε καὶ τῶνδε τῶν ἐπιχειρημάτων’.<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="10"/>
-              <lb n="25" xml:id="p327-24"/>[1419 b 33] καὶ δι’ ὅ· ‘ταῦτα δὲ εἶπον διὰ τὸ δεῖξαι τὸν Αἰσχίνην
-              <lb n="26" xml:id="p327-25"/>δύσνουν εἶναι κατὰ τῆς πόλεως καὶ μὴ θαρρεῖν αὐτῷ ὑμᾶς’· [1420 a 1]
+              <lb n="25" xml:id="p327-24"/><milestone unit="bekker" n="1419b33" rend="[1419 b 33]"/> καὶ δι’ ὅ· ‘ταῦτα δὲ εἶπον διὰ τὸ δεῖξαι τὸν Αἰσχίνην
+              <lb n="26" xml:id="p327-25"/>δύσνουν εἶναι κατὰ τῆς πόλεως καὶ μὴ θαρρεῖν αὐτῷ ὑμᾶς’· <milestone unit="bekker" n="1420a1" rend="[1420 a 1]"/>
               <lb n="27" xml:id="p327-26"/>ἢ ἐξ εἰρωνείας, οἷον ‘οὗτος μὲν ὁ ἀντίδικός μου εἶπε τὰ μεγάλα ἐκεῖνα
               <lb n="28" xml:id="p327-27"/>καὶ θαυμαστὰ οὐδὲν ὄντα, ἐγὼ δὲ τὰ μικρὰ ἐκεῖνα καὶ ἀγεννῆ ἐξ ἐναντίας
-              <lb n="29" xml:id="p327-28"/>τοῖς λαληθεῖσι’. [1420 a 2] καὶ τί ἂν ἐποίει· ‘πάντως ἐκενοδόξει καὶ<note type="apparatus" n="29" target="#p327-28">τί V Arist.: τίς s ἐκενοδόξει δ’ ex corr. cod. Ambros. B 3 inf.: ἐκαινοδόξει Vc</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
+              <lb n="29" xml:id="p327-28"/>τοῖς λαληθεῖσι’. <milestone unit="bekker" n="1420a2" rend="[1420 a 2]"/> καὶ τί ἂν ἐποίει· ‘πάντως ἐκενοδόξει καὶ<note type="apparatus" n="29" target="#p327-28">τί V Arist.: τίς s ἐκενοδόξει δ’ ex corr. cod. Ambros. B 3 inf.: ἐκαινοδόξει Vc</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
               <lb n="30" xml:id="p327-29"/>ἐβρενθύετο καὶ ἐνεκαυχᾶτο ταῖς ἀποδείξεσιν, εἰ καλῶς εἶπε’· τοῦτο ἕτερος
-              <lb n="31" xml:id="p327-30"/>τόπος τοῦ ἐξ εἰρωνείας ἐπιχειρῆσαι. [1420 b 2] τέλος δὲ τοῦ ἐπιλόγου
+              <lb n="31" xml:id="p327-30"/>τόπος τοῦ ἐξ εἰρωνείας ἐπιχειρῆσαι. <milestone unit="bekker" n="1420b2" rend="[1420 b 2]"/> τέλος δὲ τοῦ ἐπιλόγου
               <lb n="32" xml:id="p327-31"/>τοιοῦτον αὖθις ὀφείλει ὡς ἐπὶ τοῖς ἄνω λόγοις εἰρημένον ‘εἴρηκα, παρακατέχετε,
               <lb n="33" xml:id="p327-32"/>μιμνήσκεσθε, φυλάττετε’.<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="20"/>
             </p>
@@ -278,7 +279,7 @@
               <lb n="9" xml:id="p328-8"/>τὴν ποιητικὴν κοινωθεῖσαν καὶ συγχυθεῖσαν καὶ ὡσανεὶ μοιρασθεῖσαν παρὰ
               <lb n="10" xml:id="p328-9"/>συγκλύδων καὶ ἀγελαίων καὶ βωμολόχων ἀνδρῶν, οἳ ὡς ἔοικεν ἐθρασύνοντο<note type="apparatus" n="10" target="#p328-9">οἳ V: οἷον s</note>
               <lb n="11" xml:id="p328-10"/>κατὰ τοῦ ἀνδρός. <milestone type="alt-edition" unit="page" ed="Spengel 1867" n="161"/>
-              <lb n="12" xml:id="p328-11"/>[1415 b 20] “ Ἄναξ, ἐρῶ μὲν οὐχ ὅπως τάχους ὕπο<note type="apparatus" n="12" target="#p328-11">ἄναξ κτλ.] Soph. Ant. 223 τάχους Vs Soph.: σπουδῆς Arist.</note>
+              <lb n="12" xml:id="p328-11"/><milestone unit="bekker" n="1415b20" rend="[1415 b 20]"/> “ Ἄναξ, ἐρῶ μὲν οὐχ ὅπως τάχους ὕπο<note type="apparatus" n="12" target="#p328-11">ἄναξ κτλ.] Soph. Ant. 223 τάχους Vs Soph.: σπουδῆς Arist.</note>
               <lb n="13" xml:id="p328-12"/>δύσπνους ἱκάνω κοῦφον ἐξάρας πόδα.”
               <lb n="14" xml:id="p328-13"/>ὁ Κρέων ἐπεὶ ἔπεμψέ τινα ὥστε ἰδεῖν, εἰ ἄθαπτος ὁ Πολυνείκης, ὁ δὲ
               <lb n="15" xml:id="p328-14"/>εὗρεν ἐκεῖνον τεθαμμένον, ἀνεπτερωμένος τὴν ἀκοὴν ἵστατο. ἔρχεται οὖν
@@ -296,7 +297,7 @@
               <lb n="27" xml:id="p328-26"/>δὲ ‘τί φροιμιάζῃ’ τοῦ Κρέοντός ἐστι λέγοντος ‘τί προφέρεις τὰ κύκλῳ<note type="apparatus" n="27" target="#p328-26">τί φροιμιάζει Eurip. Iphig. Taur. 1162</note>
               <lb n="28" xml:id="p328-27"/>καὶ τὰ ἔξω τῆς ἀποστολῆς; τάχιον οὖν εἰπὲ τά, ἐφ’ οἷς ἀπεστάλης, καὶ
               <lb n="29" xml:id="p328-28"/>μὴ φοβοῦ.’
-              <lb n="30" xml:id="p328-29"/>16. [1417 a 13] Φησὶν ὁ Πλάτων ἐν τῷ δεκάτῳ τῶν Πολιτειῶν<note type="apparatus" n="30" target="#p328-29">Πλάτων] Reip. X 614 B</note>
+              <lb n="30" xml:id="p328-29"/>16. <milestone unit="bekker" n="1417a13" rend="[1417 a 13]"/> Φησὶν ὁ Πλάτων ἐν τῷ δεκάτῳ τῶν Πολιτειῶν<note type="apparatus" n="30" target="#p328-29">Πλάτων] Reip. X 614 B</note>
               <lb n="31" xml:id="p328-30"/>“ἀλλ’ οὐ μέντοι σοι, ἦν δ’ ἐγώ, Ἀλκίνου γε ἀπόλογον ἐρῶ, ἀλλ’ ἀλκίμου<note type="apparatus" n="31" target="#p328-30">μέντοι V Plat.: μήν τι s ἀλκίμου scripsi ex Platone: ἀλκίνου Vs</note>
               <lb n="32" xml:id="p328-31"/>μὲν ἀνδρός, Ἠρὸς τοῦ Ἀρμενίου, τὸ γένος Παμφύλου, ὅς ποτε ἐν πολέμῳ
               <lb n="33" xml:id="p328-32"/>τελευτήσας ἀναιρεθέντων δεκαταίων τῶν νεκρῶν ἤδη διεφθαρμένων ὑγιὴς<note type="apparatus" n="33 et 34" target="#p328-32 #p328-33">utrum V praebeat ἀναιρεθέντων et 34 ἀνηρέθη an ἀναιρηθέντων et ἀνηρήθη, dubium est νεκρῶν V Plat.: ἀνδρῶν s</note>
@@ -306,9 +307,9 @@
             </p>
             <pb n="329" facs="https://archive.org/download/commentariaina21pt12akaduoft/page/n666.jpg"/>
             <p>
-              <lb n="1" xml:id="p329-0"/>14. [1415 b 21] Τὸ δὲ ‘τί φροιμιάζῃ’ ἐν τισὶ τῶν ἀντιγράφων<note type="apparatus" n="1" target="#p329-0">v. supra p. 328,27</note>
+              <lb n="1" xml:id="p329-0"/>14. <milestone unit="bekker" n="1415b21" rend="[1415 b 21]"/> Τὸ δὲ ‘τί φροιμιάζῃ’ ἐν τισὶ τῶν ἀντιγράφων<note type="apparatus" n="1" target="#p329-0">v. supra p. 328,27</note>
               <lb n="2" xml:id="p329-1"/>οὐ κεῖται.
-              <lb n="3" xml:id="p329-2"/>16. [1417 a 19] Ἐν οἷς ἀνώτερον περὶ προδιηγήσεως ἔλεγε καὶ
+              <lb n="3" xml:id="p329-2"/>16. <milestone unit="bekker" n="1417a19" rend="[1417 a 19]"/> Ἐν οἷς ἀνώτερον περὶ προδιηγήσεως ἔλεγε καὶ
               <lb n="4" xml:id="p329-3"/>ἤθους, εἶπεν, ὅτι οὐκ ἔχουσι τὰ μαθηματικὰ ἦθος, ὅτι οὐδὲ προαίρεσιν<note type="apparatus" n="4" target="#p329-3">οἱ μαθηματικοὶ λόγοι ἤθη Arist.</note>
               <lb n="5" xml:id="p329-4"/>οὐδὲ τὸ προαιρετὸν τέλος. φησὶν ἐν τῷ τρίτῳ τῶν Ἠθικῶν, ὅτι<note type="apparatus" n="5" target="#p329-4">ἐν τῷ τρίτῳ τῶν Ἠθικῶν] Eth. Nic. Γ 4—5</note><milestone type="alt-edition" unit="line" ed="Spengel 1867" n="5"/>
               <lb n="6" xml:id="p329-5"/>τὸ προαιρετὸν βουλευτόν ἐστι καὶ ἐφ’ ἡμῖν, οὐδεὶς δὲ βουλεύεται περὶ διαμέτρου<note type="apparatus" n="6" target="#p329-5">καὶ ἐφ’ V: παρ’ s οὐδεὶς κτλ.] Eth. Nic. Γ 5 p. 1112 a 21 sq.</note>
@@ -318,7 +319,7 @@
               <lb n="10" xml:id="p329-9"/>ὄρεξις τῶν ἐφ’ ἡμῖν.” ἡ δὲ μαθηματικὴ ζήτησιν μὲν ἔχει, οὐ μὴν βούλευσιν·<note type="apparatus" n="10" target="#p329-9">μαθηματικὴ] cf. Eth. Nic. Γ 5 p. 1112 b 22</note>
               <lb n="11" xml:id="p329-10"/>πᾶσα μὲν γὰρ βούλευσις ζήτησις, οὐ μὴν δὲ πᾶσα ζήτησις βούλευσις·
               <lb n="12" xml:id="p329-11"/>καθολικωτέρα γὰρ ἡ ζήτησις.
-              <lb n="13" xml:id="p329-12"/>[1417 a 13] Ὃν ὁ Πλάτων λέγει ἐν τῷ μύθῳ τῆς νεκυίας αὐτοῦ<note type="apparatus" n="13" target="#p329-12">Πλάτων] Reip. X 614 B (v. supra p. 324,12. 328,30)</note>
+              <lb n="13" xml:id="p329-12"/><milestone unit="bekker" n="1417a13" rend="[1417 a 13]"/> Ὃν ὁ Πλάτων λέγει ἐν τῷ μύθῳ τῆς νεκυίας αὐτοῦ<note type="apparatus" n="13" target="#p329-12">Πλάτων] Reip. X 614 B (v. supra p. 324,12. 328,30)</note>
               <lb n="14" xml:id="p329-13"/>περὶ τῆς ἀναβιώσεως τοῦ Ἠρὸς καὶ περὶ τῶν ἐν Ἅιδου κολαστηρίων ἀπόλογον<milestone type="alt-edition" unit="line" ed="Spengel 1867" n="15"/>
               <lb n="15" xml:id="p329-14"/>τοῦ Ὀδυσσέως πρὸς Ἀλκίνοον τὸν Φαίακα, τοῦτον ὧδε ὁ Ἀριστοτέλης
               <lb n="16" xml:id="p329-15"/>λέγει παραδιήγησιν· ἠρώτα γὰρ ἐν Ἅιδου ὁ Ὀδυσσεὺς τὸν Τειρεσίαν<note type="apparatus" n="16" target="#p329-15">ἠρώτα κτλ.] cf. Hom. λ 90 sq.</note>

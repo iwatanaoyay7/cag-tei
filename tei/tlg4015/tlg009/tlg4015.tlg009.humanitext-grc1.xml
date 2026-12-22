@@ -63,6 +63,7 @@
       <change when="2026-11-24" who="#NI">Bekker references of 3 lemmata misprinted in the edition, kept as printed and given with the right reference (sic/corr), checked on the page images: p. 125 (288b28 for 188b28), p. 280 (297a30 for 197a30), p. 863 (132b14 for 232b14).</change>
       <change when="2026-12-15" who="#NI">The lemma of p. 635, ll. 20–23 (214b24) and its commentary, which had been split into two divisions, joined into one (checked on the page image); the following lemmata of the chapter renumbered in sequence.</change>
       <change when="2026-12-16" who="#NI">The Bekker reference of the lemma of p. 77, l. 28, misprinted 185b31 in the edition, given with the right value 186b31 beside the printed one; checked on the page image.</change>
+      <change when="2026-12-22" who="#NI">The lemma quotation of p. 347, ll. 26–27 (200b28) ended before l. 28 (Τὸ δεύτερον ἀξίωμα.), the commentary, which had been included in it; checked on the page image by a language model (Claude).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -13644,8 +13645,10 @@
             <quote type="lemma">
               <lb n="26" xml:id="p347-25"/>Τοῦ δὲ πρός τι τὸ μὲν καθ’ ὑπεροχὴν λέγεται καὶ<note type="apparatus" n="26-27" target="#p347-25 #p347-26">καὶ ἔλλειψιν λέγεται e vulg. Arist. t: λέγεται καὶ κατ’ ἔλλειψιν Arist. cod. E at cf. Simplic. p. 401,5</note>
               <lb n="27" xml:id="p347-26"/>ἔλλειψιν.
-              <lb n="28" xml:id="p347-27"/>Τὸ δεύτερον ἀξίωμα.<note type="apparatus" n="28" target="#p347-27">δεύτερον] θ’ K ἀξιώματα L</note>
             </quote>
+            <p>
+              <lb n="28" xml:id="p347-27"/>Τὸ δεύτερον ἀξίωμα.<note type="apparatus" n="28" target="#p347-27">δεύτερον] θ’ K ἀξιώματα L</note>
+            </p>
             </div>
           <pb n="348" facs="https://archive.org/download/commentariaina16akaduoft/page/n373.jpg"/>
           <div type="textpart" subtype="lemma" n="10">

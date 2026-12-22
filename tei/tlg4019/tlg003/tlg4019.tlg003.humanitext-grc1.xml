@@ -61,6 +61,7 @@
       <change when="2026-11-22" who="#NI">Readings questioned by the review of the translations collated on the page images (read independently, at least twice wherever the print does not have the proposed form, by a language model, Claude; the 28 places in all works that it could not settle were read by the editor): 52 errors of the transcription corrected; 7 evident misprints of the edition given as choice/sic/corr; 5 evident misprints of the edition in a word broken at the line end (which cannot carry choice/sic/corr) corrected in the text.</change>
       <change when="2026-11-24" who="#NI">Bekker references of 2 lemmata misprinted in the edition, kept as printed and given with the right reference (sic/corr), checked on the page images: p. 65 (324b26 for 344b26), p. 140 (353a32 for 355a32).</change>
       <change when="2026-12-15" who="#NI">The lemma of p. 92, l. 2 (348a14) and its commentary, which had been split into two divisions, joined into one (checked on the page image); the following lemmata of the chapter renumbered in sequence.</change>
+      <change when="2026-12-22" who="#NI">The lemma quotation of p. 109, ll. 19–20 (350b22) ended before l. 21 (Τὸ συμπέρασμα.), the commentary, which had been included in it; checked on the page image by a language model (Claude).</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -5889,8 +5890,10 @@
               <quote type="lemma">
                 <lb n="19" xml:id="p109-18"/>Ὅτι μὲν οὖν οὐ δεῖ νομίζειν οὕτω γίνεσθαι τὰς ἀρχὰς
                 <lb n="20" xml:id="p109-19"/>τῶν ποταμῶν.
-                <lb n="21" xml:id="p109-20"/>Τὸ συμπέρασμα.<milestone type="alt-edition" unit="line" ed="Aldina 1551" n="15"/>
               </quote>
+              <p>
+                <lb n="21" xml:id="p109-20"/>Τὸ συμπέρασμα.<milestone type="alt-edition" unit="line" ed="Aldina 1551" n="15"/>
+              </p>
             </div>
             <div type="textpart" subtype="lemma" n="19">
               <milestone unit="bekker" n="350b30"/>
